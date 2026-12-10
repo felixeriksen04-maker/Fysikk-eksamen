@@ -1,0 +1,461 @@
+\documentclass[11pt,a4paper]{article}
+\newcommand{\eksnr}{1}
+\input{felles}
+
+\begin{document}
+
+\forside{%
+1 & RIB i havna (bevegelse) & uke 1 & 10\,\%\\
+2 & Slepebåter (krefter i to dimensjoner) & uke 2 & 10\,\%\\
+3 & Proviantkasse på dekk (friksjon) & uke 3 & 12\,\%\\
+4 & Fritt-fall livbåt (energi og arbeid) & uke 4 & 12\,\%\\
+5 & Ubåt (trykk og oppdrift) & uke 5 & 12\,\%\\
+6 & Brannslange (hydrodynamikk) & uke 5 & 12\,\%\\
+7 & Vanntett dør (rotasjon) & uke 6 & 16\,\%\\
+8 & Lastebom (statikk) & uke 7 & 16\,\%\\}
+
+% =====================================================================
+\oppgave{RIB i havna}{10}
+En RIB ligger i ro ved kaia. Ved $t = 0$ akselererer den jevnt og har etter $12\enh{s}$ farten $18$ knop.
+Deretter holder den konstant fart i $2,0$ minutter. Ved innseilingen til havna er fartsgrensen $6,0$ knop,
+og RIB-en bremser jevnt ned fra $18$ knop til $6,0$ knop over en strekning på $90\enh{m}$.
+\begin{deloppg}
+\item Regn om $18$ knop og $6,0$ knop til m/s.
+\item Finn akselerasjonen og den tilbakelagte strekningen i den første fasen.
+\item Finn akselerasjonen og tiden i bremsefasen.
+\item Skisser $v(t)$-grafen for hele turen. Finn den totale strekningen og gjennomsnittsfarten.
+\end{deloppg}
+
+% =====================================================================
+\oppgave{Slepebåter}{10}
+To slepebåter skal dra et tankskip med masse $8,0\cdot 10^{7}\enh{kg}$ ut fra havna.
+Slepebåt A drar med kraften $F_A = 450\enh{kN}$ og slepebåt B med kraften $F_B = 300\enh{kN}$.
+Vinkelen mellom slepetrossene er $50\degr$. Se bort fra andre krefter i a) og b).
+\begin{deloppg}
+\item Tegn en figur og finn summen av kreftene fra slepebåtene (størrelse, og retning i forhold til trossen fra A).
+\item Tankskipet ligger i ro når slepet starter. Hvor stor akselerasjon får skipet, og hvor lang tid tar det før farten er $2,0$ knop?
+\item Senere går tankskipet med konstant fart $2,0$ knop, mens slepebåtene drar som før.
+      Hvor stor er motstandskraften fra vannet? Hvor stor effekt leverer slepebåtene til slepet til sammen?
+\item Etter en kursendring drar slepebåtene med like store krefter, og vinkelen mellom trossene er $20\degr$.
+      Hvor stor må hver av kreftene være for at summen skal bli den samme som i a)?
+\end{deloppg}
+
+% =====================================================================
+\oppgave{Proviantkasse på dekk}{12}
+En matros drar en kasse med proviant ($m = 60\enh{kg}$) bortover et vannrett dekk.
+Tauet danner $30\degr$ med dekket (se figuren). Med trekkraften $F = 180\enh{N}$ glir kassen med konstant fart.
+\begin{center}
+\begin{tikzpicture}[>={Stealth[length=3mm]}]
+  \fill[pattern=north east lines,pattern color=gray] (-0.3,-0.25) rectangle (6.4,0);
+  \draw[thick] (-0.3,0) -- (6.4,0);
+  \draw[thick,fill=brown!30] (1.0,0) rectangle (2.6,1.1);
+  \node at (1.8,0.55) {kasse};
+  \coordinate (P) at (2.6,0.55);
+  \draw[thick] (P) -- ++(30:3.2) coordinate (Q);
+  \draw[->,very thick,blue!70!black] (P) -- ++(30:1.8) node[above,pos=0.85,xshift=-6pt] {$\vec F$};
+  \draw[dashed] (P) -- ++(2.3,0);
+  \draw (P) ++(1.5,0) arc (0:30:1.5);
+  \node at ($(P)+(13:1.95)$) {$30\degr$};
+  \node[right] at (Q) {\small til matrosen};
+  \node[below] at (5.2,-0.25) {\small dekk};
+\end{tikzpicture}
+\end{center}
+\begin{deloppg}
+\item Tegn alle kreftene som virker på kassen. Finn den vannrette og den loddrette komponenten av trekkraften.
+\item Finn normalkraften, friksjonskraften og det kinetiske friksjonstallet $\mu_k$.
+\item Matrosen øker trekkraften til $240\enh{N}$ uten å endre retningen. Forklar hvorfor friksjonskraften nå blir
+      mindre enn før, og regn ut akselerasjonen til kassen.
+\item Kassen står i ro på dekket når skipet krenger. Det statiske friksjonstallet mellom kasse og dekk er $\mu_s = 0,45$.
+      Hvor stor krengevinkel tåler kassen før den begynner å gli? (Se bort fra skipets bevegelse ellers.)
+\end{deloppg}
+
+% =====================================================================
+\oppgave{Fritt-fall livbåt}{12}
+En fritt-fall livbåt har masse $6,5$ tonn med personer om bord. Når den utløses, glir den $5,0\enh{m}$ langs en
+skinne som heller $35\degr$ med horisontalen. Friksjonstallet mellom livbåten og skinna er $\mu_k = 0,10$.
+Fra enden av skinna faller livbåten fritt ned til vannet; høydeforskjellen fra skinneenden til vannflaten er $18\enh{m}$.
+Se bort fra luftmotstand.
+\begin{center}
+\begin{tikzpicture}[scale=0.85,>={Stealth[length=2.5mm]}]
+  \coordinate (S) at (0,0);
+  \coordinate (E) at (2.621,-1.835);
+  \fill[gray!22] (-2.4,-1.835) -- (E) -- (2.3,-6.0) -- (-2.4,-6.0) -- cycle;
+  \node at (-0.8,-4.0) {skip};
+  \fill[gray!50] (S) -- (E) -- (0,-1.835) -- cycle;
+  \draw[very thick] (-0.08,0.056) -- (E);
+  \draw[thick] (-2.4,-1.835) -- (E);
+  \node[draw,thick,fill=orange!80,rounded corners=4pt,minimum width=1.5cm,minimum height=0.5cm,rotate=-35] at (1.06,-0.40) {};
+  \draw[gray] (0.55,-0.05) -- (-0.6,0.55) node[left,black] {\small livbåt};
+  \draw (E) ++(-1.15,0) arc (180:145:1.15);
+  \node at ($(E)+(163:1.55)$) {\small $35\degr$};
+  \draw[<->] ($(S)+(55:1.3)$) -- ($(E)+(55:1.3)$) node[midway,above right] {$5,0\enh{m}$};
+  \draw[gray,thin] (S) -- ($(S)+(55:1.45)$); \draw[gray,thin] (E) -- ($(E)+(55:1.45)$);
+  \draw[dashed,thick] (E) .. controls (3.5,-2.55) and (4.4,-4.2) .. (4.8,-6.0);
+  \fill[blue!12] (2.3,-6.0) rectangle (7.0,-6.6);
+  \fill[blue!12] (-2.4,-6.0) rectangle (2.3,-6.6);
+  \draw[blue!60!black,thick,decorate,decoration={snake,amplitude=0.6mm,segment length=4mm}] (2.3,-6.0) -- (7.0,-6.0);
+  \draw[dashed,gray] (E) -- (6.9,-1.835);
+  \draw[<->] (6.4,-1.835) -- (6.4,-6.0) node[midway,right] {$18\enh{m}$};
+  \node[below] at (5.6,-6.6) {\small vannflate};
+\end{tikzpicture}
+\figtekst{Skissen er ikke i målestokk.}
+\end{center}
+\begin{deloppg}
+\item Bruk energibetraktninger til å finne farten til livbåten idet den forlater skinna.
+\item Hvor stor fart har livbåten når den treffer vannet?
+\item Livbåten dykker ned i vannet og bremses opp over en strekning på omtrent $4,0\enh{m}$.
+      Finn den gjennomsnittlige resulterende kraften på livbåten under oppbremsingen, og uttrykk den
+      gjennomsnittlige akselerasjonen i antall $g$.
+\item \stj Hvor lang tid er livbåten i fritt fall fra skinna til vannet? (Hint: Dekomponer farten ved enden av skinna.)
+\end{deloppg}
+
+% =====================================================================
+\oppgave{Ubåt}{12}
+En ubåt opererer i sjøvann. Trykket inne i ubåten holdes på $101,3\enh{kPa}$.
+\begin{deloppg}
+\item Finn trykket utenfor skroget når ubåten er på $180\enh{m}$ dyp. Oppgi svaret i kPa og i atm.
+\item Ubåten har en sirkulær luke med diameter $60\enh{cm}$. Hvor stor er nettokraften på luka fra trykkforskjellen
+      mellom utsiden og innsiden på $180\enh{m}$ dyp? Luka er dimensjonert for en nettokraft på høyst $800\enh{kN}$.
+      Hvor dypt kan ubåten gå?
+\item Ubåten har et ytre volum på $1800\enh{m^3}$ og masse $1,78\cdot 10^{6}\enh{kg}$ med tomme ballasttanker.
+      Hvor mange tonn sjøvann må den ta inn i ballasttankene for å kunne sveve i ro under vann?
+\item Ved en feil tar ubåten inn $2,0$ tonn for mye ballastvann. Finn den resulterende kraften på ubåten og
+      akselerasjonen i første øyeblikk (se bort fra vannmotstand).
+\end{deloppg}
+
+% =====================================================================
+\oppgave{Brannslange}{12}
+Brannpumpa om bord pumper sjøvann gjennom en slange med indre diameter $6,5\enh{cm}$. Ytterst på slangen sitter
+et strålerør (munnstykke) med åpning $2,2\enh{cm}$ i diameter. Volumstrømmen er $12\enh{L/s}$, og strålen går ut i
+lufta med trykket $p_0$. Se bort fra friksjon i slange og strålerør.
+\begin{deloppg}
+\item Finn farten til vannet i slangen og i strålen ut av munnstykket.
+\item Bruk Bernoullis ligning til å finne trykket i slangen like før munnstykket (samme høyde som åpningen).
+\item Hvor høyt ville strålen nådd om den ble rettet loddrett opp? Se bort fra luftmotstand.
+\item Brannpumpa står i maskinrommet $6,0\enh{m}$ lavere enn munnstykket, og utløpet fra pumpa har samme diameter
+      som slangen. Hvor stort trykk må pumpa levere ved utløpet sitt?
+\end{deloppg}
+
+% =====================================================================
+\oppgave{Vanntett dør}{16}
+En vanntett dør i et skott kan regnes som en tynn, homogen rektangulær plate med høyde $1,90\enh{m}$,
+bredde $b = 0,80\enh{m}$ og masse $160\enh{kg}$. Døra dreier om hengslene langs den ene høykanten.
+Figuren viser døra sett ovenfra.
+\begin{center}
+\begin{tikzpicture}[scale=1.6,>={Stealth[length=2.5mm]}]
+  \fill[pattern=north east lines,pattern color=gray] (-1.8,-0.15) rectangle (0,0);
+  \fill[pattern=north east lines,pattern color=gray] (2.4,-0.15) rectangle (4.0,0);
+  \draw[thick] (-1.8,0) -- (0,0); \draw[thick] (2.4,0) -- (4.0,0);
+  \node[below] at (3.3,-0.15) {\small skott};
+  \coordinate (H) at (0,0);
+  \coordinate (P) at (0,0.6);
+  \coordinate (Q) at ($(P)+(-30:0.95)$);
+  \draw[line width=2.2pt,brown!70!black] (H) -- (0,2.4);
+  \node[above] at (0,2.4) {\small døra ($90\degr$ åpen)};
+  \draw[line width=1pt,dashed,brown!70!black] (H) -- (2.4,0);
+  \node[above] at (1.65,0) {\small lukket stilling};
+  \draw[->,dashed] (88:2.4) arc (88:14:2.4);
+  \draw[line width=1.8pt,gray!60!black] (P) -- (Q);
+  \fill (Q) circle (1.6pt);
+  \node[above right] at ($(P)!0.55!(Q)$) {\small dørlukker};
+  \pic[draw,"\small $60\degr$",angle radius=4mm,angle eccentricity=2.0] {angle = H--P--Q};
+  \fill (H) circle (2.2pt);
+  \node[below right] at (0.02,-0.02) {\small hengsel};
+  \draw[|<->|] (-0.25,0) -- (-0.25,0.6) node[midway,left] {\small $0,20\enh{m}$};
+  \draw[|<->|] (-1.25,0) -- (-1.25,2.4) node[midway,left] {\small $0,80\enh{m}$};
+\end{tikzpicture}
+\end{center}
+\begin{deloppg}
+\item Vis at treghetsmomentet om hengselaksen er $I = 34,1\enh{kg\,m^2}$.
+\item Døra står $90\degr$ åpen. Den får et dytt slik at ytterkanten har farten $0,40\enh{m/s}$ idet den slippes.
+      Hvor lang tid tar det før døra slår igjen, hvis vi ser bort fra friksjon?
+\item I virkeligheten virker et konstant friksjonsmoment på $1,5\enh{N\,m}$ i hengslene. Vis at døra likevel går igjen,
+      og finn hvor lang tid det tar nå.
+\item En hydraulisk dørlukker skal lukke døra fra ro i $90\degr$ åpen stilling på $2,5\enh{s}$, med konstant
+      vinkelakselerasjon (se bort fra friksjon). Dørlukkeren angriper døra $0,20\enh{m}$ fra hengselaksen, og kraften
+      danner $60\degr$ med døra (se figuren). Hvor stor kraft må dørlukkeren levere?
+\end{deloppg}
+
+% =====================================================================
+\oppgave{Lastebom}{16}
+En lastebom på et forsyningsskip er $6,0\enh{m}$ lang og har masse $150\enh{kg}$ (homogen). Bommen er hengslet i
+masta i punktet A og holdes vannrett av en vaier fra bomtuppen B til punktet C på masta, $4,5\enh{m}$ rett over A.
+I bomtuppen henger en last med masse $800\enh{kg}$.
+\begin{center}
+\begin{tikzpicture}[scale=0.85,>={Stealth[length=2.5mm]}]
+  \fill[gray!35] (-0.22,-1.3) rectangle (0,5.1);
+  \draw[thick] (0,-1.3) -- (0,5.1);
+  \node[above] at (-0.11,5.1) {\small mast};
+  \coordinate (A) at (0,0); \coordinate (B) at (6,0); \coordinate (C) at (0,4.5);
+  \draw[line width=3pt,brown!60!black] (A) -- (B);
+  \draw[thick] (B) -- (C);
+  \draw[thick] (B) -- (6,-1.0);
+  \draw[thick,fill=gray!45] (5.2,-1.0) rectangle (6.8,-1.8);
+  \node at (6,-1.4) {\small $800\enh{kg}$};
+  \fill[white,draw=black,thick] (A) circle (3pt);
+  \fill (B) circle (2pt); \fill (C) circle (2pt);
+  \node[right] at (0.05,-0.3) {A}; \node[right] at (0.1,4.6) {C}; \node[above right] at (B) {B};
+  \node[above=2pt,sloped] at ($(B)!0.5!(C)$) {\small vaier};
+  \node[below] at (3,0) {\small bom};
+  \draw[|<->|] (0,-2.3) -- (6,-2.3) node[midway,below] {$6,0\enh{m}$};
+  \draw[|<->|] (-0.9,0) -- (-0.9,4.5) node[midway,left] {$4,5\enh{m}$};
+\end{tikzpicture}
+\end{center}
+\begin{deloppg}
+\item Tegn kreftene som virker på bommen, og finn strekket i vaieren.
+\item Finn størrelsen og retningen på kraften fra hengselet i A på bommen.
+\item Vaieren tåler en strekkraft på høyst $20\enh{kN}$. Hvor stor last kan bommen bære i tuppen?
+\item \stj Bommen står vannrett uten last når vaieren ryker. Finn vinkelakselerasjonen til bommen og akselerasjonen til
+      bomtuppen i det første øyeblikket. Kommenter svaret.
+\end{deloppg}
+
+\begin{center}\textit{Slutt på oppgavesettet}\end{center}
+
+% #####################################################################
+\iflosning
+\lfstart
+
+\begin{kortsvar}
+1 & a) $9,26\enh{m/s}$ og $3,09\enh{m/s}$ \quad b) $0,772\enh{m/s^2}$, $55,6\enh{m}$ \quad c) $-0,423\enh{m/s^2}$, $14,6\enh{s}$ \quad d) $1,26\enh{km}$, $8,57\enh{m/s}$ ($16,7$ knop)\\
+2 & a) $683\enh{kN}$, $19,7\degr$ fra trossen til A \quad b) $8,53\cdot10^{-3}\enh{m/s^2}$, $121\enh{s}$ \quad c) $683\enh{kN}$, $702\enh{kW}$ \quad d) $347\enh{kN}$\\
+3 & a) $156\enh{N}$ og $90,0\enh{N}$ \quad b) $N = 499\enh{N}$, $R = 156\enh{N}$, $\mu_k = 0,31$ \quad c) $1,02\enh{m/s^2}$ \quad d) $24,2\degr$\\
+4 & a) $6,94\enh{m/s}$ \quad b) $20,0\enh{m/s}$ \quad c) $326\enh{kN}$, ca.\ $5,1\,g$ \quad d) $1,55\enh{s}$\\
+5 & a) $1,91\enh{MPa} = 18,9\enh{atm}$ \quad b) $512\enh{kN}$, $281\enh{m}$ \quad c) $65\enh{tonn}$ \quad d) $19,6\enh{kN}$, $0,0106\enh{m/s^2}$\\
+6 & a) $3,62\enh{m/s}$ og $31,6\enh{m/s}$ \quad b) $605\enh{kPa}$ \quad c) $50,8\enh{m}$ \quad d) $666\enh{kPa}$\\
+7 & a) $34,1\enh{kg\,m^2}$ \quad b) $3,14\enh{s}$ \quad c) $3,76\enh{s}$ \quad d) $99\enh{N}$\\
+8 & a) $14,3\enh{kN}$ \quad b) $11,5\enh{kN}$, $3,7\degr$ over horisontalen \quad c) $1,15\enh{tonn}$ \quad d) $2,45\enh{rad/s^2}$, $14,7\enh{m/s^2}$\\
+\end{kortsvar}
+
+% ---------------------------------------------------------------------
+\lfoppgave{1 -- RIB i havna}
+\lfdel{a} $1\text{ knop} = 1852\enh{m}/3600\enh{s} = 0,5144\enh{m/s}$:
+\[ 18\text{ knop} = 18\cdot 0,5144\enh{m/s} = \svar{9,26\enh{m/s}}, \qquad 6,0\text{ knop} = \svar{3,09\enh{m/s}} \]
+
+\lfdel{b} Konstant akselerasjon fra ro:
+\[ a_1 = \frac{\Delta v}{\Delta t} = \frac{9,26\enh{m/s}}{12\enh{s}} = \svar{0,772\enh{m/s^2}}, \qquad
+   s_1 = \tfrac12 (v_0 + v)\,t = \tfrac12\cdot 9,26\cdot 12\enh{m} = \svar{55,6\enh{m}} \]
+
+\lfdel{c} Vi kjenner strekning og start-/sluttfart, så vi bruker den tidløse formelen $2as = v^2 - v_0^2$:
+\[ a_3 = \frac{v^2 - v_0^2}{2s} = \frac{3,087^2 - 9,26^2}{2\cdot 90}\enh{m/s^2} = \svar{-0,423\enh{m/s^2}} \]
+\[ t_3 = \frac{2s}{v_0 + v} = \frac{2\cdot 90}{9,26 + 3,087}\enh{s} = \svar{14,6\enh{s}} \]
+
+\lfdel{d} Grafen består av tre rette linjestykker:
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[width=11cm,height=5cm,xlabel={$t$ (s)},ylabel={$v$ (m/s)},xmin=0,xmax=155,ymin=0,ymax=11,
+  xtick={0,12,50,100,132},ytick={0,3.09,9.26},grid=major,grid style={gray!25},clip=false]
+\addplot[very thick,blue!70!black] coordinates {(0,0) (12,9.26) (132,9.26) (146.6,3.09)};
+\addplot[dashed,gray] coordinates {(146.6,0) (146.6,3.09)};
+\node[above] at (axis cs:72,9.26) {\small konstant fart};
+\node[left] at (axis cs:146.6,1.2) {\small $146,6$};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+Strekningen er arealet under grafen:
+\begin{align*}
+s_2 &= v\,t = 9,26\cdot 120\enh{m} = 1111\enh{m}\\
+s &= s_1 + s_2 + s_3 = 55,6 + 1111 + 90\enh{m} = 1257\enh{m} \approx \svar{1,26\enh{km}}\\
+t &= 12 + 120 + 14,6\enh{s} = 146,6\enh{s}, \qquad
+\bar v = \frac{s}{t} = \frac{1257\enh{m}}{146,6\enh{s}} = \svar{8,57\enh{m/s}} \ (\approx 16,7\text{ knop})
+\end{align*}
+
+% ---------------------------------------------------------------------
+\lfoppgave{2 -- Slepebåter}
+\lfdel{a}
+\begin{minipage}[t]{0.55\linewidth}
+Vi legger $x$-aksen langs trossen fra A og dekomponerer:
+\begin{align*}
+R_x &= 450 + 300\cos 50\degr = 642,8\enh{kN}\\
+R_y &= 300\sin 50\degr = 229,8\enh{kN}\\
+R &= \sqrt{R_x^2 + R_y^2} = \svar{683\enh{kN}}\\
+\tan\theta &= \frac{R_y}{R_x} \ \Rightarrow\ \theta = \svar{19,7\degr}
+\end{align*}
+Summen peker $19,7\degr$ fra trossen til A, inn mot trossen til B.
+(Cosinussetningen gir det samme: $R^2 = F_A^2 + F_B^2 + 2F_AF_B\cos 50\degr$.)
+\end{minipage}\hfill
+\begin{minipage}[t]{0.41\linewidth}
+\vspace{2mm}
+\begin{tikzpicture}[scale=0.62,>={Stealth[length=2.5mm]}]
+  \coordinate (O) at (0,0); \coordinate (FA) at (4.5,0); \coordinate (FB) at (50:3.0);
+  \coordinate (R) at ($(FA)+(FB)$);
+  \draw[dashed,gray] (FA) -- (R); \draw[dashed,gray] (FB) -- (R);
+  \draw[->,very thick] (O) -- (FA) node[below] {$\vec F_A$};
+  \draw[->,very thick] (O) -- (FB) node[left] {$\vec F_B$};
+  \draw[->,very thick,red!70!black] (O) -- (R) node[right] {$\vec R$};
+  \pic[draw,"\small $50\degr$",angle radius=9mm,angle eccentricity=1.45] {angle = FA--O--FB};
+  \pic[draw,red!70!black,"\small $\theta$",angle radius=16mm,angle eccentricity=1.2] {angle = FA--O--R};
+\end{tikzpicture}
+\end{minipage}
+
+\lfdel{b} Newtons 2.\ lov:
+\[ a = \frac{R}{m} = \frac{682,7\cdot 10^{3}\enh{N}}{8,0\cdot 10^{7}\enh{kg}} = \svar{8,53\cdot 10^{-3}\enh{m/s^2}} \]
+$2,0$ knop $= 1,029\enh{m/s}$, og fra ro: $t = \dfrac{v}{a} = \dfrac{1,029}{8,53\cdot 10^{-3}}\enh{s} = \svar{121\enh{s}}$ (ca.\ 2 minutter).
+
+\lfdel{c} Konstant fart betyr at summen av kreftene er null (Newtons 1.\ lov). Motstanden fra vannet er derfor like stor
+som summen av slepekreftene, men motsatt rettet: $\svar{683\enh{kN}}$.
+Effekten er $P = F\cdot v = 682,7\cdot 10^{3}\enh{N}\cdot 1,029\enh{m/s} = \svar{702\enh{kW}}$.
+
+\lfdel{d} Med like store krefter peker summen langs halveringslinjen, $10\degr$ fra hver tross:
+\[ R = 2F\cos 10\degr \ \Rightarrow\ F = \frac{682,7\enh{kN}}{2\cos 10\degr} = \svar{347\enh{kN}} \]
+Liten vinkel mellom trossene gir at nesten hele kraften fra hver slepebåt bidrar til summen.
+
+% ---------------------------------------------------------------------
+\lfoppgave{3 -- Proviantkasse på dekk}
+\lfdel{a} Fire krefter virker på kassen: tyngden $G = mg = 588,6\enh{N}$ (ned), normalkraften $N$ fra dekket (opp),
+trekkraften $\vec F$ ($30\degr$ over vannrett) og friksjonskraften $R$ (bakover, mot bevegelsen).
+\[ F_x = 180\cos 30\degr = \svar{156\enh{N}}, \qquad F_y = 180\sin 30\degr = \svar{90,0\enh{N}} \]
+
+\lfdel{b} Ingen akselerasjon, verken loddrett eller vannrett:
+\begin{align*}
+N + F_y - G = 0 &\ \Rightarrow\ N = 588,6 - 90,0\enh{N} = \svar{499\enh{N}}\\
+F_x - R = 0 &\ \Rightarrow\ R = \svar{156\enh{N}}, \qquad \mu_k = \frac{R}{N} = \frac{155,9}{498,6} = \svar{0,31}
+\end{align*}
+
+\lfdel{c} Når $F$ øker, øker også den loddrette komponenten $F_y$. Da blir normalkraften $N = G - F_y$ mindre, og
+dermed blir friksjonskraften $R = \mu_k N$ mindre.
+\begin{align*}
+F_x &= 240\cos 30\degr = 207,8\enh{N}, \quad F_y = 120\enh{N}, \quad N = 588,6 - 120 = 468,6\enh{N}\\
+R &= 0,313\cdot 468,6\enh{N} = 146,5\enh{N}\\
+a &= \frac{F_x - R}{m} = \frac{207,8 - 146,5}{60}\enh{m/s^2} = \svar{1,02\enh{m/s^2}}
+\end{align*}
+(Med avrundet $\mu_k = 0,31$ blir $a = 1,04\enh{m/s^2}$; begge godtas.)
+
+\lfdel{d} Kassen ligger på et skråplan med helning $\alpha$. Ved grensen er $G\sin\alpha = \mu_s\, G\cos\alpha$, altså
+\[ \tan\alpha_{\max} = \mu_s = 0,45 \ \Rightarrow\ \alpha_{\max} = \svar{24,2\degr} \]
+
+% ---------------------------------------------------------------------
+\lfoppgave{4 -- Fritt-fall livbåt}
+\lfdel{a} Høydetap langs skinna: $h_1 = 5,0\sin 35\degr = 2,868\enh{m}$.
+Normalkraft $N = mg\cos 35\degr = 52,2\enh{kN}$ og friksjon $R = \mu_k N = 5,22\enh{kN}$.
+Energibevaring med friksjonsarbeid:
+\begin{align*}
+\tfrac12 m v_1^2 &= mgh_1 - R\cdot s = 6500\cdot 9,81\cdot 2,868 - 5223\cdot 5,0 \enh{J} = 182,9\enh{kJ} - 26,1\enh{kJ} = 156,8\enh{kJ}\\
+v_1 &= \sqrt{\frac{2\cdot 156,8\cdot 10^{3}}{6500}}\enh{m/s} = \svar{6,94\enh{m/s}}
+\end{align*}
+(Kontroll med Newtons 2.\ lov: $a = g\sin 35\degr - \mu_k g\cos 35\degr = 4,82\enh{m/s^2}$ og $v_1^2 = 2as$ gir det samme.)
+
+\lfdel{b} Energibevaring i fritt fall (retningen på farten spiller ingen rolle for energien):
+\[ v_2 = \sqrt{v_1^2 + 2gH} = \sqrt{6,94^2 + 2\cdot 9,81\cdot 18}\enh{m/s} = \sqrt{48,2 + 353,2}\enh{m/s} = \svar{20,0\enh{m/s}} \]
+
+\lfdel{c} Arbeid--energi for den resulterende kraften: $\bar F_{\text{res}}\cdot s = \Delta E_k$.
+\[ \bar F_{\text{res}} = \frac{\tfrac12 m v_2^2}{s} = \frac{\tfrac12\cdot 6500\cdot 20,0^2}{4,0}\enh{N} = \svar{326\enh{kN}},
+\qquad \bar a = \frac{\bar F_{\text{res}}}{m} = 50,2\enh{m/s^2} \approx \svar{5,1\,g} \]
+
+\lfdel{d} Farten ved skinneenden har den loddrette komponenten $v_{0y} = 6,94\sin 35\degr = 3,98\enh{m/s}$ (nedover).
+Med positiv retning nedover:
+\[ 18 = 3,98\,t + \tfrac12\cdot 9,81\,t^2 \ \Rightarrow\ 4,905t^2 + 3,98t - 18 = 0 \ \Rightarrow\
+t = \frac{-3,98 + \sqrt{3,98^2 + 4\cdot 4,905\cdot 18}}{2\cdot 4,905}\enh{s} = \svar{1,55\enh{s}} \]
+
+% ---------------------------------------------------------------------
+\lfoppgave{5 -- Ubåt}
+\lfdel{a} $p = p_0 + \rho g d = 101,3\enh{kPa} + 1025\cdot 9,81\cdot 180\enh{Pa} = 101,3 + 1810\enh{kPa} = \svar{1,91\enh{MPa}}$,
+som er $1911/101,3 = \svar{18,9\enh{atm}}$.
+
+\lfdel{b} Lufttrykket inne opphever $p_0$ ute, så nettotrykket er $\Delta p = \rho g d = 1,81\cdot 10^{6}\enh{Pa}$.
+Arealet er $A = \pi(0,30\enh{m})^2 = 0,283\enh{m^2}$.
+\[ F = \Delta p\cdot A = 1,81\cdot 10^{6}\cdot 0,283\enh{N} = \svar{512\enh{kN}} \]
+\[ d_{\max} = \frac{F_{\max}}{A\rho g} = \frac{800\cdot 10^{3}}{0,283\cdot 1025\cdot 9,81}\enh{m} = \svar{281\enh{m}} \]
+
+\lfdel{c} Ubåten svever når oppdriften er lik tyngden, dvs.\ når totalmassen er lik massen av fortrengt vann:
+\[ m_{\text{tot}} = \rho V = 1025\cdot 1800\enh{kg} = 1,845\cdot 10^{6}\enh{kg}
+\ \Rightarrow\ m_{\text{ballast}} = 1,845\cdot 10^{6} - 1,78\cdot 10^{6}\enh{kg} = \svar{65\enh{tonn}} \]
+(Det tilsvarer $63\enh{m^3}$ sjøvann.)
+
+\lfdel{d} Oppdriften er uendret, så resultantkraften er tyngden av det ekstra vannet:
+\[ F_{\text{res}} = 2000\cdot 9,81\enh{N} = \svar{19,6\enh{kN}} \text{ (nedover)},\qquad
+a = \frac{F_{\text{res}}}{m} = \frac{19\,620}{1,847\cdot 10^{6}}\enh{m/s^2} = \svar{0,0106\enh{m/s^2}} \]
+Akselerasjonen er liten fordi hele ubåten (nesten $1850$ tonn) skal akselereres. Etter hvert vil vannmotstanden bremse.
+
+% ---------------------------------------------------------------------
+\lfoppgave{6 -- Brannslange}
+\lfdel{a} $A_1 = \pi(0,0325)^2 = 3,32\cdot 10^{-3}\enh{m^2}$ og $A_2 = \pi(0,011)^2 = 3,80\cdot 10^{-4}\enh{m^2}$.
+\[ v_1 = \frac{q}{A_1} = \frac{0,012}{3,32\cdot 10^{-3}}\enh{m/s} = \svar{3,62\enh{m/s}}, \qquad
+   v_2 = \frac{q}{A_2} = \svar{31,6\enh{m/s}} \]
+
+\lfdel{b} Bernoulli mellom slangen (1) og strålen (2) i samme høyde:
+\[ p_1 + \tfrac12\rho v_1^2 = p_0 + \tfrac12\rho v_2^2 \ \Rightarrow\
+p_1 = p_0 + \tfrac12\rho(v_2^2 - v_1^2) = 101,3\enh{kPa} + \tfrac12\cdot 1025\,(31,57^2 - 3,62^2)\enh{Pa} = \svar{605\enh{kPa}} \]
+Det er et overtrykk på ca.\ $504\enh{kPa}$, altså omtrent $5$ bar.
+
+\lfdel{c} All kinetisk energi går over til potensiell energi: $h = \dfrac{v_2^2}{2g} = \dfrac{31,57^2}{2\cdot 9,81}\enh{m} = \svar{50,8\enh{m}}$.
+
+\lfdel{d} Bernoulli fra pumpeutløpet (P) til punkt 1. Samme diameter gir samme fart, så fartsleddene faller bort:
+\[ p_P = p_1 + \rho g h = 605,3\enh{kPa} + 1025\cdot 9,81\cdot 6,0\enh{Pa} = 605,3 + 60,3\enh{kPa} = \svar{666\enh{kPa}} \]
+
+% ---------------------------------------------------------------------
+\lfoppgave{7 -- Vanntett dør}
+\lfdel{a} Om en akse gjennom massesenteret, parallell med høykanten, er $I_{cm} = \frac{1}{12}Mb^2$
+(tynn rektangulær plate, formelsamlingen). Hengselaksen ligger $b/2$ fra massesenteret, så Steiners sats gir
+\[ I = \tfrac{1}{12}Mb^2 + M\left(\tfrac{b}{2}\right)^2 = \tfrac13 Mb^2 = \tfrac13\cdot 160\cdot 0,80^2\enh{kg\,m^2} = \svar{34,1\enh{kg\,m^2}} \]
+
+\lfdel{b} $\omega = \dfrac{v}{b} = \dfrac{0,40}{0,80}\enh{rad/s} = 0,50\enh{rad/s}$. Uten friksjon er $\omega$ konstant:
+\[ t = \frac{\varphi}{\omega} = \frac{\pi/2}{0,50}\enh{s} = \svar{3,14\enh{s}} \]
+
+\lfdel{c} Rotasjonsenergien er $E = \tfrac12 I\omega^2 = \tfrac12\cdot 34,13\cdot 0,50^2\enh{J} = 4,27\enh{J}$, mens friksjonen
+over $90\degr$ tar $W = \tau\varphi = 1,5\cdot\frac{\pi}{2}\enh{J} = 2,36\enh{J}$. Siden $4,27\enh{J} > 2,36\enh{J}$, går døra igjen.
+
+Vinkelakselerasjonen (bremsende) er $\alpha = \tau/I = 1,5/34,13 = 0,0439\enh{rad/s^2}$, og
+\begin{align*}
+\varphi = \omega_0 t - \tfrac12\alpha t^2 &\ \Rightarrow\ 0,02197\,t^2 - 0,50\,t + 1,571 = 0\\
+&\ \Rightarrow\ t = \frac{0,50 - \sqrt{0,50^2 - 4\cdot 0,02197\cdot 1,571}}{2\cdot 0,02197}\enh{s} = \svar{3,76\enh{s}}
+\end{align*}
+Den minste roten er den fysiske (den andre ville vært etter at døra hadde snudd).
+
+\lfdel{d} Fra ro med konstant $\alpha$: $\varphi = \frac12\alpha t^2$, så
+\[ \alpha = \frac{2\varphi}{t^2} = \frac{2\cdot \pi/2}{2,5^2}\enh{rad/s^2} = 0,503\enh{rad/s^2}, \qquad
+   \tau = I\alpha = 34,13\cdot 0,503\enh{N\,m} = 17,2\enh{N\,m} \]
+\[ \tau = rF\sin\beta \ \Rightarrow\ F = \frac{\tau}{r\sin 60\degr} = \frac{17,16}{0,20\cdot\sin 60\degr}\enh{N} = \svar{99\enh{N}} \]
+
+% ---------------------------------------------------------------------
+\lfoppgave{8 -- Lastebom}
+\lfdel{a}
+\begin{minipage}[t]{0.52\linewidth}
+Kreftene på bommen: tyngden $G_b = 150\cdot 9,81 = 1472\enh{N}$ midt på, lasten $G_l = 800\cdot 9,81 = 7848\enh{N}$ i B,
+vaierkraften $T$ langs BC og hengselkraften $\vec A$ (komponentene $A_x$, $A_y$).
+
+Vaieren er $\sqrt{6,0^2 + 4,5^2} = 7,5\enh{m}$ lang, så vinkelen $\theta$ med bommen har $\sin\theta = 0,60$ og $\cos\theta = 0,80$.
+Momentlikevekt om A (hengselkraften har ingen arm):
+\begin{align*}
+T\sin\theta\cdot 6,0 &= G_b\cdot 3,0 + G_l\cdot 6,0\\
+T &= \frac{4415 + 47\,088}{3,6}\enh{N} = \svar{14,3\enh{kN}}
+\end{align*}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.44\linewidth}
+\vspace{1mm}
+\begin{tikzpicture}[scale=0.62,>={Stealth[length=2.5mm]}]
+  \coordinate (A) at (0,0); \coordinate (B) at (6,0);
+  \draw[line width=3pt,brown!60!black] (A) -- (B);
+  \fill[white,draw=black,thick] (A) circle (3pt);
+  \draw[->,very thick,red!70!black] (B) -- ++(-2.4,1.8) node[above] {$\vec T$};
+  \draw[->,very thick] (3,0) -- (3,-1.0) node[below] {$\vec G_b$};
+  \draw[->,very thick] (B) -- (6,-2.2) node[below] {$\vec G_l$};
+  \draw[->,very thick,blue!70!black] (A) -- (1.8,0) node[above,pos=0.8] {$A_x$};
+  \draw[->,very thick,blue!70!black] (A) -- (0,0.7) node[left] {$A_y$};
+  \draw[dashed,gray] (B) -- (7.2,0);
+  \node[below left] at (A) {A}; \node[above right] at (B) {B};
+  \coordinate (C) at (0,4.5);
+  \pic[draw,"\small $\theta$",angle radius=7mm,angle eccentricity=1.45] {angle = C--B--A};
+\end{tikzpicture}
+\end{minipage}
+
+\lfdel{b} Kraftlikevekt:
+\begin{align*}
+A_x - T\cos\theta = 0 &\ \Rightarrow\ A_x = 14\,306\cdot 0,80\enh{N} = 11,4\enh{kN} \text{ (bort fra masta, mot B)}\\
+A_y + T\sin\theta - G_b - G_l = 0 &\ \Rightarrow\ A_y = 9320 - 8584\enh{N} = 736\enh{N} \text{ (opp)}\\
+A &= \sqrt{A_x^2 + A_y^2} = \svar{11,5\enh{kN}}\\
+\tan\phi &= \frac{736}{11\,445} \ \Rightarrow\ \phi = \svar{3,7\degr} \text{ over horisontalen}
+\end{align*}
+
+\lfdel{c} Med $T = 20\enh{kN}$ i momentlikevekten:
+\[ 20\cdot 10^{3}\cdot 0,60\cdot 6,0 = 1472\cdot 3,0 + m\cdot 9,81\cdot 6,0 \ \Rightarrow\
+m = \frac{72\,000 - 4415}{58,86}\enh{kg} = 1148\enh{kg} \approx \svar{1,15\enh{tonn}} \]
+
+\lfdel{d} Når vaieren ryker, er det bare tyngden som gir dreiemoment om A. Treghetsmomentet til en stav om enden
+finner vi med Steiner: $I_A = \frac{1}{12}ML^2 + M\left(\frac{L}{2}\right)^2 = \frac13 ML^2 = \frac13\cdot 150\cdot 6,0^2 = 1800\enh{kg\,m^2}$.
+\[ \alpha = \frac{\tau}{I_A} = \frac{150\cdot 9,81\cdot 3,0}{1800}\enh{rad/s^2} = \svar{2,45\enh{rad/s^2}}, \qquad
+   a_{\text{tupp}} = \alpha L = 2,45\cdot 6,0\enh{m/s^2} = \svar{14,7\enh{m/s^2}} \]
+Tuppen får større akselerasjon enn $g$ (faktisk $\frac32 g$): den faller raskere enn en stein som slippes fritt.
+En gjenstand som ligger løst på tuppen, ville derfor «lette» fra bommen.
+\fi
+
+\end{document}

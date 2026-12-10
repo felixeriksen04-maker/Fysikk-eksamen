@@ -1,0 +1,12 @@
+# LaTeX-bygg (PDF-ene som skal deles ligger i docs/pdf/)
+latex/build/
+*.aux
+*.log
+*.out
+*.synctex.gz
+
+# Python og systemfiler
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

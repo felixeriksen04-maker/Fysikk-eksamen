@@ -1,0 +1,174 @@
+#!/usr/bin/env python3
+"""Lager README.md og oppgaver/eksamen-N.md fra docs/data/eksamener.json.
+
+Bruk (fra roten av repoet):
+    python3 verktoy/lag_sider.py
+
+Sidene skal være lette å navigere på GitHub: oversiktstabeller med lenker,
+én side per eksamen med fasit i sammenleggbare bokser, og en indeks etter tema.
+"""
+import json
+import re
+from pathlib import Path
+
+ROT = Path(__file__).resolve().parent.parent
+DATA = json.loads((ROT / "docs/data/eksamener.json").read_text(encoding="utf8"))
+REPO_SIDER = "https://felixeriksen04-maker.github.io/proveeksamener-fysikk/"
+
+KONSTANTER = ("g = 9,81 m/s², ρ<sub>sjø</sub> = 1025 kg/m³, ρ<sub>ferskvann</sub> = 1000 kg/m³, "
+              "ρ<sub>luft</sub> = 1,24 kg/m³, p<sub>0</sub> = 101,3 kPa = 1 atm, "
+              "1 nm = 1852 m, 1 knop = 0,5144 m/s")
+STJ = "**(\\*)**"
+
+
+def md(html):
+    """HTML-feltene fra build_data.py → trygg GitHub-markdown (tagger beholdes, tekst escapes)."""
+    html = re.sub(r'<span class="vec">(.*?)</span>', lambda m: "$\\overrightarrow{" + m.group(1) + "}$", html)
+    deler = re.split(r"(<[^>]+>|\$\\overrightarrow\{[^}]*\}\$)", html)
+    ut = []
+    for d in deler:
+        if d.startswith("<") or d.startswith("$"):
+            ut.append(d)
+        else:
+            ut.append(re.sub(r"([\\`*_\[\]|~$])", r"\\\1", d))
+    return "".join(ut)
+
+
+def stor(t):
+    return t[:1].upper() + t[1:]
+
+
+def pdf(e, lf=False):
+    return f"docs/pdf/{e['pdfLf'] if lf else e['pdf']}"
+
+
+def eksamen_side(e):
+    n = e["nr"]
+    antall = len(DATA["eksamener"])
+    nav = ["[← Oversikt](../README.md)",
+           f"[Oppgavesett (PDF)](../{pdf(e)})",
+           f"[Løsningsforslag (PDF)](../{pdf(e, True)})"]
+    if n > 1:
+        nav.append(f"[← Prøveeksamen {n - 1}](eksamen-{n - 1}.md)")
+    if n < antall:
+        nav.append(f"[Prøveeksamen {n + 1} →](eksamen-{n + 1}.md)")
+    l = ['<a name="topp"></a>', "", f"# Prøveeksamen {n}", "", " · ".join(nav), "",
+         f"**Tid:** 5 timer · **Hjelpemidler:** godkjent kalkulator og utdelt formelsamling  ",
+         f"**Konstanter:** {KONSTANTER}", "",
+         f"> Deloppgaver merket {STJ} er på nivå med stjerneoppgavene i ukeoppgavene. "
+         "Prøv selv først, åpne så «Fasit» under deloppgaven, og se løsningsforslaget for hele utregningen.",
+         "", "| Nr | Oppgave | Tema | Uke | Vekt |", "|---:|---|---|---|---:|"]
+    for o in e["oppgaver"]:
+        stj = f" {STJ}" if o["stjerne"] else ""
+        l.append(f"| {o['nr']} | [{o['tittel']}](#oppgave-{o['nr']}){stj} | {stor(o['tema'])} | "
+                 f"{', '.join(map(str, o['uker']))} | {o['vekt']} % |")
+    l += ["", "---", ""]
+    for o in e["oppgaver"]:
+        meta = f"*{stor(o['tema'])} · uke {', '.join(map(str, o['uker']))} · vekt {o['vekt']} %*"
+        if o["stjerne"]:
+            meta += f" · {STJ} " + ("hele oppgaven" if o["helStjerne"] else "noen deloppgaver")
+        l += [f'<a name="oppgave-{o["nr"]}"></a>', "", f"## Oppgave {o['nr']} – {o['tittel']}", "", meta, "",
+              md(o["introHtml"]), ""]
+        if o["figur"]:
+            l += [f"> **Figur:** se [oppgavesettet (PDF)](../{pdf(e)}), side {o['side']}.", ""]
+        for p in o["deler"]:
+            stj = f"{STJ} " if p["stjerne"] else ""
+            l += [f"**{p['bokstav']})** {stj}{md(p['html'])}", "",
+                  f"<details><summary>Fasit {p['bokstav']})</summary>", "", md(p["fasitHtml"]), "", "</details>", ""]
+        l += [f"Hele utregningen står i [løsningsforslaget (PDF)](../{pdf(e, True)}), side {o['sideLf']}. "
+              "[Til toppen ↑](#topp)", "", "---", ""]
+    l += ["*Øvingssett for egentrening – ikke en offisiell eksamen.*", ""]
+    return "\n".join(l)
+
+
+def readme():
+    ek = DATA["eksamener"]
+    alle = [(e, o) for e in ek for o in e["oppgaver"]]
+    l = ["# Prøveeksamener i fysikk – ING2321 Fysikk for navigatører 1", "",
+         "Fem prøveeksamener med fasit og løsningsforslag, laget for å øve til eksamen. Oppgavene er vinklet mot "
+         "maritime situasjoner og bygger på temaene fra ukeoppgavene. Hvert sett har 8 hovedoppgaver med 3–4 "
+         f"deloppgaver, og deloppgaver merket {STJ} er på nivå med stjerneoppgavene.", "",
+         "> Øvingssett for egentrening – ikke en offisiell eksamen.", "",
+         "**Gå til:** [Eksamenene](#s-eksamener) · [Oppgaver etter tema](#s-tema) · [Nettappen](#s-app) · "
+         "[Slik kan du øve](#s-tips) · [Innhold](#s-innhold) · [Bygge selv](#s-bygge)", "",
+         '<a name="s-eksamener"></a>', "", "## Eksamenene", "",
+         "| Sett | Oppgavesett | Med løsningsforslag | Les på GitHub | Oppgaver med (\\*) |",
+         "|---|---|---|---|---|"]
+    for e in ek:
+        stj = ", ".join(str(o["nr"]) for o in e["oppgaver"] if o["stjerne"])
+        l.append(f"| **Prøveeksamen {e['nr']}** | [PDF ({e['sider']} s.)]({pdf(e)}) | "
+                 f"[PDF ({e['siderLf']} s.)]({pdf(e, True)}) | [Eksamen {e['nr']}](oppgaver/eksamen-{e['nr']}.md) | {stj} |")
+    l += ["", "Klikk på et sett under for å se oppgavene i det.", ""]
+    for e in ek:
+        l += [f"<details><summary><b>Prøveeksamen {e['nr']}</b> – oppgavene</summary>", "",
+              "| Nr | Oppgave | Tema | Uke | Vekt |", "|---:|---|---|---|---:|"]
+        for o in e["oppgaver"]:
+            stj = f" {STJ}" if o["stjerne"] else ""
+            l.append(f"| {o['nr']} | [{o['tittel']}](oppgaver/eksamen-{e['nr']}.md#oppgave-{o['nr']}){stj} | "
+                     f"{stor(o['tema'])} | {', '.join(map(str, o['uker']))} | {o['vekt']} % |")
+        l += ["", "</details>", ""]
+
+    l += ['<a name="s-tema"></a>', "", "## Oppgaver etter tema", "",
+          "Hver uke i kurset med oppgavene som bygger på den. En oppgave kan høre til flere uker.", ""]
+    for k, navn in DATA["uker"].items():
+        uke = int(k)
+        treff = [(e, o) for e, o in alle if uke in o["uker"]]
+        l += [f"<details><summary><b>Uke {uke} – {navn}</b> ({len(treff)} oppgaver)</summary>", ""]
+        for e, o in treff:
+            stj = f" {STJ}" if o["stjerne"] else ""
+            l.append(f"- [Prøveeksamen {e['nr']}, oppgave {o['nr']}: {o['tittel']}]"
+                     f"(oppgaver/eksamen-{e['nr']}.md#oppgave-{o['nr']}) – {o['tema']}, {o['vekt']} %{stj}")
+        l += ["", "</details>", ""]
+
+    l += ['<a name="s-app"></a>', "", "## Nettappen", "",
+          "I `docs/` ligger en liten nettapp for å øve med settene. Den har:", "",
+          "- eksamensklokke på 5 timer som teller videre selv om du lukker fanen",
+          "- oversikt over oppgavene i hvert sett, og fasit du kan vise for én deloppgave om gangen",
+          "- «Øv på tema»: alle oppgavene som bygger på én uke, på tvers av settene",
+          f"- filter som viser bare oppgavene med {STJ}",
+          "- «Marker som ferdig» og en fremdriftslinje (lagres bare i nettleseren din)",
+          "- lenker rett til riktig side i PDF-ene, og piltastene ← → for å bla mellom oppgavene", "",
+          "**Bruke den på din egen maskin:** Last ned repoet (grønn **Code**-knapp → **Download ZIP**), pakk ut "
+          "og åpne `docs/index.html` i nettleseren. Den virker uten internett.", "",
+          "**Bruke den som nettside:** Repoet er privat. Gjør det offentlig (**Settings → General → Change "
+          "visibility**) og slå på GitHub Pages (**Settings → Pages → Deploy from a branch**, velg `main` og "
+          f"`/docs`). Etter et par minutter ligger appen på {REPO_SIDER}. "
+          "GitHub Pages for private repoer krever et betalt GitHub-abonnement.", "",
+          '<a name="s-tips"></a>', "", "## Slik kan du øve", "",
+          "1. Ta et helt sett på 5 timer med klokka i appen, med bare kalkulator og formelarket dere får utdelt.",
+          "2. Rett med fasitsvarene, og les løsningsforslaget for oppgavene du bommet på.",
+          "3. Bruk [oppgaver etter tema](#s-tema) til å drille temaene du er usikker på.",
+          f"4. Øv på oppgavene med {STJ} til slutt. Prøveeksamen 5 har flest av dem.", "",
+          '<a name="s-innhold"></a>', "", "## Innhold i repoet", "",
+          "```text",
+          "README.md              denne oversikten",
+          "oppgaver/              én side per eksamen med alle oppgavene og fasit",
+          "docs/index.html        nettappen (åpnes i nettleseren)",
+          "docs/pdf/              oppgavesett og løsningsforslag som PDF",
+          "docs/data/             oppgavene som data (eksamener.json og eksamener.js)",
+          "latex/                 LaTeX-kildene, byggeskript og fasitkontroll",
+          "verktoy/               skript som lager data og sider fra LaTeX-kildene",
+          "```", "",
+          '<a name="s-bygge"></a>', "", "## Bygge selv", "",
+          "Endrer du en oppgave i `latex/`, bygger du alt på nytt slik:", "",
+          "```bash",
+          "cd latex && ./build.sh && cd ..                         # PDF-ene (./build.sh 3 bygger bare eksamen 3)",
+          "python3 verktoy/build_data.py latex docs/pdf docs/data   # data til nettappen",
+          "python3 verktoy/lag_sider.py                             # README og oppgavesidene",
+          "python3 latex/fasitkontroll.py                           # regner ut alle tallsvarene på nytt",
+          "```", "",
+          "Det krever TeX Live (pdflatex med pgfplots og tcolorbox), poppler-utils (`pdfinfo`, `pdftotext`) og Python 3.",
+          ""]
+    return "\n".join(l)
+
+
+def main():
+    (ROT / "oppgaver").mkdir(exist_ok=True)
+    for e in DATA["eksamener"]:
+        (ROT / f"oppgaver/eksamen-{e['nr']}.md").write_text(eksamen_side(e), encoding="utf8")
+    (ROT / "README.md").write_text(readme(), encoding="utf8")
+    print("Skrev README.md og", len(DATA["eksamener"]), "oppgavesider i oppgaver/")
+
+
+if __name__ == "__main__":
+    main()
