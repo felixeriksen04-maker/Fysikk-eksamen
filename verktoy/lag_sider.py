@@ -13,7 +13,9 @@ from pathlib import Path
 
 ROT = Path(__file__).resolve().parent.parent
 DATA = json.loads((ROT / "docs/data/eksamener.json").read_text(encoding="utf8"))
-REPO_SIDER = "https://felixeriksen04-maker.github.io/proveeksamener-fysikk/"
+_TR = ROT / "docs/data/trening.json"
+TRENING = json.loads(_TR.read_text(encoding="utf8")) if _TR.exists() else None
+REPO_SIDER = "https://felixeriksen04-maker.github.io/Fysikk-eksamen/"
 
 KONSTANTER = ("g = 9,81 m/s², ρ<sub>sjø</sub> = 1025 kg/m³, ρ<sub>ferskvann</sub> = 1000 kg/m³, "
               "ρ<sub>luft</sub> = 1,24 kg/m³, p<sub>0</sub> = 101,3 kPa = 1 atm, "
@@ -88,8 +90,11 @@ def readme():
          "Fem prøveeksamener med fasit og løsningsforslag, laget for å øve til eksamen. Oppgavene er vinklet mot "
          "maritime situasjoner og bygger på temaene fra ukeoppgavene. Hvert sett har 8 hovedoppgaver med 3–4 "
          f"deloppgaver, og deloppgaver merket {STJ} er på nivå med stjerneoppgavene.", "",
+         "I tillegg er det 24 treningsoppgaver med hint og fullstendig løsning i krefter på skråplan, statikk, "
+         "hydrodynamikk og rotasjonsdynamikk.", "",
          "> Øvingssett for egentrening – ikke en offisiell eksamen.", "",
-         "**Gå til:** [Eksamenene](#s-eksamener) · [Oppgaver etter tema](#s-tema) · [Nettappen](#s-app) · "
+         f"**Åpne appen:** {REPO_SIDER}", "",
+         "**Gå til:** [Eksamenene](#s-eksamener) · [Treningsoppgaver](#s-trening) · [Oppgaver etter tema](#s-tema) · [Nettappen](#s-app) · "
          "[Slik kan du øve](#s-tips) · [Innhold](#s-innhold) · [Bygge selv](#s-bygge)", "",
          '<a name="s-eksamener"></a>', "", "## Eksamenene", "",
          "| Sett | Oppgavesett | Med løsningsforslag | Les på GitHub | Oppgaver med (\\*) |",
@@ -108,6 +113,16 @@ def readme():
                      f"{stor(o['tema'])} | {', '.join(map(str, o['uker']))} | {o['vekt']} % |")
         l += ["", "</details>", ""]
 
+    if TRENING:
+        l += ['<a name="s-trening"></a>', "", "## Treningsoppgaver", "",
+              "Seks oppgaver per tema, fra grunnleggende til stjernenivå. Hver deloppgave har hint, fasit og "
+              "løsningsforslag steg for steg. I appen åpner du dem under **Treningsoppgaver**.", "",
+              "| Tema | Hva du øver på | Les på GitHub | I appen |", "|---|---|---|---|"]
+        for t in TRENING["temaer"]:
+            l.append(f"| **{t['tittel']}** | {t['kort']} | [{len(t['oppgaver'])} oppgaver](oppgaver/trening-{t['id']}.md) | "
+                     f"[Åpne]({REPO_SIDER}#/trening/{t['id']}) |")
+        l += ["", "Oppgave 2 i *Krefter på skråplan* er bygd opp som oppgave 4 på eksamen høsten 2025.", ""]
+
     l += ['<a name="s-tema"></a>', "", "## Oppgaver etter tema", "",
           "Hver uke i kurset med oppgavene som bygger på den. En oppgave kan høre til flere uker.", ""]
     for k, navn in DATA["uker"].items():
@@ -125,27 +140,27 @@ def readme():
           "- eksamensklokke på 5 timer som teller videre selv om du lukker fanen",
           "- oversikt over oppgavene i hvert sett, og fasit du kan vise for én deloppgave om gangen",
           "- «Øv på tema»: alle oppgavene som bygger på én uke, på tvers av settene",
+          "- «Treningsoppgaver»: 24 oppgaver med figur, hint, fasit og løsning steg for steg",
           f"- filter som viser bare oppgavene med {STJ}",
           "- «Marker som ferdig» og en fremdriftslinje (lagres bare i nettleseren din)",
           "- lenker rett til riktig side i PDF-ene, og piltastene ← → for å bla mellom oppgavene", "",
           "**Bruke den på din egen maskin:** Last ned repoet (grønn **Code**-knapp → **Download ZIP**), pakk ut "
           "og åpne `docs/index.html` i nettleseren. Den virker uten internett.", "",
-          "**Bruke den som nettside:** Repoet er privat. Gjør det offentlig (**Settings → General → Change "
-          "visibility**) og slå på GitHub Pages (**Settings → Pages → Deploy from a branch**, velg `main` og "
-          f"`/docs`). Etter et par minutter ligger appen på {REPO_SIDER}. "
-          "GitHub Pages for private repoer krever et betalt GitHub-abonnement.", "",
+          f"**Bruke den som nettside:** Appen ligger på {REPO_SIDER} (GitHub Pages fra grenen `main`). "
+          "Etter en endring tar det et par minutter før nettsiden er oppdatert.", "",
           '<a name="s-tips"></a>', "", "## Slik kan du øve", "",
           "1. Ta et helt sett på 5 timer med klokka i appen, med bare kalkulator og formelarket dere får utdelt.",
           "2. Rett med fasitsvarene, og les løsningsforslaget for oppgavene du bommet på.",
-          "3. Bruk [oppgaver etter tema](#s-tema) til å drille temaene du er usikker på.",
+          "3. Bruk [treningsoppgavene](#s-trening) og [oppgaver etter tema](#s-tema) til å drille temaene du er usikker på.",
           f"4. Øv på oppgavene med {STJ} til slutt. Prøveeksamen 5 har flest av dem.", "",
           '<a name="s-innhold"></a>', "", "## Innhold i repoet", "",
           "```text",
           "README.md              denne oversikten",
-          "oppgaver/              én side per eksamen med alle oppgavene og fasit",
+          "oppgaver/              én side per eksamen og per treningstema, med fasit og løsning",
           "docs/index.html        nettappen (åpnes i nettleseren)",
           "docs/pdf/              oppgavesett og løsningsforslag som PDF",
-          "docs/data/             oppgavene som data (eksamener.json og eksamener.js)",
+          "docs/data/             oppgavene som data (eksamener.* og trening.*)",
+          "docs/trening/fig/      figurene til treningsoppgavene (SVG)",
           "latex/                 LaTeX-kildene, byggeskript og fasitkontroll",
           "verktoy/               skript som lager data og sider fra LaTeX-kildene",
           "```", "",
@@ -154,6 +169,7 @@ def readme():
           "```bash",
           "cd latex && ./build.sh && cd ..                         # PDF-ene (./build.sh 3 bygger bare eksamen 3)",
           "python3 verktoy/build_data.py latex docs/pdf docs/data   # data til nettappen",
+          "python3 verktoy/lag_trening.py                           # treningsoppgaver, figurer og sidene deres",
           "python3 verktoy/lag_sider.py                             # README og oppgavesidene",
           "python3 latex/fasitkontroll.py                           # regner ut alle tallsvarene på nytt",
           "```", "",

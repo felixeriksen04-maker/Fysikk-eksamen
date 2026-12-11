@@ -7,11 +7,14 @@
  *   #/eksamen/2      Prøveeksamen 2
  *   #/eksamen/2/5    Prøveeksamen 2, oppgave 5
  *   #/tema/4         alle oppgaver som bygger på uke 4
+ *   #/trening/hydro    treningsoppgaver i hydrodynamikk (data/trening.js, lages med verktoy/lag_trening.py)
+ *   #/trening/hydro/3  treningsoppgave 3 i hydrodynamikk
  */
 (function () {
   'use strict';
 
   var D = window.EKSAMENER;
+  var TR = window.TRENING || { temaer: [] };
   var NOKKEL = 'proveeksamener-fysikk-v1';
   var FULL_TID = 5 * 60 * 60;
   var smal = window.matchMedia('(max-width: 860px)');
@@ -22,7 +25,9 @@
     bilde: '<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/>',
     venstre: '<path d="M15 6l-6 6 6 6"/>',
     hoyre: '<path d="M9 6l6 6-6 6"/>',
-    oye: '<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>'
+    oye: '<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+    hint: '<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.5 1.1 1.3 1.1 2.2h5c0-.9.4-1.7 1.1-2.2A6 6 0 0 0 12 3z"/>',
+    liste: '<path d="M9 6h12M9 12h12M9 18h12"/><path d="M4 6h.01M4 12h.01M4 18h.01"/>'
   };
 
   // ---------- små hjelpere ----------
@@ -73,7 +78,7 @@
   }
   var lagret = les();
   var S = {
-    modus: 'eksamen', eks: 1, opp: 1, uke: 1,
+    modus: 'eksamen', eks: 1, opp: 1, uke: 1, tr: null, trNr: 1,
     bareStjerne: !!lagret.bareStjerne,
     ferdig: lagret.ferdig || {},
     vist: {},        // åpne fasitsvar, nøkkel "eksamen-oppgave-bokstav"
@@ -134,6 +139,11 @@
     if (h[0] === 'tema' && D.uker[String(a)]) {
       S.modus = 'tema';
       S.uke = a;
+    } else if (h[0] === 'trening' && trTema(h[1])) {
+      S.modus = 'trening';
+      S.tr = h[1];
+      var m = trTema(h[1]).oppgaver.length;
+      S.trNr = b >= 1 && b <= m ? b : 1;
     } else if (h[0] === 'eksamen' && a >= 1 && a <= D.eksamener.length) {
       S.modus = 'eksamen';
       S.eks = a;
@@ -153,6 +163,27 @@
       if (e > 1) { e -= 1; o = D.eksamener[e - 1].oppgaver.length; } else return null;
     }
     return { e: e, o: o };
+  }
+
+  // ---------- treningsoppgaver: hjelpere ----------
+  function trTema(id) { return TR.temaer.filter(function (t) { return t.id === id; })[0]; }
+  function trLenke(id, nr) { return '#/trening/' + id + (nr ? '/' + nr : ''); }
+  function trNokkel(id, nr) { return 't-' + id + '-' + nr; }
+  function trStjerne(o) { return o.niva.indexOf('(*)') >= 0 || o.deler.some(function (p) { return p.s; }); }
+  function trAntallFerdig(t) { return t.oppgaver.filter(function (o) { return S.ferdig[trNokkel(t.id, o.nr)]; }).length; }
+  function naboTrening(retning) {
+    var i = TR.temaer.indexOf(trTema(S.tr)), o = S.trNr + retning;
+    if (o > TR.temaer[i].oppgaver.length) {
+      if (i < TR.temaer.length - 1) { i += 1; o = 1; } else return null;
+    }
+    if (o < 1) {
+      if (i > 0) { i -= 1; o = TR.temaer[i].oppgaver.length; } else return null;
+    }
+    return { t: TR.temaer[i], o: o };
+  }
+  function nivaBrikke(o) {
+    var k = /^Grunn/.test(o.niva) ? 'niva-grunn' : /^Middels/.test(o.niva) ? 'niva-middels' : /eksamen/.test(o.niva) ? 'niva-eks' : 'brikke-stj';
+    return el('span', { class: 'brikke ' + k, text: o.niva });
   }
 
   // ---------- meny ----------
@@ -175,6 +206,26 @@
       el('h2', { id: 'meny-eks', class: 'meny-overskrift', text: 'Eksamener' }),
       eksListe
     ]));
+
+    if (TR.temaer.length) {
+      var trListe = el('ul', { class: 'valg-liste' });
+      TR.temaer.forEach(function (t) {
+        var valgt = S.modus === 'trening' && S.tr === t.id;
+        trListe.appendChild(el('li', null, [
+          el('a', { class: 'valg', href: trLenke(t.id), 'aria-current': valgt ? 'page' : null }, [
+            el('span', { class: 'valg-tekst' }, [
+              el('span', { class: 'valg-tittel', text: t.tittel }),
+              el('span', { class: 'valg-under', text: t.kort })
+            ]),
+            el('span', { class: 'valg-meta' }, [trAntallFerdig(t) + '/' + t.oppgaver.length, el('span', { class: 'skjult', text: ' ferdig' })])
+          ])
+        ]));
+      });
+      m.appendChild(el('section', { class: 'kort meny-del', 'aria-labelledby': 'meny-tr' }, [
+        el('h2', { id: 'meny-tr', class: 'meny-overskrift', text: 'Treningsoppgaver' }),
+        trListe
+      ]));
+    }
 
     var ukeListe = el('ul', { class: 'valg-liste' });
     Object.keys(D.uker).forEach(function (k) {
@@ -221,7 +272,7 @@
         class: 'fremdrift', role: 'progressbar', 'aria-labelledby': 'fremdrift-tekst',
         'aria-valuemin': '0', 'aria-valuemax': String(TOTALT), 'aria-valuenow': String(ferdig)
       }, [el('div', { class: 'fremdrift-fyll', style: 'width:' + pst + '%' })]),
-      ferdig > 0 ? el('button', {
+      Object.keys(S.ferdig).length > 0 ? el('button', {
         type: 'button', class: 'lenke-knapp',
         onclick: function () {
           if (window.confirm('Vil du fjerne alle ferdig-markeringer?')) { S.ferdig = {}; lagre(); tegn(); }
@@ -421,27 +472,180 @@
     })));
   }
 
+  // ---------- treningsoppgaver ----------
+  function tegnTrening(main) {
+    var t = trTema(S.tr);
+    var o = t.oppgaver[S.trNr - 1];
+    main.appendChild(el('section', { class: 'kort eks-hode', 'aria-labelledby': 'side-tittel' }, [
+      el('div', null, [
+        el('p', { class: 'kicker', text: 'Treningsoppgaver · ' + t.kort }),
+        el('h2', { id: 'side-tittel', tabindex: '-1', text: t.tittel }),
+        el('p', { class: 'dempet', text: t.intro + ' Prøv selv først, og bruk hint, fasit og løsning når du trenger det.' })
+      ]),
+      el('details', { class: 'konstanter formler' }, [
+        el('summary', null, ['Formler og fremgangsmåte']),
+        el('div', { class: 'formel-rad' }, [
+          el('div', null, [
+            el('h3', { class: 'liten-overskrift', text: 'Formler' }),
+            el('ul', null, t.formler.map(function (f) { return el('li', { html: f }); }))
+          ]),
+          el('div', null, [
+            el('h3', { class: 'liten-overskrift', text: 'Slik går du fram' }),
+            el('ol', null, t.metode.map(function (f) { return el('li', { html: f }); }))
+          ])
+        ])
+      ])
+    ]));
+
+    var tbody = el('tbody');
+    t.oppgaver.filter(function (x) { return !S.bareStjerne || trStjerne(x) || x.nr === S.trNr; }).forEach(function (x) {
+      var valgt = x.nr === S.trNr, ferdig = !!S.ferdig[trNokkel(t.id, x.nr)];
+      tbody.appendChild(el('tr', { class: valgt ? 'valgt' : null }, [
+        el('th', { scope: 'row' }, [el('span', { class: 'nr', text: String(x.nr) })]),
+        el('td', null, [
+          el('a', { href: trLenke(t.id, x.nr), 'aria-current': valgt ? 'true' : null, text: x.tittel }),
+          trStjerne(x) ? el('span', { class: 'stj', text: ' (*)' }) : null
+        ]),
+        el('td', { class: 'kol-tema' }, [nivaBrikke(x)]),
+        el('td', null, [ferdig
+          ? el('span', { class: 'status ferdig' }, [ikon('hake', 16), 'Ferdig'])
+          : el('span', { class: 'status', text: valgt ? 'Åpen' : '–' })])
+      ]));
+    });
+    main.appendChild(el('div', { class: 'tabell-boks' }, [
+      el('table', { class: 'tabell' }, [
+        el('caption', { text: S.bareStjerne ? 'Oppgaver med (*)' : 'Alle oppgaver i temaet' }),
+        el('thead', null, [el('tr', null, [
+          el('th', { scope: 'col', style: 'width:8%', text: 'Nr.' }),
+          el('th', { scope: 'col', style: 'width:50%', text: 'Oppgave' }),
+          el('th', { scope: 'col', class: 'kol-tema', style: 'width:26%', text: 'Nivå' }),
+          el('th', { scope: 'col', style: 'width:16%', text: 'Status' })
+        ])]),
+        tbody
+      ])
+    ]));
+
+    main.appendChild(tegnTreningOppgave(t, o));
+  }
+
+  function tegnTreningOppgave(t, o) {
+    var alle = [];
+
+    function bryter(nokkel, etikett, ikonNavn, klasse, innhold) {
+      var id = 'tr-' + nokkel;
+      var apen = !!S.vist[nokkel];
+      var boks = el('div', { id: id, class: klasse, hidden: !apen }, innhold);
+      var knapp = el('button', { type: 'button', class: 'knapp knapp-omriss', 'aria-expanded': apen ? 'true' : 'false', 'aria-controls': id },
+        [ikon(ikonNavn), el('span', { text: (apen ? 'Skjul ' : 'Vis ') + etikett })]);
+      function sett(vis) {
+        S.vist[nokkel] = vis;
+        boks.hidden = !vis;
+        knapp.setAttribute('aria-expanded', vis ? 'true' : 'false');
+        knapp.lastChild.textContent = (vis ? 'Skjul ' : 'Vis ') + etikett;
+      }
+      knapp.addEventListener('click', function () { sett(boks.hidden); });
+      var b = { knapp: knapp, boks: boks, sett: sett };
+      alle.push(b);
+      return b;
+    }
+
+    var deler = el('ol', { class: 'deler' }, o.deler.map(function (p) {
+      var grunn = t.id + '-' + o.nr + '-' + p.b;
+      var hint = p.hint ? bryter('h-' + grunn, 'hint', 'hint', 'hint', [el('strong', { text: 'Hint: ' }), el('span', { html: p.hint })]) : null;
+      var fasit = bryter('f-' + grunn, 'fasit', 'oye', 'fasit', [el('span', { text: 'Fasit: ' }), el('span', { html: p.svar })]);
+      var steg = p.steg.map(function (st) { return el('p', { class: st.t === 'eq' ? 'ligning' : null, html: st.h }); });
+      if (p.figur) steg.unshift(el('img', { src: p.figur, alt: 'Figur der kreftene er tegnet inn', loading: 'lazy' }));
+      steg.unshift(el('p', { class: 'kicker', text: 'Løsningsforslag ' + p.b + ')' }));
+      steg.push(el('p', { class: 'svar-linje' }, [el('strong', { text: 'Svar: ' }), el('span', { html: p.svar })]));
+      var losning = bryter('l-' + grunn, 'løsning', 'liste', 'losning', steg);
+      return el('li', { class: 'del' }, [
+        el('div', { class: 'del-hode' }, [
+          el('span', { class: 'bokstav', 'aria-hidden': 'true', text: p.b }),
+          el('div', { class: 'del-tekst' }, [
+            el('span', { class: 'skjult', text: p.b + ')' }),
+            p.s ? el('span', { class: 'merke-stj', text: '(*) stjernenivå' }) : null,
+            el('p', { html: p.q })
+          ])
+        ]),
+        el('div', { class: 'del-knapper' }, [hint ? hint.knapp : null, fasit.knapp, losning.knapp]),
+        hint ? hint.boks : null, fasit.boks, losning.boks
+      ]);
+    }));
+
+    var forrige = naboTrening(-1), neste = naboTrening(1);
+    var nokkel = trNokkel(t.id, o.nr);
+    var ferdig = !!S.ferdig[nokkel];
+    var ferdigKnapp = el('button', { type: 'button', id: 'ferdig-knapp', class: 'knapp knapp-omriss', 'aria-pressed': ferdig ? 'true' : 'false' },
+      [ferdig ? ikon('hake') : null, ferdig ? 'Ferdig' : 'Marker som ferdig']);
+    ferdigKnapp.addEventListener('click', function () {
+      if (ferdig) delete S.ferdig[nokkel]; else S.ferdig[nokkel] = true;
+      lagre();
+      tegn();
+      $('ferdig-knapp').focus();
+    });
+    var losninger = alle.filter(function (b) { return /^tr-l-/.test(b.boks.id); });
+    var alleKnapp = el('button', { type: 'button', class: 'knapp knapp-noytral' }, ['Vis alle løsninger']);
+    alleKnapp.addEventListener('click', function () {
+      var vis = losninger.some(function (b) { return b.boks.hidden; });
+      losninger.forEach(function (b) { b.sett(vis); });
+      alleKnapp.textContent = vis ? 'Skjul alle løsninger' : 'Vis alle løsninger';
+    });
+    if (losninger.every(function (b) { return !b.boks.hidden; })) alleKnapp.textContent = 'Skjul alle løsninger';
+
+    function navLenke(nabo, tekst, ikonNavn, foran) {
+      if (!nabo) return el('span', { class: 'knapp deaktivert', 'aria-disabled': 'true' }, foran ? [ikon(ikonNavn), tekst] : [tekst, ikon(ikonNavn)]);
+      var hint = nabo.t.id !== t.id ? ' (' + nabo.t.tittel + ')' : '';
+      return el('a', { class: 'knapp knapp-noytral', href: trLenke(nabo.t.id, nabo.o) },
+        foran ? [ikon(ikonNavn), tekst + hint] : [tekst + hint, ikon(ikonNavn)]);
+    }
+
+    return el('article', { class: 'kort oppgave', id: 'oppgave', 'aria-labelledby': 'oppgave-tittel' }, [
+      el('div', { class: 'oppgave-hode' }, [
+        el('div', null, [
+          el('p', { class: 'kicker', text: t.tittel + ' · Oppgave ' + o.nr + ' av ' + t.oppgaver.length }),
+          el('h3', { id: 'oppgave-tittel', tabindex: '-1', text: o.tittel })
+        ]),
+        el('div', { class: 'brikker' }, [nivaBrikke(o), el('span', { class: 'brikke', text: o.deler.length + ' deloppgaver' })])
+      ]),
+      el('p', { class: 'intro', html: o.intro }),
+      o.figur ? el('figure', { class: 'trening-fig' }, [el('img', { src: o.figur, alt: o.figurAlt })]) : null,
+      deler,
+      el('div', { class: 'oppgave-bunn' }, [
+        el('div', { class: 'oppgave-verktoy' }, [navLenke(forrige, 'Forrige', 'venstre', true), navLenke(neste, 'Neste', 'hoyre', false)]),
+        el('div', { class: 'oppgave-verktoy' }, [alleKnapp, ferdigKnapp])
+      ])
+    ]);
+  }
+
   // ---------- alt sammen ----------
   function tegn() {
     tegnMeny();
     var main = $('innhold');
     main.textContent = '';
-    if (S.modus === 'tema') tegnTema(main); else tegnEksamen(main);
-    document.title = (S.modus === 'tema'
-      ? 'Uke ' + S.uke + ' – '
+    if (S.modus === 'tema') tegnTema(main);
+    else if (S.modus === 'trening') tegnTrening(main);
+    else tegnEksamen(main);
+    document.title = (S.modus === 'tema' ? 'Uke ' + S.uke + ' – '
+      : S.modus === 'trening' ? trTema(S.tr).tittel + ', trening ' + S.trNr + ' – '
       : 'Prøveeksamen ' + S.eks + ', oppgave ' + S.opp + ' – ') + 'Prøveeksamener i fysikk';
   }
 
   function flyttFokus() {
     var h = window.location.hash.split('/');
-    var mal = S.modus === 'eksamen' && h.length > 3 ? $('oppgave-tittel') : $('side-tittel');
+    var dyp = (S.modus === 'eksamen' || S.modus === 'trening') && h.length > 3;
+    var mal = dyp ? $('oppgave-tittel') : $('side-tittel');
     if (mal) {
       mal.focus({ preventScroll: true });
-      (S.modus === 'eksamen' && h.length > 3 ? $('oppgave') : mal).scrollIntoView({ block: 'start' });
+      (dyp ? $('oppgave') : mal).scrollIntoView({ block: 'start' });
     }
   }
 
   function gaa(retning) {
+    if (S.modus === 'trening') {
+      var t = naboTrening(retning);
+      if (t) window.location.hash = trLenke(t.t.id, t.o);
+      return;
+    }
     var n = naboOppgave(retning);
     if (n) window.location.hash = lenke(n.e, n.o);
   }
@@ -455,7 +659,7 @@
   $('klokke-null').addEventListener('click', nullstillKlokke);
   window.addEventListener('hashchange', function () { lesAdresse(); tegn(); flyttFokus(); });
   document.addEventListener('keydown', function (ev) {
-    if (S.modus !== 'eksamen' || ev.altKey || ev.ctrlKey || ev.metaKey || ev.shiftKey) return;
+    if (S.modus === 'tema' || ev.altKey || ev.ctrlKey || ev.metaKey || ev.shiftKey) return;
     var t = ev.target;
     if (t && (/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName) || t.isContentEditable)) return;
     if (ev.key === 'ArrowRight') { ev.preventDefault(); gaa(1); }

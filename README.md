@@ -2,9 +2,13 @@
 
 Fem prøveeksamener med fasit og løsningsforslag, laget for å øve til eksamen. Oppgavene er vinklet mot maritime situasjoner og bygger på temaene fra ukeoppgavene. Hvert sett har 8 hovedoppgaver med 3–4 deloppgaver, og deloppgaver merket **(\*)** er på nivå med stjerneoppgavene.
 
+I tillegg er det 24 treningsoppgaver med hint og fullstendig løsning i krefter på skråplan, statikk, hydrodynamikk og rotasjonsdynamikk.
+
 > Øvingssett for egentrening – ikke en offisiell eksamen.
 
-**Gå til:** [Eksamenene](#s-eksamener) · [Oppgaver etter tema](#s-tema) · [Nettappen](#s-app) · [Slik kan du øve](#s-tips) · [Innhold](#s-innhold) · [Bygge selv](#s-bygge)
+**Åpne appen:** https://felixeriksen04-maker.github.io/Fysikk-eksamen/
+
+**Gå til:** [Eksamenene](#s-eksamener) · [Treningsoppgaver](#s-trening) · [Oppgaver etter tema](#s-tema) · [Nettappen](#s-app) · [Slik kan du øve](#s-tips) · [Innhold](#s-innhold) · [Bygge selv](#s-bygge)
 
 <a name="s-eksamener"></a>
 
@@ -94,6 +98,21 @@ Klikk på et sett under for å se oppgavene i det.
 | 8 | [Belastet tau](oppgaver/eksamen-5.md#oppgave-8) **(\*)** | Statikk og rotasjon | 6, 7 | 16 % |
 
 </details>
+
+<a name="s-trening"></a>
+
+## Treningsoppgaver
+
+Seks oppgaver per tema, fra grunnleggende til stjernenivå. Hver deloppgave har hint, fasit og løsningsforslag steg for steg. I appen åpner du dem under **Treningsoppgaver**.
+
+| Tema | Hva du øver på | Les på GitHub | I appen |
+|---|---|---|---|
+| **Krefter på skråplan** | Som eksamen 2025, oppgave 4 | [6 oppgaver](oppgaver/trening-krefter.md) | [Åpne](https://felixeriksen04-maker.github.io/Fysikk-eksamen/#/trening/krefter) |
+| **Statikk og likevekt** | Bjelker, bommer, stiger og velting | [6 oppgaver](oppgaver/trening-statikk.md) | [Åpne](https://felixeriksen04-maker.github.io/Fysikk-eksamen/#/trening/statikk) |
+| **Hydrodynamikk** | Bernoulli, kontinuitet, trykk og oppdrift | [6 oppgaver](oppgaver/trening-hydro.md) | [Åpne](https://felixeriksen04-maker.github.io/Fysikk-eksamen/#/trening/hydro) |
+| **Rotasjonsdynamikk** | Treghetsmoment, dreiemoment og rotasjonsenergi | [6 oppgaver](oppgaver/trening-rotasjon.md) | [Åpne](https://felixeriksen04-maker.github.io/Fysikk-eksamen/#/trening/rotasjon) |
+
+Oppgave 2 i *Krefter på skråplan* er bygd opp som oppgave 4 på eksamen høsten 2025.
 
 <a name="s-tema"></a>
 
@@ -199,13 +218,14 @@ I `docs/` ligger en liten nettapp for å øve med settene. Den har:
 - eksamensklokke på 5 timer som teller videre selv om du lukker fanen
 - oversikt over oppgavene i hvert sett, og fasit du kan vise for én deloppgave om gangen
 - «Øv på tema»: alle oppgavene som bygger på én uke, på tvers av settene
+- «Treningsoppgaver»: 24 oppgaver med figur, hint, fasit og løsning steg for steg
 - filter som viser bare oppgavene med **(\*)**
 - «Marker som ferdig» og en fremdriftslinje (lagres bare i nettleseren din)
 - lenker rett til riktig side i PDF-ene, og piltastene ← → for å bla mellom oppgavene
 
 **Bruke den på din egen maskin:** Last ned repoet (grønn **Code**-knapp → **Download ZIP**), pakk ut og åpne `docs/index.html` i nettleseren. Den virker uten internett.
 
-**Bruke den som nettside:** Repoet er privat. Gjør det offentlig (**Settings → General → Change visibility**) og slå på GitHub Pages (**Settings → Pages → Deploy from a branch**, velg `main` og `/docs`). Etter et par minutter ligger appen på https://felixeriksen04-maker.github.io/proveeksamener-fysikk/. GitHub Pages for private repoer krever et betalt GitHub-abonnement.
+**Bruke den som nettside:** Appen ligger på https://felixeriksen04-maker.github.io/Fysikk-eksamen/ (GitHub Pages fra grenen `main`). Etter en endring tar det et par minutter før nettsiden er oppdatert.
 
 <a name="s-tips"></a>
 
@@ -213,7 +233,7 @@ I `docs/` ligger en liten nettapp for å øve med settene. Den har:
 
 1. Ta et helt sett på 5 timer med klokka i appen, med bare kalkulator og formelarket dere får utdelt.
 2. Rett med fasitsvarene, og les løsningsforslaget for oppgavene du bommet på.
-3. Bruk [oppgaver etter tema](#s-tema) til å drille temaene du er usikker på.
+3. Bruk [treningsoppgavene](#s-trening) og [oppgaver etter tema](#s-tema) til å drille temaene du er usikker på.
 4. Øv på oppgavene med **(\*)** til slutt. Prøveeksamen 5 har flest av dem.
 
 <a name="s-innhold"></a>
@@ -222,10 +242,11 @@ I `docs/` ligger en liten nettapp for å øve med settene. Den har:
 
 ```text
 README.md              denne oversikten
-oppgaver/              én side per eksamen med alle oppgavene og fasit
+oppgaver/              én side per eksamen og per treningstema, med fasit og løsning
 docs/index.html        nettappen (åpnes i nettleseren)
 docs/pdf/              oppgavesett og løsningsforslag som PDF
-docs/data/             oppgavene som data (eksamener.json og eksamener.js)
+docs/data/             oppgavene som data (eksamener.* og trening.*)
+docs/trening/fig/      figurene til treningsoppgavene (SVG)
 latex/                 LaTeX-kildene, byggeskript og fasitkontroll
 verktoy/               skript som lager data og sider fra LaTeX-kildene
 ```
@@ -239,6 +260,7 @@ Endrer du en oppgave i `latex/`, bygger du alt på nytt slik:
 ```bash
 cd latex && ./build.sh && cd ..                         # PDF-ene (./build.sh 3 bygger bare eksamen 3)
 python3 verktoy/build_data.py latex docs/pdf docs/data   # data til nettappen
+python3 verktoy/lag_trening.py                           # treningsoppgaver, figurer og sidene deres
 python3 verktoy/lag_sider.py                             # README og oppgavesidene
 python3 latex/fasitkontroll.py                           # regner ut alle tallsvarene på nytt
 ```
