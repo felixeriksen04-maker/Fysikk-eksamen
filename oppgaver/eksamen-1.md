@@ -5,380 +5,384 @@
 [← Oversikt](../README.md) · [Oppgavesett (PDF)](../docs/pdf/Proveeksamen_1.pdf) · [Løsningsforslag (PDF)](../docs/pdf/Proveeksamen_1_med_losningsforslag.pdf) · [Prøveeksamen 2 →](eksamen-2.md)
 
 **Tid:** 5 timer · **Hjelpemidler:** godkjent kalkulator og utdelt formelsamling  
-**Konstanter:** g = 9,81 m/s², ρ<sub>sjø</sub> = 1025 kg/m³, ρ<sub>ferskvann</sub> = 1000 kg/m³, ρ<sub>luft</sub> = 1,24 kg/m³, p<sub>0</sub> = 101,3 kPa = 1 atm, 1 nm = 1852 m, 1 knop = 0,5144 m/s
+**Konstanter:** oppgis i oppgaveteksten, som på eksamen 2024 og 2025 (g = 9.81 m/s², ρ<sub>sjø</sub> = 1030 kg/m³, ρ<sub>ferskvann</sub> = 1000 kg/m³, p<sub>0</sub> = 101.3 kPa, 1 knop = 0.514 m/s)
 
-> Deloppgaver merket **(\*)** er på nivå med stjerneoppgavene i ukeoppgavene. Prøv selv først, åpne så «Fasit» under deloppgaven, og se løsningsforslaget for hele utregningen.
+> Deloppgaver merket **(\*)** er på nivå med stjerneoppgavene i ukeoppgavene. I PDF-en vises merket bare i versjonen med løsningsforslag, slik som på en ekte eksamen. Prøv selv først, åpne så «Fasit» under deloppgaven, og se løsningsforslaget for hele utregningen.
 
 | Nr | Oppgave | Tema | Uke | Vekt |
 |---:|---|---|---|---:|
-| 1 | [RIB i havna](#oppgave-1) | Bevegelse | 1 | 10 % |
-| 2 | [Slepebåter](#oppgave-2) | Krefter i to dimensjoner | 2 | 10 % |
-| 3 | [Proviantkasse på dekk](#oppgave-3) | Friksjon | 3 | 12 % |
-| 4 | [Fritt-fall livbåt](#oppgave-4) **(\*)** | Energi og arbeid | 4 | 12 % |
-| 5 | [Ubåt](#oppgave-5) | Trykk og oppdrift | 5 | 12 % |
-| 6 | [Brannslange](#oppgave-6) | Hydrodynamikk | 5 | 12 % |
-| 7 | [Vanntett dør](#oppgave-7) | Rotasjon | 6 | 16 % |
-| 8 | [Lastebom](#oppgave-8) **(\*)** | Statikk | 7 | 16 % |
+| 1 | [Redningsbøye over bord](#oppgave-1) | Kast, energi og oppdrift | 1, 4, 5 | 14 % |
+| 2 | [Merkebøye ved innseilingen](#oppgave-2) **(\*)** | Oppdrift og trykk | 2, 5 | 12 % |
+| 3 | [Lekkasje i forpiggen](#oppgave-3) **(\*)** | Strømning | 5 | 10 % |
+| 4 | [Bil på ferjerampa](#oppgave-4) | Skråplan, friksjon og energi | 3, 4 | 14 % |
+| 5 | [Ankerspillet](#oppgave-5) **(\*)** | Rotasjon og oppdrift | 5, 6 | 16 % |
+| 6 | [Bjelke i lasterommet](#oppgave-6) | Statikk | 7 | 12 % |
+| 7 | [Kraft på roret](#oppgave-7) **(\*)** | Bernoulli | 1, 5 | 10 % |
+| 8 | [Dieseltanken](#oppgave-8) | Strømning og trykk | 5 | 12 % |
 
 ---
 
 <a name="oppgave-1"></a>
 
-## Oppgave 1 – RIB i havna
+## Oppgave 1 – Redningsbøye over bord
 
-*Bevegelse · uke 1 · vekt 10 %*
+*Kast, energi og oppdrift · uke 1, 4, 5 · vekt 14 %*
 
-En RIB ligger i ro ved kaia. Ved t = 0 akselererer den jevnt og har etter 12 s farten 18 knop. Deretter holder den konstant fart i 2,0 minutter. Ved innseilingen til havna er fartsgrensen 6,0 knop, og RIB-en bremser jevnt ned fra 18 knop til 6,0 knop over en strekning på 90 m.
+Du står på brovingen, 12 m over vannflaten, og kaster en redningsbøye med masse 2.5 kg loddrett oppover med startfarten 5.0 m/s. Bøyen faller ned ved siden av skipet, som ligger i ro. Se bort fra luftmotstand.
 
-**a)** Regn om 18 knop og 6,0 knop til m/s.
+> **Figur:** se [oppgavesettet (PDF)](../docs/pdf/Proveeksamen_1.pdf), side 2.
+
+**a)** Hvor lenge stiger bøyen før den snur, og hvor høyt over brovingen kommer den?
 
 <details><summary>Fasit a)</summary>
 
-9,26 m/s og 3,09 m/s
+0.510 s, 1.27 m
 
 </details>
 
-**b)** Finn akselerasjonen og den tilbakelagte strekningen i den første fasen.
+**b)** Hvor lang tid tar det fra kastet til bøyen treffer vannet? Hvor stor fart har den da?
 
 <details><summary>Fasit b)</summary>
 
-0,772 m/s<sup>2</sup>, 55,6 m
+2.15 s, 16.1 m/s
 
 </details>
 
-**c)** Finn akselerasjonen og tiden i bremsefasen.
+**c)** Hvor stor kinetisk energi har bøyen idet den treffer vannet? Vis at svaret stemmer med energibevaring.
 
 <details><summary>Fasit c)</summary>
 
-−0,423 m/s<sup>2</sup>, 14,6 s
+326 J
 
 </details>
 
-**d)** Skisser v(t)-grafen for hele turen. Finn den totale strekningen og gjennomsnittsfarten.
+Bøyen har et ytre volum på 18 L. Massetettheten til sjøvann er 1030 kg/m<sup>3</sup>.
+
+**d)** Hvor stor del av volumet til bøyen ligger under vann når den flyter i ro? Hvor stor ekstra masse (med ubetydelig volum) kan henge i bøyen før den blir trukket helt under?
 
 <details><summary>Fasit d)</summary>
 
-1,26 km, 8,57 m/s (16,7 knop)
+13.5 %, 16.0 kg
 
 </details>
 
-Hele utregningen står i [løsningsforslaget (PDF)](../docs/pdf/Proveeksamen_1_med_losningsforslag.pdf), side 6. [Til toppen ↑](#topp)
+Hele utregningen står i [løsningsforslaget (PDF)](../docs/pdf/Proveeksamen_1_med_losningsforslag.pdf), side 10. [Til toppen ↑](#topp)
 
 ---
 
 <a name="oppgave-2"></a>
 
-## Oppgave 2 – Slepebåter
+## Oppgave 2 – Merkebøye ved innseilingen
 
-*Krefter i to dimensjoner · uke 2 · vekt 10 %*
+*Oppdrift og trykk · uke 2, 5 · vekt 12 %* · **(\*)** noen deloppgaver
 
-To slepebåter skal dra et tankskip med masse 8,0·10<sup>7</sup> kg ut fra havna. Slepebåt A drar med kraften F<sub>A</sub> = 450 kN og slepebåt B med kraften F<sub>B</sub> = 300 kN. Vinkelen mellom slepetrossene er 50°. Se bort fra andre krefter i a) og b).
+En merkebøye ved innseilingen til havna har form som en loddrett sylinder med diameter 1.2 m og høyde 2.0 m. Massen til bøyen er 600 kg. Bøyen er festet til et lodd på bunnen med en kjetting. Massetettheten til sjøvannet er 1030 kg/m<sup>3</sup>, og lufttrykket er 101.3 kPa. Se bort fra massen og oppdriften til kjettingen.
 
-**a)** Tegn en figur og finn summen av kreftene fra slepebåtene (størrelse, og retning i forhold til trossen fra A).
+> **Figur:** se [oppgavesettet (PDF)](../docs/pdf/Proveeksamen_1.pdf), side 3.
+
+**a)** Ved lavvann er kjettingen slakk. Hvor dypt stikker bøyen da i vannet?
 
 <details><summary>Fasit a)</summary>
 
-683 kN, 19,7° fra trossen til A
+0.515 m
 
 </details>
 
-**b)** Tankskipet ligger i ro når slepet starter. Hvor stor akselerasjon får skipet, og hvor lang tid tar det før farten er 2,0 knop?
+**b)** Hvor stort er trykket mot bunnen av bøyen ved lavvann? Oppgi både absolutt trykk og overtrykk.
 
 <details><summary>Fasit b)</summary>
 
-8,53·10<sup> − 3</sup> m/s<sup>2</sup>, 121 s
+106.5 kPa (overtrykk 5.20 kPa)
 
 </details>
 
-**c)** Senere går tankskipet med konstant fart 2,0 knop, mens slepebåtene drar som før. Hvor stor er motstandskraften fra vannet? Hvor stor effekt leverer slepebåtene til slepet til sammen?
+Ved høyvann er kjettingen for kort, og bøyen blir trukket ned slik at den stikker 1.10 m dypt.
+
+**c)** Hvor stor er kraften i kjettingen ved høyvann? (Anta at kjettingen står loddrett.)
 
 <details><summary>Fasit c)</summary>
 
-683 kN, 702 kW
+6.68 kN
 
 </details>
 
-**d)** Etter en kursendring drar slepebåtene med like store krefter, og vinkelen mellom trossene er 20°. Hvor stor må hver av kreftene være for at summen skal bli den samme som i a)?
+**d)** **(\*)** Kjettingen ryker ved høyvann. Hva er akselerasjonen til bøyen i det første øyeblikket? Se bort fra vannmotstanden. Kommenter svaret.
 
 <details><summary>Fasit d)</summary>
 
-347 kN
+11.1 m/s<sup>2</sup> oppover
 
 </details>
 
-Hele utregningen står i [løsningsforslaget (PDF)](../docs/pdf/Proveeksamen_1_med_losningsforslag.pdf), side 7. [Til toppen ↑](#topp)
+Hele utregningen står i [løsningsforslaget (PDF)](../docs/pdf/Proveeksamen_1_med_losningsforslag.pdf), side 11. [Til toppen ↑](#topp)
 
 ---
 
 <a name="oppgave-3"></a>
 
-## Oppgave 3 – Proviantkasse på dekk
+## Oppgave 3 – Lekkasje i forpiggen
 
-*Friksjon · uke 3 · vekt 12 %*
+*Strømning · uke 5 · vekt 10 %* · **(\*)** noen deloppgaver
 
-En matros drar en kasse med proviant (m = 60 kg) bortover et vannrett dekk. Tauet danner 30° med dekket (se figuren). Med trekkraften F = 180 N glir kassen med konstant fart.
+Under en øvelse får skipet et hull i skroget i forpiggen. Hullet er sirkulært med diameter 3.0 cm og ligger 1.8 m under vannlinjen. Rommet innenfor er tomt for vann og har lufttrykk. Massetettheten til sjøvann er 1030 kg/m<sup>3</sup>.
 
-> **Figur:** se [oppgavesettet (PDF)](../docs/pdf/Proveeksamen_1.pdf), side 2.
-
-**a)** Tegn alle kreftene som virker på kassen. Finn den vannrette og den loddrette komponenten av trekkraften.
+**a)** Hvor stor fart har vannet som strømmer inn gjennom hullet?
 
 <details><summary>Fasit a)</summary>
 
-156 N og 90,0 N
+5.94 m/s
 
 </details>
 
-**b)** Finn normalkraften, friksjonskraften og det kinetiske friksjonstallet μ<sub>k</sub>.
+**b)** Hvor mange liter vann strømmer inn per sekund? Hvor mange kubikkmeter blir det per time?
 
 <details><summary>Fasit b)</summary>
 
-N = 499 N, R = 156 N, μ<sub>k</sub> = 0,31
+4.20 L/s, 15.1 m<sup>3</sup>/h
 
 </details>
 
-**c)** Matrosen øker trekkraften til 240 N uten å endre retningen. Forklar hvorfor friksjonskraften nå blir mindre enn før, og regn ut akselerasjonen til kassen.
+**c)** Lensepumpa skal pumpe ut like mye vann som det som strømmer inn, gjennom et rør med indre diameter 5.0 cm. Hvor stor fart må vannet ha i røret?
 
 <details><summary>Fasit c)</summary>
 
-1,02 m/s<sup>2</sup>
+2.14 m/s
 
 </details>
 
-**d)** Kassen står i ro på dekket når skipet krenger. Det statiske friksjonstallet mellom kasse og dekk er μ<sub>s</sub> = 0,45. Hvor stor krengevinkel tåler kassen før den begynner å gli? (Se bort fra skipets bevegelse ellers.)
+**d)** **(\*)** Lensepumpa svikter, og vannet inne i forpiggen stiger. Hvor stor er innstrømningsfarten og volumstrømmen når vannet inne står 0.60 m over hullet?
 
 <details><summary>Fasit d)</summary>
 
-24,2°
+4.85 m/s, 3.43 L/s
 
 </details>
 
-Hele utregningen står i [løsningsforslaget (PDF)](../docs/pdf/Proveeksamen_1_med_losningsforslag.pdf), side 7. [Til toppen ↑](#topp)
+Hele utregningen står i [løsningsforslaget (PDF)](../docs/pdf/Proveeksamen_1_med_losningsforslag.pdf), side 11. [Til toppen ↑](#topp)
 
 ---
 
 <a name="oppgave-4"></a>
 
-## Oppgave 4 – Fritt-fall livbåt
+## Oppgave 4 – Bil på ferjerampa
 
-*Energi og arbeid · uke 4 · vekt 12 %* · **(\*)** noen deloppgaver
+*Skråplan, friksjon og energi · uke 3, 4 · vekt 14 %*
 
-En fritt-fall livbåt har masse 6,5 tonn med personer om bord. Når den utløses, glir den 5,0 m langs en skinne som heller 35° med horisontalen. Friksjonstallet mellom livbåten og skinna er μ<sub>k</sub> = 0,10. Fra enden av skinna faller livbåten fritt ned til vannet; høydeforskjellen fra skinneenden til vannflaten er 18 m. Se bort fra luftmotstand.
+En bil med masse 1400 kg skal kjøre opp en rampe om bord på en ferje. Rampa har en stigningsvinkel på α = 8.0°. Ved foten av rampa har bilen farten 6.0 m/s.
 
-> **Figur:** se [oppgavesettet (PDF)](../docs/pdf/Proveeksamen_1.pdf), side 3.
+> **Figur:** se [oppgavesettet (PDF)](../docs/pdf/Proveeksamen_1.pdf), side 5.
 
-**a)** Bruk energibetraktninger til å finne farten til livbåten idet den forlater skinna.
+**a)** Føreren slipper gassen helt nederst og lar bilen trille. Hvor høyt opp (i høyderetning) kommer bilen, og hvor langt er det langs rampa? Se bort fra friksjon og luftmotstand.
 
 <details><summary>Fasit a)</summary>
 
-6,94 m/s
+1.83 m, 13.2 m
 
 </details>
 
-**b)** Hvor stor fart har livbåten når den treffer vannet?
+Bilen er nå parkert midt på rampa med bremsene på. Den statiske friksjonskoeffisienten mellom dekkene og rampa er 0.70.
+
+**b)** Blir bilen stående? Vis ved utregning. Hvor stor friksjonskraft virker på bilen?
 
 <details><summary>Fasit b)</summary>
 
-20,0 m/s
+ja, R = 1.91 kN
 
 </details>
 
-**c)** Livbåten dykker ned i vannet og bremses opp over en strekning på omtrent 4,0 m. Finn den gjennomsnittlige resulterende kraften på livbåten under oppbremsingen, og uttrykk den gjennomsnittlige akselerasjonen i antall g.
+Senere er rampa blitt glatt av sjøsprøyt og olje. Den kinetiske friksjonskoeffisienten er nå bare 0.10.
+
+**c)** Bilen begynner å gli nedover rampa med låste hjul. Hva er akselerasjonen nedover rampa?
 
 <details><summary>Fasit c)</summary>
 
-326 kN, ca. 5,1 g
+0.394 m/s<sup>2</sup>
 
 </details>
 
-**d)** **(\*)** Hvor lang tid er livbåten i fritt fall fra skinna til vannet? (Hint: Dekomponer farten ved enden av skinna.)
+**d)** Hvor stor fart har bilen etter å ha glidd 5.0 m fra ro? Hvor mye arbeid har friksjonen gjort på denne strekningen?
 
 <details><summary>Fasit d)</summary>
 
-1,55 s
+1.98 m/s, 6.80 kJ
 
 </details>
 
-Hele utregningen står i [løsningsforslaget (PDF)](../docs/pdf/Proveeksamen_1_med_losningsforslag.pdf), side 8. [Til toppen ↑](#topp)
+Hele utregningen står i [løsningsforslaget (PDF)](../docs/pdf/Proveeksamen_1_med_losningsforslag.pdf), side 12. [Til toppen ↑](#topp)
 
 ---
 
 <a name="oppgave-5"></a>
 
-## Oppgave 5 – Ubåt
+## Oppgave 5 – Ankerspillet
 
-*Trykk og oppdrift · uke 5 · vekt 12 %*
+*Rotasjon og oppdrift · uke 5, 6 · vekt 16 %* · **(\*)** noen deloppgaver
 
-En ubåt opererer i sjøvann. Trykket inne i ubåten holdes på 101,3 kPa.
+Ankeret på et mindre fartøy har masse 400 kg og er laget av stål med massetetthet 7800 kg/m<sup>3</sup>. Kjettingen er viklet på en trommel som kan regnes som en massiv sylinder med masse 250 kg og radius 40 cm. Massetettheten til sjøvann er 1030 kg/m<sup>3</sup>. Se bort fra massen og oppdriften til kjettingen, og fra friksjon i lagrene.
 
-**a)** Finn trykket utenfor skroget når ubåten er på 180 m dyp. Oppgi svaret i kPa og i atm.
+> **Figur:** se [oppgavesettet (PDF)](../docs/pdf/Proveeksamen_1.pdf), side 6.
+
+**a)** Vis at treghetsmomentet til trommelen er 20 kg m<sup>2</sup>.
 
 <details><summary>Fasit a)</summary>
 
-1,91 MPa = 18,9 atm
+20 kg m<sup>2</sup>
 
 </details>
 
-**b)** Ubåten har en sirkulær luke med diameter 60 cm. Hvor stor er nettokraften på luka fra trykkforskjellen mellom utsiden og innsiden på 180 m dyp? Luka er dimensjonert for en nettokraft på høyst 800 kN. Hvor dypt kan ubåten gå?
+**b)** Ankeret henger i ro under vann, og bremsen på trommelen holder det. Hvor stor er kraften i kjettingen?
 
 <details><summary>Fasit b)</summary>
 
-512 kN, 281 m
+3.41 kN
 
 </details>
 
-**c)** Ubåten har et ytre volum på 1800 m<sup>3</sup> og masse 1,78·10<sup>6</sup> kg med tomme ballasttanker. Hvor mange tonn sjøvann må den ta inn i ballasttankene for å kunne sveve i ro under vann?
+**c)** **(\*)** Bremsen slippes, og ankeret synker. Finn akselerasjonen til ankeret og kraften i kjettingen. Se bort fra vannmotstanden.
 
 <details><summary>Fasit c)</summary>
 
-65 tonn
+6.49 m/s<sup>2</sup>, 811 N
 
 </details>
 
-**d)** Ved en feil tar ubåten inn 2,0 tonn for mye ballastvann. Finn den resulterende kraften på ubåten og akselerasjonen i første øyeblikk (se bort fra vannmotstand).
+**d)** Hvor stor vinkelfart og rotasjonsenergi har trommelen 2.0 s etter at bremsen ble sluppet?
 
 <details><summary>Fasit d)</summary>
 
-19,6 kN, 0,0106 m/s<sup>2</sup>
+32.4 rad/s, 10.5 kJ
 
 </details>
 
-Hele utregningen står i [løsningsforslaget (PDF)](../docs/pdf/Proveeksamen_1_med_losningsforslag.pdf), side 8. [Til toppen ↑](#topp)
+Hele utregningen står i [løsningsforslaget (PDF)](../docs/pdf/Proveeksamen_1_med_losningsforslag.pdf), side 13. [Til toppen ↑](#topp)
 
 ---
 
 <a name="oppgave-6"></a>
 
-## Oppgave 6 – Brannslange
+## Oppgave 6 – Bjelke i lasterommet
 
-*Hydrodynamikk · uke 5 · vekt 12 %*
+*Statikk · uke 7 · vekt 12 %*
 
-Brannpumpa om bord pumper sjøvann gjennom en slange med indre diameter 6,5 cm. Ytterst på slangen sitter et strålerør (munnstykke) med åpning 2,2 cm i diameter. Volumstrømmen er 12 L/s, og strålen går ut i lufta med trykket p<sub>0</sub>. Se bort fra friksjon i slange og strålerør.
+En bjelke i lasterommet er 8.0 m lang. Den hviler på et lager i A i venstre ende og et lager i B, 6.0 m fra A. Bjelken har tyngde 3.0 kN med tyngdepunktet på midten, og den belastes som vist i figuren.
 
-**a)** Finn farten til vannet i slangen og i strålen ut av munnstykket.
+> **Figur:** se [oppgavesettet (PDF)](../docs/pdf/Proveeksamen_1.pdf), side 7.
+
+**a)** Hvor stor kraft må lagrene i A og B levere for at bjelken skal være i ro?
 
 <details><summary>Fasit a)</summary>
 
-3,62 m/s og 31,6 m/s
+F<sub>A</sub> = 10 kN, F<sub>B</sub> = 18 kN
 
 </details>
 
-**b)** Bruk Bernoullis ligning til å finne trykket i slangen like før munnstykket (samme høyde som åpningen).
+**b)** Lasten på 5.0 kN ytterst byttes ut med en tyngre last. Hvor tung kan lasten ytterst bli før bjelken begynner å løfte seg fra lageret i A?
 
 <details><summary>Fasit b)</summary>
 
-605 kPa
+35 kN
 
 </details>
 
-**c)** Hvor høyt ville strålen nådd om den ble rettet loddrett opp? Se bort fra luftmotstand.
+**c)** Lasten ytterst er nå en kasse med masse 3.0 tonn. Hvor store er kreftene i A og B?
 
 <details><summary>Fasit c)</summary>
 
-50,8 m
+F<sub>A</sub> = 1.86 kN, F<sub>B</sub> = 50.6 kN
 
 </details>
 
-**d)** Brannpumpa står i maskinrommet 6,0 m lavere enn munnstykket, og utløpet fra pumpa har samme diameter som slangen. Hvor stort trykk må pumpa levere ved utløpet sitt?
-
-<details><summary>Fasit d)</summary>
-
-666 kPa
-
-</details>
-
-Hele utregningen står i [løsningsforslaget (PDF)](../docs/pdf/Proveeksamen_1_med_losningsforslag.pdf), side 9. [Til toppen ↑](#topp)
+Hele utregningen står i [løsningsforslaget (PDF)](../docs/pdf/Proveeksamen_1_med_losningsforslag.pdf), side 13. [Til toppen ↑](#topp)
 
 ---
 
 <a name="oppgave-7"></a>
 
-## Oppgave 7 – Vanntett dør
+## Oppgave 7 – Kraft på roret
 
-*Rotasjon · uke 6 · vekt 16 %*
+*Bernoulli · uke 1, 5 · vekt 10 %* · **(\*)** noen deloppgaver
 
-En vanntett dør i et skott kan regnes som en tynn, homogen rektangulær plate med høyde 1,90 m, bredde b = 0,80 m og masse 160 kg. Døra dreier om hengslene langs den ene høykanten. Figuren viser døra sett ovenfra.
+Et fartøy går med konstant fart 12 knop i stille vann (1 knop = 0.514 m/s). Roret har et sideareal på 2.5 m<sup>2</sup> og står i en liten vinkel φ i forhold til strømningsretningen. Da er strømningsfarten på den ene siden av roret 40 % større enn farten til fartøyet, mens den på den andre siden er tilnærmet lik farten til fartøyet. Massetettheten til sjøvann er 1030 kg/m<sup>3</sup>.
 
-> **Figur:** se [oppgavesettet (PDF)](../docs/pdf/Proveeksamen_1.pdf), side 4.
+> **Figur:** se [oppgavesettet (PDF)](../docs/pdf/Proveeksamen_1.pdf), side 8.
 
-**a)** Vis at treghetsmomentet om hengselaksen er I = 34,1 kg m<sup>2</sup>.
+**a)** Hva er farten til fartøyet i m/s, og hva er strømningsfarten på side 1?
 
 <details><summary>Fasit a)</summary>
 
-34,1 kg m<sup>2</sup>
+6.17 m/s, 8.64 m/s
 
 </details>
 
-**b)** Døra står 90° åpen. Den får et dytt slik at ytterkanten har farten 0,40 m/s idet den slippes. Hvor lang tid tar det før døra slår igjen, hvis vi ser bort fra friksjon?
+**b)** Bruk Bernoullis ligning til å finne trykkforskjellen mellom de to sidene av roret.
 
 <details><summary>Fasit b)</summary>
 
-3,14 s
+18.8 kPa
 
 </details>
 
-**c)** I virkeligheten virker et konstant friksjonsmoment på 1,5 N m i hengslene. Vis at døra likevel går igjen, og finn hvor lang tid det tar nå.
+**c)** Hvor stor kraft virker på roret, og i hvilken retning virker den?
 
 <details><summary>Fasit c)</summary>
 
-3,76 s
+47.0 kN mot siden med størst fart
 
 </details>
 
-**d)** En hydraulisk dørlukker skal lukke døra fra ro i 90° åpen stilling på 2,5 s, med konstant vinkelakselerasjon (se bort fra friksjon). Dørlukkeren angriper døra 0,20 m fra hengselaksen, og kraften danner 60° med døra (se figuren). Hvor stor kraft må dørlukkeren levere?
+**d)** **(\*)** Hvor stor må farten til fartøyet være for at kraften på roret skal bli dobbelt så stor, med samme rorvinkel? Oppgi svaret i knop.
 
 <details><summary>Fasit d)</summary>
 
-99 N
+17.0 knop
 
 </details>
 
-Hele utregningen står i [løsningsforslaget (PDF)](../docs/pdf/Proveeksamen_1_med_losningsforslag.pdf), side 9. [Til toppen ↑](#topp)
+Hele utregningen står i [løsningsforslaget (PDF)](../docs/pdf/Proveeksamen_1_med_losningsforslag.pdf), side 14. [Til toppen ↑](#topp)
 
 ---
 
 <a name="oppgave-8"></a>
 
-## Oppgave 8 – Lastebom
+## Oppgave 8 – Dieseltanken
 
-*Statikk · uke 7 · vekt 16 %* · **(\*)** noen deloppgaver
+*Strømning og trykk · uke 5 · vekt 12 %*
 
-En lastebom på et forsyningsskip er 6,0 m lang og har masse 150 kg (homogen). Bommen er hengslet i masta i punktet A og holdes vannrett av en vaier fra bomtuppen B til punktet C på masta, 4,5 m rett over A. I bomtuppen henger en last med masse 800 kg.
+Hjelpemotoren om bord bruker 60 L diesel per time. Massetettheten til diesel er 850 kg/m<sup>3</sup>, og dieselen tilføres gjennom et rør med indre diameter 1.2 cm. Lufttrykket er 101.3 kPa.
 
-> **Figur:** se [oppgavesettet (PDF)](../docs/pdf/Proveeksamen_1.pdf), side 5.
-
-**a)** Tegn kreftene som virker på bommen, og finn strekket i vaieren.
+**a)** Hva er farten til dieselen i røret? Angi svaret i cm/s.
 
 <details><summary>Fasit a)</summary>
 
-14,3 kN
+14.7 cm/s
 
 </details>
 
-**b)** Finn størrelsen og retningen på kraften fra hengselet i A på bommen.
+**b)** Dieselen er lagret i en åpen tank med grunnareal 2.0 m<sup>2</sup>, og det er nok til tre døgn med drift. Hvor høyt står dieselen i tanken, og hva er trykket i bunnen av tanken?
 
 <details><summary>Fasit b)</summary>
 
-11,5 kN, 3,7° over horisontalen
+2.16 m, 119.3 kPa
 
 </details>
 
-**c)** Vaieren tåler en strekkraft på høyst 20 kN. Hvor stor last kan bommen bære i tuppen?
+**c)** I bunnen av tanken er det en inspeksjonsluke på 30 cm × 30 cm. Hvor stor kraft virker på luka fra dieselen (overtrykket)?
 
 <details><summary>Fasit c)</summary>
 
-1,15 tonn
+1.62 kN
 
 </details>
 
-**d)** **(\*)** Bommen står vannrett uten last når vaieren ryker. Finn vinkelakselerasjonen til bommen og akselerasjonen til bomtuppen i det første øyeblikket. Kommenter svaret.
+**d)** Tanken skal fylles fra en lagertank som ligger 4.0 m lavere. Hvor stort overtrykk må pumpa minst lage for å løfte dieselen opp? Se bort fra farten til dieselen og friksjon i rørene.
 
 <details><summary>Fasit d)</summary>
 
-2,45 rad/s<sup>2</sup>, 14,7 m/s<sup>2</sup>
+33.4 kPa
 
 </details>
 
-Hele utregningen står i [løsningsforslaget (PDF)](../docs/pdf/Proveeksamen_1_med_losningsforslag.pdf), side 10. [Til toppen ↑](#topp)
+Hele utregningen står i [løsningsforslaget (PDF)](../docs/pdf/Proveeksamen_1_med_losningsforslag.pdf), side 14. [Til toppen ↑](#topp)
 
 ---
 

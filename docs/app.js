@@ -284,14 +284,14 @@
   // ---------- eksamen ----------
   function konstanter() {
     var ting = [
-      'g = 9,81 m/s<sup>2</sup>',
-      'ρ<sub>sjø</sub> = 1025 kg/m<sup>3</sup>',
+      'Konstantene oppgis i oppgaveteksten, slik som på eksamen 2024 og 2025.',
+      'g = 9.81 m/s<sup>2</sup>',
+      'ρ<sub>sjø</sub> = 1030 kg/m<sup>3</sup>',
       'ρ<sub>ferskvann</sub> = 1000 kg/m<sup>3</sup>',
-      'ρ<sub>luft</sub> = 1,24 kg/m<sup>3</sup>',
-      'p<sub>0</sub> = 101,3 kPa = 1 atm',
-      '1 nautisk mil (nm) = 1852 m',
-      '1 knop = 1 nm/h = 0,5144 m/s',
-      'Tid: 5 timer. Hjelpemidler: godkjent kalkulator og utdelt formelsamling.'
+      'ρ<sub>luft</sub> = 1.24 kg/m<sup>3</sup>',
+      'p<sub>0</sub> = 101.3 kPa',
+      '1 nautisk mil = 1852 m, 1 knop = 0.514 m/s',
+      'Tid: 5 timer. Hjelpemidler: godkjent kalkulator og formelsamling.'
     ];
     return el('details', { class: 'konstanter' }, [
       el('summary', null, ['Konstanter og hjelpemidler']),
@@ -376,6 +376,7 @@
       knapp.addEventListener('click', function () { settVist(p, knapp, boks, boks.hidden); });
       fasitKnapper.push({ p: p, knapp: knapp, boks: boks });
       return el('li', { class: 'del' }, [
+        p.forHtml ? el('p', { class: 'for-tekst', html: p.forHtml }) : null,
         el('div', { class: 'del-hode' }, [
           el('span', { class: 'bokstav', 'aria-hidden': 'true', text: p.bokstav }),
           el('div', { class: 'del-tekst' }, [

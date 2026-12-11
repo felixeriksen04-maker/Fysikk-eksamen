@@ -5,399 +5,446 @@
 \begin{document}
 
 \forside{%
-1 & Signalrakett (bevegelse) & uke 1 & 12\,\%\\
-2 & Kurs og strøm (*) (vektorer) & uke 1--2 & 12\,\%\\
-3 & Redningshelikopter (*) (Newtons lover) & uke 3 & 12\,\%\\
-4 & Skip med motstand (*) (arbeid og effekt) & uke 4 & 12\,\%\\
-5 & Lekter (trykk og oppdrift) & uke 5 & 12\,\%\\
-6 & Venturimåler (hydrodynamikk) & uke 5 & 12\,\%\\
-7 & Radarantenne (rotasjon) & uke 6 & 14\,\%\\
-8 & Utliggerbjelke (statikk) & uke 7 & 14\,\%\\}
+1 & Verktøy fra masta (fritt fall, kast og energi) & uke 1, 4 & 12\,\%\\
+2 & Hydrofonen (trykk og oppdrift) & uke 2, 5 & 14\,\%\\
+3 & Ballastvann (kontinuitet og Bernoulli) & uke 5 & 8\,\%\\
+4 & Kasse på krengende dekk (friksjon og energi) & uke 3, 4 & 14\,\%\\
+5 & Propellen på prøvebenken (rotasjon) & uke 6 & 14\,\%\\
+6 & Kranarm med hydraulisk sylinder (statikk og rotasjon) & uke 6, 7 & 16\,\%\\
+7 & Ballasttanken (trykk og strømning) & uke 5 & 12\,\%\\
+8 & Lastebommen (statikk med vinkel) & uke 7 & 10\,\%\\}
 
 % =====================================================================
-\oppgave{Signalrakett}{12}
-En signalrakett skytes loddrett opp fra havoverflaten. Raketten akselererer med $25\enh{m/s^2}$ oppover i $3,0\enh{s}$
-(motorfasen). Deretter er drivstoffet brent opp, og raketten beveger seg bare under påvirkning av tyngden.
-Se bort fra luftmotstand og fra at massen endres, og anta at fallskjermen ikke åpner seg.
+\oppgave{Verktøy fra masta}{12}
+En matros arbeider i masta, $18\enh{m}$ over dekk. Han mister en fastnøkkel med masse $0.80\enh{kg}$. Se bort fra
+luftmotstand i hele oppgaven.
 \begin{deloppg}
-\item Finn farten og høyden ved slutten av motorfasen.
-\item Hvor høyt over havet kommer raketten, og hvor lang tid etter utskytingen er den på toppen?
-\item Hvor lang tid tar det fra utskytingen til raketten treffer sjøen, og hvor stor fart har den da?
-\item Skisser $v(t)$-grafen for hele bevegelsen, med positiv retning oppover. Marker tidspunktet der raketten er på toppen.
+\item Hvor lang tid tar det før nøkkelen treffer dekket, og hvor stor fart har den da?
+\item Bruk energibevaring til å finne den kinetiske energien til nøkkelen idet den treffer dekket. Vis at svaret
+stemmer med farten du fant i a).
+\end{deloppg}
+En annen matros på dekket skal kaste en kasteline opp til masta. Hun slipper lina $1.5\enh{m}$ over dekk med farten
+$15\enh{m/s}$ rett oppover.
+\begin{deloppg}[resume]
+\item Når lina opp til matrosen i masta? Hvor stor utgangsfart måtte hun ha hatt for at lina akkurat skulle nå opp
+($18\enh{m}$ over dekk)?
+\item \stj I det nøkkelen slippes fra $18\enh{m}$, kastes en ball rett oppover fra dekket med farten $12\enh{m/s}$.
+Når og hvor høyt over dekket passerer de hverandre? Er ballen på vei opp eller ned da?
 \end{deloppg}
 
 % =====================================================================
-\oppgave{Kurs og strøm}{12}
-Et fartøy styrer rett nord (kurs $000\degr$) med farten $12$ knop gjennom vannet. Det går en strøm mot øst
-(retning $090\degr$) med farten $3,0$ knop. Bruk et koordinatsystem med $x$-aksen mot øst og $y$-aksen mot nord.
+\oppgave{Hydrofonen}{14}
+En hydrofon (undervannsmikrofon) skal plasseres på $40\enh{m}$ dyp. Hydrofonen er en sylinder med radius
+$15\enh{cm}$, lengde $80\enh{cm}$ og masse $90\enh{kg}$. Massetettheten til sjøvann er $1030\enh{kg/m^3}$, og
+lufttrykket er $101.3\enh{kPa}$. Se bort fra massen og volumet til tauene.
 \begin{deloppg}
-\item Finn fartøyets fart over grunnen (i knop og i m/s) og kursen over grunnen.
-\item Hvor langt har fartøyet forflyttet seg mot nord og mot øst etter $2,5$ timer? Hvor langt er det da fra startpunktet?
-\item \stj Fartøyet vil i stedet gå rett nord over grunnen, fortsatt med $12$ knop gjennom vannet. Hvilken kurs må det styre,
-      og hva blir farten over grunnen?
-\item Uten strøm skal fartøyet gå fra A$(0,0)$ til B$(18,24)$ og videre til C$(30,8)$, der koordinatene er i nautiske mil.
-      Finn den totale distansen, kursen på hver etappe og hvor mange grader fartøyet må endre kurs i B.
+\item Hvor stort er trykket på $40\enh{m}$ dyp? Hvor mange ganger større er det enn lufttrykket?
+\item Hydrofonen henger i ro i et tau fra et fartøy. Hvor stor er kraften i tauet?
+\item Hydrofonen skal få en flottør av skumplast med massetetthet $30\enh{kg/m^3}$, slik at den svever i vannet uten å
+synke eller stige. Hvor stort volum må flottøren ha?
+\end{deloppg}
+Man velger i stedet en større flottør på $60\enh{L}$. Hydrofonen festes til et lodd på bunnen med tau B, og flottøren
+festes over hydrofonen med tau A. Alt henger i ro.
+\begin{center}
+\begin{tikzpicture}[scale=0.75,>={Stealth[length=2.5mm]}]
+  \fill[blue!10] (-3,-0.3) rectangle (3,4.6);
+  \fill[pattern=north east lines,pattern color=gray] (-3,-0.6) rectangle (3,-0.3);
+  \draw[thick] (-3,-0.3) -- (3,-0.3);
+  \draw[thick,fill=gray!60] (-0.4,-0.3) rectangle (0.4,0.1);
+  \draw[thick] (0,0.1) -- (0,1.2) node[midway,right] {\small tau B};
+  \draw[thick,fill=yellow!60!orange] (-0.35,1.2) rectangle (0.35,2.8); \node[right] at (0.4,2.0) {\small hydrofon};
+  \draw[thick] (0,2.8) -- (0,3.5) node[midway,right] {\small tau A};
+  \draw[thick,fill=orange!30] (0,3.95) ellipse (0.7 and 0.45); \node[right] at (0.75,3.95) {\small flottør};
+\end{tikzpicture}
+\end{center}
+\begin{deloppg}[resume]
+\item \stj Finn kraften i tau A og i tau B.
 \end{deloppg}
 
 % =====================================================================
-\oppgave{Redningshelikopter}{12}
-Et redningshelikopter heiser opp en redningsmann og en skadet person, til sammen $160\enh{kg}$, i en vinsjwire.
-Se bort fra massen til wiren.
+\oppgave{Ballastvann}{8}
+Ballastvann (sjøvann, $1030\enh{kg/m^3}$) strømmer gjennom en kvadratisk kanal med tverrsnitt $12\enh{cm}\times
+12\enh{cm}$ med farten $1.8\enh{m/s}$. Kanalen går over i et sirkulært rør med indre diameter $10\enh{cm}$ i samme
+høyde.
 \begin{deloppg}
-\item Hvor stor er kraften i wiren når de to heises opp med konstant fart?
-\item Hvor stor er kraften i wiren når de akselererer oppover med $0,80\enh{m/s^2}$?
-\item \stj Senere flyr helikopteret vannrett med de to hengende i wiren. Helikopteret og personene har akselerasjonen
-      $1,5\enh{m/s^2}$ framover, og wiren danner $15\degr$ med loddlinjen (se figuren). Tegn kreftene på personene, og finn
-      wirekraften og luftmotstanden på personene.
-\item \stj Hvor stor vinkel ville wiren dannet med loddlinjen med samme akselerasjon, men uten luftmotstand?
+\item Finn volumstrømmen i liter per sekund og i kubikkmeter per time.
+\item Hvor stor er farten i det sirkulære røret?
+\item Hvor lang tid tar det å fylle en ballasttank på $45\enh{m^3}$?
+\item Hvor stor er trykkforskjellen mellom kanalen og røret? Hvor er trykket størst?
 \end{deloppg}
+
+% =====================================================================
+\oppgave{Kasse på krengende dekk}{14}
+En kasse med reservedeler har masse $250\enh{kg}$ og står på et flatt dekk. Den statiske friksjonskoeffisienten
+mellom kassen og dekket er $0.35$, og den kinetiske er $0.25$. I sjøgang kan skipet krenge. Se bort fra at skipet
+akselererer, og regn som om dekket bare er et skråplan med vinkelen $\theta$.
 \begin{center}
 \begin{tikzpicture}[scale=0.9,>={Stealth[length=2.5mm]}]
-  \draw[thick,fill=red!55] (0,3.2) ellipse (0.95 and 0.42);
-  \draw[thick] (-0.9,3.3) -- (-2.5,3.42);
-  \draw[thick] (-2.5,3.15) -- (-2.5,3.7);
-  \draw[thick] (0,3.62) -- (0,3.88); \draw[thick] (-1.7,3.88) -- (1.7,3.88);
-  \draw[thick] (-0.75,2.62) -- (0.8,2.62); \draw[thick] (-0.4,2.84) -- (-0.5,2.62); \draw[thick] (0.4,2.84) -- (0.5,2.62);
-  \coordinate (W) at (0.1,2.8);
-  \coordinate (L) at ($(W)+(-105:2.5)$);
-  \coordinate (V) at ($(W)+(0,-1)$);
-  \draw[dashed] (W) -- ++(0,-2.6);
-  \draw[thick] (W) -- (L);
-  \node[draw,thick,fill=orange!75,minimum width=0.55cm,minimum height=0.75cm,anchor=north,rounded corners=2pt] at (L) {};
-  \pic[draw,"\small $15\degr$",angle radius=10mm,angle eccentricity=1.35] {angle = L--W--V};
-  \draw[->,very thick] (1.5,2.0) -- (2.9,2.0) node[right] {$a = 1,5\enh{m/s^2}$};
-  \draw[blue!60!black,thick,decorate,decoration={snake,amplitude=0.6mm,segment length=4mm}] (-3,-0.75) -- (3.5,-0.75);
+  \draw[thick] (0,0) -- (6,0);
+  \draw[thick,fill=gray!15] (0,0) -- (6,0) -- (6,2.8) -- cycle;
+  \begin{scope}[shift={(2.6,1.213)},rotate=25]
+    \draw[thick,fill=brown!40] (0,0) rectangle (1.1,0.8); \node at (0.55,0.4) {\small $m$};
+    \draw[thick] (1.1,0.2) -- (2.4,0.2) node[midway,above] {\small strapp};
+    \draw[thick,fill=gray!60] (2.4,0.1) circle (0.08);
+  \end{scope}
+  \draw (1.2,0) arc (0:25:1.2); \node at (1.55,0.3) {\small $\theta$};
+  \node[below] at (3,0) {\small vannrett};
+  \node at (4.6,1.45) {\small dekk};
 \end{tikzpicture}
 \end{center}
-
-% =====================================================================
-\oppgave{Skip med motstand}{12}
-Et lasteskip med masse $4,5\cdot 10^{6}\enh{kg}$ går med konstant fart $14$ knop på rett kurs. Motoren leverer da en effekt
-på $3,2\enh{MW}$ til framdriften. (Husk at effekt kan skrives $P = F\cdot v$.)
 \begin{deloppg}
-\item \stj Regn ut den samlede motstandskraften fra vann og luft på skipet.
-\item Hvor stor kinetisk energi har skipet?
-\item Motoren stoppes. Anta (urealistisk) at motstandskraften holder seg konstant lik verdien i a). Hvor langt og hvor lenge
-      glir skipet før det stopper? Kommenter om dette er realistisk.
-\item \stj Skipet skal i stedet slepe en lekter med $10$ knop. Ved $10$ knop er motstanden på selve skipet $230\enh{kN}$, og
-      slepet gir en ekstra motstandskraft på $120\enh{kN}$. Hvor stor effekt må motoren levere til framdriften?
+\item Hvor stor kan krengevinkelen bli før kassen begynner å gli, når den ikke er surret?
+\item \stj Kassen er surret med en strapp parallelt med dekket, som vist på figuren. Hvor stor kraft må strappen
+minst holde igjen med når krengevinkelen er $25\degr$?
+\end{deloppg}
+Ved $25\degr$ krengning ryker strappen, og kassen glir $3.5\enh{m}$ nedover dekket før den treffer en skott.
+\begin{deloppg}[resume]
+\item Finn akselerasjonen til kassen og farten idet den treffer skottet.
+\item Hvor mye potensiell energi har kassen tapt på de $3.5\enh{m}$? Hvor mye av dette er blitt til kinetisk energi,
+og hvor mye har friksjonen tatt?
 \end{deloppg}
 
 % =====================================================================
-\oppgave{Lekter}{12}
-En lekter er formet som en rektangulær boks med lengde $10,0\enh{m}$, bredde $4,0\enh{m}$ og høyde $1,5\enh{m}$.
-Tom ligger den med dypgang $0,40\enh{m}$ i sjøvann.
-\begin{deloppg}
-\item Finn massen til den tomme lekteren og dens gjennomsnittlige massetetthet (regnet ut fra hele boksvolumet).
-\item Av sikkerhetshensyn skal fribordet (avstanden fra vannflaten opp til dekkskanten) være minst $0,30\enh{m}$.
-      Hvor stor last kan lekteren ta?
-\item Vis at kraften fra vannet mot bunnen av den fullastede lekteren er like stor som tyngden av lekter og last.
-      (Tips: Bruk overtrykket mot bunnen.)
-\item Den tomme lekteren slepes opp en elv med ferskvann. Hvor stor blir dypgangen der?
-\end{deloppg}
-
-% =====================================================================
-\oppgave{Venturimåler}{12}
-I kjølevannssystemet til en motor strømmer sjøvann gjennom et vannrett rør med indre diameter $10\enh{cm}$. For å måle
-volumstrømmen er det satt inn en venturimåler, der røret snevres inn til diameter $5,0\enh{cm}$. Trykkforskjellen mellom
-det vide og det smale partiet er målt til $12\enh{kPa}$.
+\oppgave{Propellen på prøvebenken}{14}
+En propell testes på en prøvebenk i verkstedet. Navet kan regnes som en massiv sylinder med masse $60\enh{kg}$ og
+radius $0.25\enh{m}$. Propellen har fire blader. Hvert blad har masse $20\enh{kg}$ og kan regnes som en tynn stav
+med lengde $0.70\enh{m}$ som går radielt fra $0.25\enh{m}$ til $0.95\enh{m}$ fra aksen.
 \begin{center}
-\begin{tikzpicture}[scale=0.85,>={Stealth[length=2.5mm]}]
-  \fill[blue!12] (0,1) -- (2.5,1) -- (3.5,0.5) -- (4.7,0.5) -- (5.7,1) -- (8.2,1) -- (8.2,-1) -- (5.7,-1) -- (4.7,-0.5) -- (3.5,-0.5) -- (2.5,-1) -- (0,-1) -- cycle;
-  \draw[thick] (0,1) -- (1.05,1); \draw[thick] (1.35,1) -- (2.5,1) -- (3.5,0.5) -- (3.95,0.5);
-  \draw[thick] (4.25,0.5) -- (4.7,0.5) -- (5.7,1) -- (8.2,1);
-  \draw[thick] (0,-1) -- (2.5,-1) -- (3.5,-0.5) -- (4.7,-0.5) -- (5.7,-1) -- (8.2,-1);
-  % stigerør
-  \fill[blue!25] (1.05,1) rectangle (1.35,3.6);
-  \draw[thick] (1.05,1) -- (1.05,4.2); \draw[thick] (1.35,1) -- (1.35,4.2);
-  \fill[blue!25] (3.95,0.5) rectangle (4.25,2.35);
-  \draw[thick] (3.95,0.5) -- (3.95,4.2); \draw[thick] (4.25,0.5) -- (4.25,4.2);
-  \draw[dashed] (1.35,3.6) -- (5.0,3.6); \draw[dashed] (4.25,2.35) -- (5.0,2.35);
-  \draw[<->] (4.8,2.35) -- (4.8,3.6) node[midway,right] {$\Delta h$};
-  \draw[->,very thick,blue!60!black] (-0.9,0.55) -- (0.3,0.55) node[above,pos=0.3] {\small strøm};
-  \draw[|<->|] (0.5,-1) -- (0.5,1) node[midway,right] {\small $10\enh{cm}$};
-  \draw[|<->|] (4.1,-0.5) -- (4.1,0.5) node[midway,right] {\small $5,0\enh{cm}$};
-  \node at (1.2,-1.35) {\small 1};  \node at (4.1,-1.35) {\small 2};
+\begin{tikzpicture}[scale=1.1,>={Stealth[length=2.5mm]}]
+  \foreach \a in {0,90,180,270} {
+    \begin{scope}[rotate=\a]
+      \draw[thick,fill=gray!30,rounded corners=3pt] (0.5,-0.12) rectangle (1.9,0.12);
+    \end{scope}}
+  \draw[thick,fill=gray!55] (0,0) circle (0.5);
+  \fill (0,0) circle (1.5pt);
+  \draw[<->] (0,0) -- (225:0.5); \node[below left] at (225:0.5) {\small $0.25\enh{m}$};
+  \draw[|<->|] (0,2.15) -- (1.9,2.15) node[midway,above] {\small $0.95\enh{m}$};
+  \draw[dashed] (1.9,0.2) -- (1.9,2.15);
 \end{tikzpicture}
 \end{center}
 \begin{deloppg}
-\item Bruk kontinuitetsligningen til å vise at farten i det smale partiet er fire ganger så stor som i det vide partiet.
-\item Bruk Bernoullis ligning til å finne farten i begge partiene.
-\item Finn volumstrømmen i L/s og i m$^3$/h. Kontroller svaret med formelen for trykkfallsmåling i formelsamlingen.
-\item Trykkforskjellen kan også leses av med to åpne, loddrette stigerør (se figuren). Hvor stor er høydeforskjellen
-      $\Delta h$ mellom vannsøylene?
+\item Vis at treghetsmomentet til propellen om aksen er omtrent $34\enh{kg\,m^2}$.
+\item En motor gir propellen et konstant dreiemoment, slik at den går fra ro til $300$ omdreininger per minutt på
+$20\enh{s}$. Finn vinkelakselerasjonen og dreiemomentet.
+\item Hvor stor rotasjonsenergi har propellen ved $300$ omdreininger per minutt? Hvor mange omdreininger gjør den
+mens den spinner opp?
+\item \stj Motoren kobles fra, og friksjon i lagrene bremser propellen med et konstant dreiemoment. Propellen
+stopper etter $150\enh{s}$. Hvor stort er friksjonsmomentet, og hvor mange omdreininger gjør propellen før den
+stopper?
 \end{deloppg}
 
 % =====================================================================
-\oppgave{Radarantenne}{14}
-En radarantenne roterer om en loddrett akse gjennom midten. Antennen kan regnes som en tynn, homogen stav med lengde
-$2,4\enh{m}$ og masse $18\enh{kg}$, med en liten komponent med masse $1,5\enh{kg}$ i hver ende (regn dem som punktmasser).
+\oppgave{Kranarm med hydraulisk sylinder}{16}
+En kranarm om bord er $3.0\enh{m}$ lang, har masse $200\enh{kg}$ og kan regnes som en jevn stav. Armen er hengslet i
+A i den venstre enden og holdes vannrett av en hydraulisk sylinder som skyver loddrett oppover på armen
+$0.50\enh{m}$ fra A. Ytterst på armen er det boltet fast en gripeklo med masse $600\enh{kg}$, som kan regnes som en
+punktmasse.
 \begin{center}
-\begin{tikzpicture}[scale=1.0,>={Stealth[length=2.5mm]}]
-  \draw[line width=3.5pt,gray!70!black] (-2.4,0) -- (2.4,0);
-  \fill (-2.4,0) circle (4.5pt); \fill (2.4,0) circle (4.5pt);
-  \draw[thick,fill=white] (0,0) circle (3.5pt); \fill (0,0) circle (1pt);
-  \draw[->,thick] (35:0.75) arc (35:145:0.75);
-  \node[above] at (-2.4,0.2) {\small $1,5\enh{kg}$}; \node[above] at (2.4,0.2) {\small $1,5\enh{kg}$};
-  \node[below] at (1.65,-0.08) {\small stav, $18\enh{kg}$};
-  \node[below] at (0,-0.12) {\small akse};
-  \draw[|<->|] (-2.4,-0.75) -- (2.4,-0.75) node[midway,below] {$2,4\enh{m}$};
+\begin{tikzpicture}[scale=1.3,>={Stealth[length=2.5mm]}]
+  \fill[pattern=north east lines,pattern color=gray] (-0.5,-1.4) rectangle (0,0.6);
+  \draw[thick] (0,-1.4) -- (0,0.6);
+  \draw[thick,fill=gray!20] (0,-0.08) rectangle (3.0,0.08);
+  \fill (0,0) circle (2pt); \node[below right] at (0,-0.08) {A};
+  \draw[thick,fill=gray!40] (0.42,-1.4) rectangle (0.58,-0.6);
+  \draw[thick] (0.5,-0.6) -- (0.5,-0.08);
+  \draw[->,very thick] (0.5,-0.55) -- (0.5,-0.1) node[pos=0,below right] {\small $F$};
+  \draw[thick,fill=gray!60] (2.85,-0.08) -- (3.15,-0.08) -- (3.25,-0.45) -- (2.75,-0.45) -- cycle;
+  \node[right] at (3.25,-0.3) {\small gripeklo};
+  \draw[|<->|] (0,0.35) -- (0.5,0.35) node[right] {\small $0.50\enh{m}$};
+  \draw[|<->|] (0,0.85) -- (3.0,0.85) node[midway,above] {\small $3.0\enh{m}$};
 \end{tikzpicture}
-\figtekst{Antennen sett ovenfra.}
 \end{center}
 \begin{deloppg}
-\item Finn treghetsmomentet til antennen om rotasjonsaksen.
-\item Antennen roterer med $24\enh{rpm}$. Finn vinkelfarten, farten til endene og rotasjonsenergien.
-\item Fra ro skal antennen nå $24\enh{rpm}$ i løpet av $1,5$ omdreininger, med konstant vinkelakselerasjon. Finn
-      vinkelakselerasjonen, tiden dette tar og dreiemomentet motoren må gi (se bort fra friksjon).
-\item Lagrene gir i virkeligheten et konstant friksjonsmoment på $0,80\enh{N\,m}$. Hvor stort dreiemoment må motoren da gi
-      under oppstarten i c)? Når motoren slås av ved $24\enh{rpm}$, hvor lang tid tar det, og hvor mange omdreininger går
-      antennen før den stopper?
+\item Hvor stor kraft må sylinderen skyve med for å holde armen i ro?
+\item Hvor stor er kraften fra hengslet i A på armen, og hvilken retning har den?
+\end{deloppg}
+En hydraulikkslange ryker, og sylinderen mister kraften momentant.
+\begin{deloppg}[resume]
+\item Finn treghetsmomentet til armen med gripekloen om A, og vinkelakselerasjonen i det første øyeblikket. Hvor
+stor er akselerasjonen til gripekloen? Kommenter svaret.
+\item \stj Bruk energibevaring til å finne vinkelfarten til armen og farten til gripekloen når armen har rotert
+$30\degr$ nedover.
 \end{deloppg}
 
 % =====================================================================
-\oppgave{Utliggerbjelke}{14}
-En vannrett, homogen bjelke med lengde $4,0\enh{m}$ og masse $12\enh{kg}$ er hengslet i et skott i punktet A.
-Bjelken holdes oppe av en vaier fra ytterenden B til punktet C på skottet, $3,0\enh{m}$ rett over A.
-I ytterenden B henger en lyskaster med masse $8,0\enh{kg}$.
+\oppgave{Ballasttanken}{12}
+En ballasttank har vannrett bunn med mål $4.0\enh{m}\times 3.0\enh{m}$ og loddrette vegger. Tanken er luftet til
+friluft og inneholder sjøvann ($1030\enh{kg/m^3}$) til en høyde på $2.5\enh{m}$. Lufttrykket er $101.3\enh{kPa}$.
+\begin{deloppg}
+\item Hvor stor masse har ballastvannet?
+\item Finn trykket i bunnen av tanken. Hvor stor kraft virker på bunnen fra vannet (overtrykket)? Sammenlign med
+tyngden til vannet.
+\item I bunnen er det en sirkulær mannhullsluke med diameter $0.50\enh{m}$. Hvor stor kraft virker på luka fra
+vannet?
+\item \stj I bunnen åpnes en ventil med diameter $8.0\enh{cm}$, og vannet renner fritt ut. Finn utstrømningsfarten
+og volumstrømmen i det første øyeblikket. Hvor lang tid ville det tatt å tømme tanken hvis volumstrømmen holdt seg
+konstant? Vil det i virkeligheten ta lengre eller kortere tid? Begrunn svaret.
+\end{deloppg}
+
+% =====================================================================
+\oppgave{Lastebommen}{10}
+En lastebom er $4.0\enh{m}$ lang, har masse $150\enh{kg}$ med tyngdepunktet på midten, og er hengslet til masta i
+A. Bommen holdes vannrett av en vaier fra tuppen av bommen til masta. Vaieren danner vinkelen $30\degr$ med bommen.
+En last med masse $500\enh{kg}$ henger i tuppen.
 \begin{center}
-\begin{tikzpicture}[scale=0.95,>={Stealth[length=2.5mm]}]
-  \fill[pattern=north east lines,pattern color=gray] (-0.3,-1.0) rectangle (0,3.7);
-  \draw[thick] (0,-1.0) -- (0,3.7);
-  \node[left] at (-0.3,3.4) {\small skott};
-  \coordinate (A) at (0,0); \coordinate (B) at (4,0); \coordinate (C) at (0,3);
-  \draw[line width=3pt,brown!60!black] (A) -- (B);
-  \draw[thick] (B) -- (C);
-  \draw[thick] (B) -- (4,-0.45);
-  \draw[thick,fill=yellow!60] (3.7,-0.45) -- (4.3,-0.45) -- (4.45,-0.95) -- (3.55,-0.95) -- cycle;
-  \node[right] at (4.5,-0.7) {\small lyskaster};
-  \fill[white,draw=black,thick] (A) circle (3pt);
-  \fill (B) circle (2pt); \fill (C) circle (2pt);
-  \node[right] at (0.05,-0.3) {A}; \node[right] at (0.1,3.1) {C}; \node[above right] at (B) {B};
-  \node[above=2pt,sloped] at ($(B)!0.5!(C)$) {\small vaier};
-  \draw[|<->|] (0,-1.5) -- (4,-1.5) node[midway,below] {$4,0\enh{m}$};
-  \draw[|<->|] (-0.9,0) -- (-0.9,3) node[midway,left] {$3,0\enh{m}$};
+\begin{tikzpicture}[scale=1.1,>={Stealth[length=2.5mm]}]
+  \fill[gray!30] (-0.35,-1.4) rectangle (0,2.8);
+  \draw[thick] (0,-1.4) -- (0,2.8); \node[left] at (-0.35,2.4) {\small mast};
+  \draw[thick,fill=gray!20] (0,-0.07) rectangle (4.0,0.07);
+  \fill (0,0) circle (2pt); \node[left] at (-0.05,-0.3) {A};
+  \draw[thick] (4.0,0.07) -- (0,2.31);
+  \draw (3.2,0.07) arc (180:150:0.8); \node at (2.9,0.3) {\small $30\degr$};
+  \draw[thick] (4.0,-0.07) -- (4.0,-0.8);
+  \draw[thick,fill=brown!40] (3.45,-1.4) rectangle (4.55,-0.8); \node at (4.0,-1.1) {\small $500\enh{kg}$};
+  \draw[|<->|] (0,-1.7) -- (4.0,-1.7) node[midway,below] {\small $4.0\enh{m}$};
+  \node[above right] at (2.0,1.2) {\small vaier};
 \end{tikzpicture}
 \end{center}
 \begin{deloppg}
-\item Tegn kreftene på bjelken, og finn strekket i vaieren.
-\item Finn størrelsen og retningen på kraften fra hengselet i A.
-\item Vaieren tåler høyst $600\enh{N}$. Hvor tung lyskaster kan henge i B?
-\item Vaieren flyttes slik at den festes midt på bjelken ($2,0\enh{m}$ fra A), fortsatt til C. Finn det nye strekket i vaieren
-      med lyskasteren på $8,0\enh{kg}$. Hvorfor er det gunstigere å feste vaieren i enden?
+\item Hvor stor er kraften i vaieren?
+\item Finn den vannrette og den loddrette komponenten av kraften fra hengslet i A på bommen.
+\item \stj Vaieren tåler en kraft på $15\enh{kN}$. Hvor stor masse kan lasten i tuppen ha?
 \end{deloppg}
-
-\begin{center}\textit{Slutt på oppgavesettet}\end{center}
+\sluttoppgaver
 
 % #####################################################################
 \iflosning
 \lfstart
 
-\begin{kortsvar}
-1 & a) $75\enh{m/s}$, $112,5\enh{m}$ \quad b) $399\enh{m}$, $10,6\enh{s}$ \quad c) $19,7\enh{s}$, $88,5\enh{m/s}$ \quad d) se graf\\
-2 & a) $12,4$ knop $= 6,36\enh{m/s}$, kurs $014\degr$ \quad b) $30\enh{nm}$ N, $7,5\enh{nm}$ Ø, $30,9\enh{nm}$ \quad c) kurs $345,5\degr$, $11,6$ knop \quad d) $50\enh{nm}$; $037\degr$ og $143\degr$; $106\degr$\\
-3 & a) $1,57\enh{kN}$ \quad b) $1,70\enh{kN}$ \quad c) $T = 1,62\enh{kN}$, $L = 181\enh{N}$ \quad d) $8,7\degr$\\
-4 & a) $444\enh{kN}$ \quad b) $117\enh{MJ}$ \quad c) $263\enh{m}$, $73\enh{s}$ \quad d) $1,80\enh{MW}$\\
-5 & a) $16,4\enh{tonn}$, $273\enh{kg/m^3}$ \quad b) $32,8\enh{tonn}$ \quad c) $4,83\cdot 10^5\enh{N}$ begge \quad d) $0,41\enh{m}$\\
-6 & a) $v_2/v_1 = (D_1/D_2)^2 = 4$ \quad b) $1,25\enh{m/s}$ og $5,00\enh{m/s}$ \quad c) $9,81\enh{L/s} = 35,3\enh{m^3/h}$ \quad d) $1,19\enh{m}$\\
-7 & a) $13,0\enh{kg\,m^2}$ \quad b) $2,51\enh{rad/s}$, $3,02\enh{m/s}$, $40,9\enh{J}$ \quad c) $0,335\enh{rad/s^2}$, $7,50\enh{s}$, $4,34\enh{N\,m}$ \quad d) $5,14\enh{N\,m}$; $40,7\enh{s}$, $8,1$ omdr.\\
-8 & a) $229\enh{N}$ \quad b) $192\enh{N}$, $17,8\degr$ over horisontalen \quad c) $30,7\enh{kg}$ \quad d) $330\enh{N}$\\
-\end{kortsvar}
+% ---------------------------------------------------------------------
+\lfoppgave{1}{Verktøy fra masta}
+\lfdel{a} Fritt fall fra ro:
+\begin{align}
+h = \tfrac12 g t^2 \ \to\ t &= \sqrt{\frac{2h}{g}} = \sqrt{\frac{2\cdot 18}{9.81}} = \svar{1.92\enh{s}}\\
+v &= g t = 9.81\cdot 1.916 = \svar{18.8\enh{m/s}}
+\end{align}
+
+\lfdel{b}
+\begin{align}
+E_k = m g h = 0.80\cdot 9.81\cdot 18 = \svar{141\enh{J}}
+\end{align}
+Kontroll: $\tfrac12 m v^2 = \tfrac12\cdot 0.80\cdot 18.79^2 = 141\enh{J}$.
+
+\lfdel{c} Lina stiger til farten er null:
+\begin{align}
+h_{\max} = 1.5 + \frac{v_0^2}{2g} = 1.5 + \frac{15^2}{2\cdot 9.81} = 1.5 + 11.5 = \svar{13.0\enh{m}}
+\end{align}
+Lina \svar{når ikke opp}. For å stige $18 - 1.5 = 16.5\enh{m}$ trengs
+\begin{align}
+v_0 = \sqrt{2 g\cdot 16.5} = \sqrt{2\cdot 9.81\cdot 16.5} = \svar{18.0\enh{m/s}}
+\end{align}
+
+\lfdel{d} Vi legger origo på dekket med positiv retning oppover:
+\begin{align}
+y_{\text{nøkkel}} &= 18 - \tfrac12 g t^2, \qquad y_{\text{ball}} = 12\,t - \tfrac12 g t^2\\
+y_{\text{nøkkel}} = y_{\text{ball}} \ &\to\ 18 = 12\,t \ \to\ t = \svar{1.5\enh{s}}\\
+y &= 12\cdot 1.5 - \tfrac12\cdot 9.81\cdot 1.5^2 = \svar{6.96\enh{m}} \text{ over dekk}
+\end{align}
+Ballens fart er da $v = 12 - 9.81\cdot 1.5 = -2.7\enh{m/s}$, så ballen er \svar{på vei ned}.
+(Ballen snur etter $12/9.81 = 1.22\enh{s}$.)
 
 % ---------------------------------------------------------------------
-\lfoppgave{1 -- Signalrakett}
-\lfdel{a} Konstant akselerasjon fra ro:
-\[ v_1 = at = 25\cdot 3,0\enh{m/s} = \svar{75\enh{m/s}}, \qquad h_1 = \tfrac12 at^2 = \tfrac12\cdot 25\cdot 3,0^2\enh{m} = \svar{112,5\enh{m}} \]
-
-\lfdel{b} Etter motorfasen er akselerasjonen $-g$. På toppen er $v = 0$:
-\[ \Delta h = \frac{v_1^2}{2g} = \frac{75^2}{2\cdot 9,81}\enh{m} = 286,7\enh{m} \ \Rightarrow\ h_{\max} = 112,5 + 286,7\enh{m} = \svar{399\enh{m}} \]
-\[ t_{\text{topp}} = 3,0\enh{s} + \frac{v_1}{g} = 3,0 + 7,65\enh{s} = \svar{10,6\enh{s}} \]
-
-\lfdel{c} Farten ved nedslaget finner vi enklest med energi (fritt fall fra toppen):
-$v = \sqrt{2gh_{\max}} = \sqrt{2\cdot 9,81\cdot 399,2}\enh{m/s} = \svar{88,5\enh{m/s}}$ (nedover).
-Fallet fra toppen tar $t = v/g = 88,5/9,81 = 9,02\enh{s}$, så
-\[ t_{\text{tot}} = 10,65 + 9,02\enh{s} = \svar{19,7\enh{s}} \]
-
-\lfdel{d} Grafen er rett og stiger med stigningstall $25\enh{m/s^2}$ til $t = 3,0\enh{s}$. Deretter synker den med
-stigningstall $-9,81\enh{m/s^2}$, krysser $v = 0$ ved toppen ($t = 10,6\enh{s}$) og ender på $-88,5\enh{m/s}$:
-\begin{center}
-\begin{tikzpicture}
-\begin{axis}[width=11cm,height=5.5cm,xlabel={$t$ (s)},ylabel={$v$ (m/s)},xmin=0,xmax=21,ymin=-95,ymax=85,
-  xtick={0,3,10.65,19.67},ytick={-88.5,0,75},grid=major,grid style={gray!25},clip=false,
-  xticklabel style={/pgf/number format/precision=1}]
-\addplot[very thick,blue!70!black] coordinates {(0,0) (3,75) (19.67,-88.5)};
-\addplot[only marks,mark=*,red] coordinates {(10.65,0)};
-\node[above right] at (axis cs:10.65,0) {\small toppen};
-\end{axis}
-\end{tikzpicture}
-\end{center}
-
-% ---------------------------------------------------------------------
-\lfoppgave{2 -- Kurs og strøm}
+\lfoppgave{2}{Hydrofonen}
 \lfdel{a}
-\begin{minipage}[t]{0.6\linewidth}
-Farten over grunnen er vektorsummen av farten gjennom vannet og strømmen:
-\[ \vec v = (3,0;\ 12)\text{ knop},\qquad |\vec v| = \sqrt{3,0^2 + 12^2} = \svar{12,4\text{ knop}} \]
-som er $12,37\cdot 0,5144 = \svar{6,36\enh{m/s}}$.
-Retningen er $\tan\theta = \dfrac{3,0}{12} \Rightarrow \theta = 14,0\degr$ øst for nord, altså kurs over grunnen $\svar{014\degr}$.
-\end{minipage}\hfill
-\begin{minipage}[t]{0.36\linewidth}
-\vspace{0mm}
-\begin{tikzpicture}[scale=0.26,>={Stealth[length=2.2mm]}]
-  \draw[->,very thick] (0,0) -- (0,12) node[midway,left] {\small $12$};
-  \draw[->,very thick,blue!70!black] (0,12) -- (3,12) node[midway,above] {\small $3,0$};
-  \draw[->,very thick,red!70!black] (0,0) -- (3,12) node[midway,right] {\small $\vec v$};
-  \node[below] at (0,0) {\small start};
-  \draw[->,gray] (-3,0) -- (-3,3) node[above] {\small N};
-\end{tikzpicture}
-\end{minipage}
+\begin{align}
+p = p_0 + \rho g h = 101\,300 + 1030\cdot 9.81\cdot 40 = 101\,300 + 404\,172 = \svar{505\enh{kPa}}
+\end{align}
+Det er $505.5/101.3 = \svar{5.0}$ ganger lufttrykket.
 
-\lfdel{b} Konstant fart, så forflytning $=$ fart $\cdot$ tid:
-\begin{gather*}
-\Delta y = 12\cdot 2,5 = \svar{30\enh{nm}} \text{ mot nord}, \qquad \Delta x = 3,0\cdot 2,5 = \svar{7,5\enh{nm}} \text{ mot øst},\\
-s = \sqrt{30^2 + 7,5^2} = \svar{30,9\enh{nm}}
-\end{gather*}
+\lfdel{b}
+\begin{align}
+V &= \pi r^2 L = \pi\cdot 0.15^2\cdot 0.80 = 0.0565\enh{m^3}\\
+B &= \rho_{\text{sjø}} V g = 1030\cdot 0.0565\cdot 9.81 = 571\enh{N}\\
+S &= m g - B = 90\cdot 9.81 - 571 = 883 - 571 = \svar{312\enh{N}}
+\end{align}
 
-\lfdel{c} Fartøyet må styre litt mot vest, slik at østkomponenten av farten gjennom vannet opphever strømmen:
-\[ 12\sin\varphi = 3,0 \ \Rightarrow\ \varphi = 14,5\degr \text{ vest for nord, altså kurs } 360\degr - 14,5\degr = \svar{345,5\degr} \]
-\[ v_{\text{grunn}} = 12\cos 14,5\degr = \sqrt{12^2 - 3,0^2} = \svar{11,6\text{ knop}} \]
+\lfdel{c} Flottøren må gi en netto oppdrift (oppdrift minus egen tyngde) som er lik $S$:
+\begin{align}
+(\rho_{\text{sjø}} - \rho_{\text{skum}})\, V_f\, g &= S\\
+V_f &= \frac{311.5}{(1030 - 30)\cdot 9.81} = 0.0318\enh{m^3} = \svar{31.8\enh{L}}
+\end{align}
 
-\lfdel{d} $\vec{AB} = (18,\ 24)$ og $\vec{BC} = (12,\ -16)$:
-\[ |\vec{AB}| = \sqrt{18^2 + 24^2} = 30\enh{nm}, \quad |\vec{BC}| = \sqrt{12^2 + 16^2} = 20\enh{nm}, \quad s = \svar{50\enh{nm}} \]
-Kurs AB: $\tan\varphi = 18/24 \Rightarrow \svar{036,9\degr}$. \ Kurs BC: $12\enh{nm}$ øst og $16\enh{nm}$ sør gir
-$180\degr - \arctan(12/16) = \svar{143,1\degr}$.
-Kursendringen i B er vinkelen mellom $\vec{AB}$ og $\vec{BC}$:
-\[ \cos\beta = \frac{\vec{AB}\cdot\vec{BC}}{|\vec{AB}|\,|\vec{BC}|} = \frac{18\cdot 12 + 24\cdot(-16)}{30\cdot 20} = -0,28
-\ \Rightarrow\ \beta = \svar{106\degr} \text{ (til styrbord)} \]
-Kontroll: $143,1\degr - 36,9\degr = 106,2\degr$.
+\lfdel{d} Flottøren alene: oppdrift opp, egen tyngde og tau A ned.
+\begin{align}
+S_A = (\rho_{\text{sjø}} - \rho_{\text{skum}})\, V g = (1030 - 30)\cdot 0.060\cdot 9.81 = \svar{589\enh{N}}
+\end{align}
+Hydrofonen: $S_A$ og oppdrift opp, tyngde og tau B ned:
+\begin{align}
+S_A + B - m g - S_B = 0 \ \to\ S_B = 588.6 - 311.5 = \svar{277\enh{N}}
+\end{align}
 
 % ---------------------------------------------------------------------
-\lfoppgave{3 -- Redningshelikopter}
-\lfdel{a} Konstant fart gir $\sum F = 0$: $T = mg = 160\cdot 9,81\enh{N} = \svar{1,57\enh{kN}}$.
+\lfoppgave{3}{Ballastvann}
+\lfdel{a}
+\begin{align}
+q = A_1 v_1 = 0.12^2\cdot 1.8 = 0.0259\enh{m^3/s} = \svar{25.9\enh{L/s}} = 0.0259\cdot 3600 = \svar{93.3\enh{m^3/h}}
+\end{align}
 
-\lfdel{b} $T - mg = ma \ \Rightarrow\ T = m(g + a) = 160\,(9,81 + 0,80)\enh{N} = \svar{1,70\enh{kN}}$.
+\lfdel{b}
+\begin{align}
+v_2 = \frac{q}{A_2} = \frac{0.02592}{\pi\cdot 0.05^2} = \frac{0.02592}{7.85\cdot 10^{-3}} = \svar{3.30\enh{m/s}}
+\end{align}
 
 \lfdel{c}
-\begin{minipage}[t]{0.62\linewidth}
-På personene virker wirekraften $\vec T$ (langs wiren, skrått opp og framover), tyngden $\vec G$ og luftmotstanden
-$\vec L$ (bakover), se figuren. Akselerasjonen er vannrett, så summen av de loddrette kreftene er null, mens summen av
-de vannrette kreftene er $ma$. Vi dekomponerer wirekraften i en loddrett og en vannrett komponent:
-\begin{align*}
-&T\cos 15\degr = mg\\
-&\Rightarrow\ T = \frac{1569,6}{\cos 15\degr}\enh{N} = \svar{1,62\enh{kN}}
-\end{align*}
-\end{minipage}\hfill
-\begin{minipage}[t]{0.33\linewidth}
-\vspace{2mm}
-\begin{tikzpicture}[scale=0.85,>={Stealth[length=2.5mm]}]
-  \fill[orange!70] (-0.25,-0.35) rectangle (0.25,0.35);
-  \draw[->,very thick] (0,0) -- ($(0,0)+(75:2.2)$) node[above] {$\vec T$};
-  \draw[->,very thick] (0,0) -- (0,-1.9) node[below] {$\vec G$};
-  \draw[->,very thick,blue!70!black] (-0.25,0) -- (-1.2,0) node[left] {$\vec L$};
-  \draw[dashed] (0,0) -- (0,2.0);
-  \node at (0.28,1.3) {\scriptsize $15\degr$};
-  \draw[->,thick,gray] (0.7,-0.9) -- (1.6,-0.9) node[right] {\small $\vec a$};
-\end{tikzpicture}
-\end{minipage}
-\[ T\sin 15\degr - L = ma \ \Rightarrow\ L = 1625\sin 15\degr - 160\cdot 1,5\enh{N} = 420,6 - 240\enh{N} = \svar{181\enh{N}} \]
+\begin{align}
+t = \frac{V}{q} = \frac{45}{0.02592} = 1736\enh{s} = \svar{28.9\enh{min}}
+\end{align}
 
-\lfdel{d} Uten luftmotstand: $T\sin\theta = ma$ og $T\cos\theta = mg$. Vi deler likningene på hverandre:
-\[ \tan\theta = \frac{a}{g} = \frac{1,5}{9,81} \ \Rightarrow\ \theta = \svar{8,7\degr} \]
-Luftmotstanden drar personene bakover og gjør vinkelen større (som i c).
+\lfdel{d} Bernoulli i samme høyde:
+\begin{align}
+p_1 - p_2 = \tfrac12\rho\,(v_2^2 - v_1^2) = \tfrac12\cdot 1030\,(3.30^2 - 1.8^2) = \svar{3.94\enh{kPa}}
+\end{align}
+Trykket er \svar{størst i kanalen}, der farten er minst.
 
 % ---------------------------------------------------------------------
-\lfoppgave{4 -- Skip med motstand}
-\lfdel{a} $v = 14\cdot 0,5144 = 7,20\enh{m/s}$. Ved konstant fart er skyvekraften lik motstanden:
-\[ P = F\cdot v \ \Rightarrow\ F = \frac{P}{v} = \frac{3,2\cdot 10^{6}}{7,20}\enh{N} = \svar{444\enh{kN}} \]
+\lfoppgave{4}{Kasse på krengende dekk}
+\lfdel{a} Kassen står akkurat når $G_x = \mu_s N$, altså $m g\sin\theta = \mu_s m g\cos\theta$:
+\begin{align}
+\tan\theta = \mu_s = 0.35 \ \to\ \theta = \svar{19.3\degr}
+\end{align}
 
-\lfdel{b} $E_k = \tfrac12 mv^2 = \tfrac12\cdot 4,5\cdot 10^{6}\cdot 7,20^2\enh{J} = \svar{117\enh{MJ}}$
+\lfdel{b} $G = 250\cdot 9.81 = 2452.5\enh{N}$. Ved $25\degr$:
+\begin{align}
+G_x = G\sin 25\degr = 1036\enh{N}, \qquad N = G\cos 25\degr = 2223\enh{N}
+\end{align}
+Den statiske friksjonen hjelper til og kan gi høyst $\mu_s N = 0.35\cdot 2223 = 778\enh{N}$. Resten må strappen ta:
+\begin{align}
+F_{\text{strapp}} = G_x - \mu_s N = 1036 - 778 = \svar{259\enh{N}}
+\end{align}
 
-\lfdel{c} Motstanden gjør et (negativt) arbeid som fjerner all kinetisk energi:
-\[ F\cdot s = E_k \ \Rightarrow\ s = \frac{1,167\cdot 10^{8}}{4,44\cdot 10^{5}}\enh{m} = \svar{263\enh{m}} \]
-Retardasjonen er $a = F/m = 0,0987\enh{m/s^2}$, så $t = v/a = 7,20/0,0987 = \svar{73\enh{s}}$.
-Dette er ikke realistisk: Motstanden avtar kraftig når farten avtar (omtrent som $v^2$), så skipet vil i virkeligheten
-gli mye lenger, gjerne flere kilometer.
+\lfdel{c} Kassen glir nedover, så den kinetiske friksjonen virker oppover dekket:
+\begin{align}
+a &= g\,(\sin 25\degr - \mu_k\cos 25\degr) = 9.81\,(0.4226 - 0.25\cdot 0.9063) = \svar{1.92\enh{m/s^2}}\\
+v &= \sqrt{2 a s} = \sqrt{2\cdot 1.923\cdot 3.5} = \svar{3.67\enh{m/s}}
+\end{align}
 
-\lfdel{d} $v = 10\cdot 0,5144 = 5,144\enh{m/s}$, og skyvekraften må være lik den totale motstanden:
-\[ P = F\cdot v = (230 + 120)\cdot 10^{3}\cdot 5,144\enh{W} = \svar{1,80\enh{MW}} \]
-
-% ---------------------------------------------------------------------
-\lfoppgave{5 -- Lekter}
-\lfdel{a} En flytende lekter fortrenger sin egen masse i vann (oppdrift $=$ tyngde):
-\[ m = \rho V_{\text{fortrengt}} = 1025\cdot 10,0\cdot 4,0\cdot 0,40\enh{kg} = \svar{16,4\enh{tonn}}, \qquad
-   \bar\rho = \frac{16\,400}{10,0\cdot 4,0\cdot 1,5}\enh{kg/m^3} = \svar{273\enh{kg/m^3}} \]
-
-\lfdel{b} Største dypgang er $1,5 - 0,30 = 1,2\enh{m}$:
-\[ m_{\text{tot}} = 1025\cdot 10,0\cdot 4,0\cdot 1,2\enh{kg} = 49\,200\enh{kg} \ \Rightarrow\ m_{\text{last}} = 49\,200 - 16\,400\enh{kg} = \svar{32,8\enh{tonn}} \]
-
-\lfdel{c} Lufttrykket virker på alle sider og faller bort, og trykkreftene på sidene er vannrette og opphever hverandre.
-Overtrykket mot bunnen er
-\[ \Delta p = \rho g d = 1025\cdot 9,81\cdot 1,2\enh{Pa} = 12,07\enh{kPa}, \qquad F = \Delta p\cdot A = 12\,066\cdot 40\enh{N} = \svar{4,83\cdot 10^{5}\enh{N}} \]
-Tyngden er $G = 49\,200\cdot 9,81\enh{N} = 4,83\cdot 10^{5}\enh{N}$, altså like stor. Oppdriften \emph{er} trykkraften mot bunnen.
-
-\lfdel{d} Massen er den samme, men ferskvann har mindre tetthet:
-\[ d = \frac{m}{\rho_{\text{f}} A} = \frac{16\,400}{1000\cdot 40}\enh{m} = \svar{0,41\enh{m}} \]
-Lekteren synker altså $1\enh{cm}$ dypere i ferskvann.
+\lfdel{d} Kassen synker $3.5\sin 25\degr = 1.48\enh{m}$:
+\begin{align}
+\Delta E_p &= m g\, s\sin 25\degr = 2452.5\cdot 1.479 = \svar{3.63\enh{kJ}}\\
+E_k &= \tfrac12 m v^2 = \tfrac12\cdot 250\cdot 3.669^2 = \svar{1.68\enh{kJ}}\\
+W_{\text{friksjon}} &= \mu_k N s = 0.25\cdot 2223\cdot 3.5 = \svar{1.94\enh{kJ}}
+\end{align}
+Kontroll: $1.68 + 1.94 = 3.63\enh{kJ}$ (avrundet).
 
 % ---------------------------------------------------------------------
-\lfoppgave{6 -- Venturimåler}
-\lfdel{a} Kontinuitetsligningen: $A_1v_1 = A_2v_2$, så
-\[ \frac{v_2}{v_1} = \frac{A_1}{A_2} = \frac{\pi D_1^2/4}{\pi D_2^2/4} = \left(\frac{10}{5,0}\right)^2 = 4 \]
+\lfoppgave{5}{Propellen på prøvebenken}
+\lfdel{a} Navet er en massiv sylinder. Hvert blad er en stav med tyngdepunkt $d = 0.25 + 0.35 = 0.60\enh{m}$ fra aksen,
+så vi bruker Steiners sats:
+\begin{align}
+I_{\text{nav}} &= \tfrac12 M R^2 = \tfrac12\cdot 60\cdot 0.25^2 = 1.88\enh{kg\,m^2}\\
+I_{\text{blad}} &= \tfrac1{12} m L^2 + m d^2 = \tfrac1{12}\cdot 20\cdot 0.70^2 + 20\cdot 0.60^2 = 0.82 + 7.20 = 8.02\enh{kg\,m^2}\\
+I &= 1.88 + 4\cdot 8.02 = \svar{33.9\enh{kg\,m^2}}
+\end{align}
 
-\lfdel{b} Bernoulli i vannrett rør ($h_1 = h_2$):
-\[ p_1 - p_2 = \tfrac12\rho(v_2^2 - v_1^2) = \tfrac12\rho\,(16 - 1)\,v_1^2 \ \Rightarrow\
-v_1 = \sqrt{\frac{2\Delta p}{15\rho}} = \sqrt{\frac{2\cdot 12\,000}{15\cdot 1025}}\enh{m/s} = \svar{1,25\enh{m/s}} \]
-og $v_2 = 4v_1 = \svar{5,00\enh{m/s}}$.
+\lfdel{b} $300\text{ omdr/min} = 300\cdot 2\pi/60 = 31.4\enh{rad/s}$.
+\begin{align}
+\alpha &= \frac{\Delta\omega}{\Delta t} = \frac{31.4}{20} = \svar{1.57\enh{rad/s^2}}\\
+\tau &= I\alpha = 33.9\cdot 1.571 = \svar{53.3\enh{N\,m}}
+\end{align}
 
-\lfdel{c} $q = A_1v_1 = \pi\cdot 0,050^2\cdot 1,249\enh{m^3/s} = 9,81\cdot 10^{-3}\enh{m^3/s} = \svar{9,81\enh{L/s}} = \svar{35,3\enh{m^3/h}}$.
+\lfdel{c}
+\begin{align}
+E_{\text{rot}} &= \tfrac12 I\omega^2 = \tfrac12\cdot 33.9\cdot 31.4^2 = \svar{16.7\enh{kJ}}\\
+\theta &= \tfrac12\omega t = \tfrac12\cdot 31.4\cdot 20 = 314\enh{rad} = \frac{314}{2\pi} = \svar{50\text{ omdreininger}}
+\end{align}
 
-Kontroll med formelen for trykkfallsmåling, der $r_A = A_2/A_1 = 0,25$:
-\[ q = A_2\sqrt{\frac{2\Delta p}{(1 - r_A^2)\rho}} = 1,963\cdot 10^{-3}\sqrt{\frac{2\cdot 12\,000}{(1 - 0,0625)\cdot 1025}}\enh{m^3/s} = 9,81\cdot 10^{-3}\enh{m^3/s} \]
-
-\lfdel{d} Trykkforskjellen tilsvarer en vannsøyle: $\Delta p = \rho g\Delta h$, så
-\[ \Delta h = \frac{12\,000}{1025\cdot 9,81}\enh{m} = \svar{1,19\enh{m}} \]
-Søylen står høyest over det vide partiet, der trykket er størst.
-
-% ---------------------------------------------------------------------
-\lfoppgave{7 -- Radarantenne}
-\lfdel{a} Stav om midten pluss to punktmasser i avstand $L/2$:
-\[ I = \tfrac{1}{12}ML^2 + 2m\left(\tfrac{L}{2}\right)^2 = \tfrac{1}{12}\cdot 18\cdot 2,4^2 + 2\cdot 1,5\cdot 1,2^2 = 8,64 + 4,32 = \svar{13,0\enh{kg\,m^2}} \]
-
-\lfdel{b} Vinkelfart, fart i endene og rotasjonsenergi:
-\[ \omega = 24\cdot\frac{2\pi}{60} = \svar{2,51\enh{rad/s}}, \quad v = \omega r = 2,51\cdot 1,2 = \svar{3,02\enh{m/s}}, \quad
-E = \tfrac12 I\omega^2 = \tfrac12\cdot 12,96\cdot 2,51^2 = \svar{40,9\enh{J}} \]
-
-\lfdel{c} $\varphi = 1,5\cdot 2\pi = 9,42\enh{rad}$. Tidløs formel for rotasjon, $\omega^2 = 2\alpha\varphi$:
-\[ \alpha = \frac{\omega^2}{2\varphi} = \frac{2,513^2}{2\cdot 9,42} = \svar{0,335\enh{rad/s^2}}, \quad
-t = \frac{\omega}{\alpha} = \svar{7,50\enh{s}}, \quad \tau = I\alpha = 12,96\cdot 0,335 = \svar{4,34\enh{N\,m}} \]
-
-\lfdel{d} Motoren må i tillegg overvinne friksjonen: $\tau_{\text{motor}} = I\alpha + \tau_{\text{fr}} = 4,34 + 0,80 = \svar{5,14\enh{N\,m}}$.
-
-Når motoren slås av, er friksjonen det eneste momentet: $\alpha_{\text{fr}} = 0,80/12,96 = 0,0617\enh{rad/s^2}$.
-\[ t = \frac{\omega}{\alpha_{\text{fr}}} = \frac{2,513}{0,0617}\enh{s} = \svar{40,7\enh{s}}, \qquad
-\varphi = \frac{E}{\tau_{\text{fr}}} = \frac{40,9}{0,80}\enh{rad} = 51,2\enh{rad} = \svar{8,1 \text{ omdr.}} \]
+\lfdel{d}
+\begin{align}
+\alpha_f &= \frac{31.4}{150} = 0.209\enh{rad/s^2}, \qquad \tau_f = I\alpha_f = 33.9\cdot 0.209 = \svar{7.1\enh{N\,m}}\\
+\theta &= \tfrac12\omega t = \tfrac12\cdot 31.4\cdot 150 = 2356\enh{rad} = \svar{375\text{ omdreininger}}
+\end{align}
+Kontroll med energi: friksjonsarbeidet $\tau_f\theta = 7.11\cdot 2356 = 16.7\enh{kJ}$ er lik rotasjonsenergien.
 
 % ---------------------------------------------------------------------
-\lfoppgave{8 -- Utliggerbjelke}
-\lfdel{a} Kreftene på bjelken: tyngden $G_b = 12\cdot 9,81 = 117,7\enh{N}$ midt på, lyskasteren $G_l = 8,0\cdot 9,81 = 78,5\enh{N}$
-i B, vaierkraften $T$ langs BC og hengselkraften i A. Vaieren er $\sqrt{4,0^2 + 3,0^2} = 5,0\enh{m}$ lang, så vinkelen
-med bjelken har $\sin\theta = 0,60$ og $\cos\theta = 0,80$. Moment om A:
-\[ T\cdot 0,60\cdot 4,0 = 117,7\cdot 2,0 + 78,5\cdot 4,0 = 549,4\enh{N\,m} \ \Rightarrow\ T = \svar{229\enh{N}} \]
+\lfoppgave{6}{Kranarm med hydraulisk sylinder}
+\lfdel{a} Moment om A (tyngden til armen virker $1.5\enh{m}$ fra A):
+\begin{align}
+F\cdot 0.50 &= 200\cdot 9.81\cdot 1.5 + 600\cdot 9.81\cdot 3.0 = 2943 + 17\,658 = 20\,601\enh{N\,m}\\
+F &= \frac{20\,601}{0.50} = \svar{41.2\enh{kN}}
+\end{align}
 
-\lfdel{b} Kraftsum vannrett og loddrett gir komponentene av hengselkraften:
-\begin{align*}
-H &= T\cos\theta = 229\cdot 0,80 = 183\enh{N} \text{ (ut fra skottet)}\\
-V &= G_b + G_l - T\sin\theta = 196,2 - 137,3 = 58,9\enh{N} \text{ (opp)}\\
-F_A &= \sqrt{183^2 + 58,9^2} = \svar{192\enh{N}}, \qquad \tan\phi = \frac{58,9}{183} \ \Rightarrow\ \phi = \svar{17,8\degr} \text{ over horisontalen}
-\end{align*}
+\lfdel{b} Kraftsum loddrett, med $F_A$ positiv oppover:
+\begin{align}
+F_A + F - (200 + 600)\cdot 9.81 = 0 \ \to\ F_A = 7848 - 41\,202 = \svar{-33.4\enh{kN}}
+\end{align}
+Hengslet drar altså armen \svar{nedover} med $33.4\enh{kN}$. Sylinderen sitter nær hengslet og må skyve mye mer enn
+tyngden, så hengslet må holde igjen.
 
-\lfdel{c} Med $T = 600\enh{N}$: $\ 600\cdot 2,4 = 117,7\cdot 2,0 + m\cdot 9,81\cdot 4,0 \ \Rightarrow\
-m = \dfrac{1440 - 235,4}{39,24}\enh{kg} = \svar{30,7\enh{kg}}$.
+\lfdel{c} Staven om enden pluss punktmassen:
+\begin{align}
+I &= \tfrac13 m L^2 + M L^2 = \tfrac13\cdot 200\cdot 3.0^2 + 600\cdot 3.0^2 = 600 + 5400 = \svar{6000\enh{kg\,m^2}}\\
+\alpha &= \frac{\tau}{I} = \frac{20\,601}{6000} = \svar{3.43\enh{rad/s^2}}\\
+a_{\text{klo}} &= \alpha L = 3.43\cdot 3.0 = \svar{10.3\enh{m/s^2}}
+\end{align}
+Gripekloen akselererer \emph{raskere} enn $g$, fordi armen også drar den ned. En last som bare hang løst i en vaier fra
+tuppen, ville falt fritt med $g$, og vaieren ville blitt slakk.
 
-\lfdel{d} Nå går vaieren fra $(2,0;\ 0)$ til $(0;\ 3,0)$, så $\sin\theta' = \dfrac{3,0}{\sqrt{2,0^2 + 3,0^2}} = 0,832$.
-Armen til vaierkraften om A blir $2,0\cdot 0,832 = 1,66\enh{m}$ (mot $2,4\enh{m}$ før):
-\[ T' = \frac{549,4}{1,66}\enh{N} = \svar{330\enh{N}} \]
-Med vaieren festet i enden får vaierkraften størst arm om A, og da trengs minst kraft for å gi det samme dreiemomentet.
+\lfdel{d} Etter $30\degr$ har tyngdepunktet til armen sunket $1.5\sin 30\degr = 0.75\enh{m}$, og gripekloen
+$3.0\sin 30\degr = 1.5\enh{m}$:
+\begin{align}
+\Delta E_p &= 200\cdot 9.81\cdot 0.75 + 600\cdot 9.81\cdot 1.5 = 1472 + 8829 = 10\,301\enh{J}\\
+\tfrac12 I\omega^2 = \Delta E_p \ \to\ \omega &= \sqrt{\frac{2\cdot 10\,301}{6000}} = \svar{1.85\enh{rad/s}}\\
+v_{\text{klo}} &= \omega L = 1.85\cdot 3.0 = \svar{5.56\enh{m/s}}
+\end{align}
+
+% ---------------------------------------------------------------------
+\lfoppgave{7}{Ballasttanken}
+\lfdel{a}
+\begin{align}
+m = \rho V = 1030\cdot 4.0\cdot 3.0\cdot 2.5 = 30\,900\enh{kg} = \svar{30.9\text{ tonn}}
+\end{align}
+
+\lfdel{b}
+\begin{align}
+p &= p_0 + \rho g h = 101\,300 + 1030\cdot 9.81\cdot 2.5 = 101\,300 + 25\,261 = \svar{126.6\enh{kPa}}\\
+F &= \rho g h\cdot A = 25\,261\cdot 12 = \svar{303\enh{kN}}
+\end{align}
+Det er nøyaktig tyngden til vannet, $m g = 30\,900\cdot 9.81 = 303\enh{kN}$, fordi veggene er loddrette.
+
+\lfdel{c}
+\begin{align}
+F = \rho g h\cdot \pi r^2 = 25\,261\cdot\pi\cdot 0.25^2 = \svar{4.96\enh{kN}}
+\end{align}
+
+\lfdel{d} Torricelli:
+\begin{align}
+v &= \sqrt{2 g h} = \sqrt{2\cdot 9.81\cdot 2.5} = \svar{7.00\enh{m/s}}\\
+q &= A v = \pi\cdot 0.040^2\cdot 7.00 = 0.0352\enh{m^3/s} = \svar{35.2\enh{L/s}}\\
+t &= \frac{V}{q} = \frac{30}{0.0352} = 852\enh{s} \approx \svar{14\enh{min}}
+\end{align}
+I virkeligheten tar det \svar{lengre tid}. Når vannstanden synker, blir utstrømningsfarten $\sqrt{2gh}$ mindre, og
+volumstrømmen avtar. (Det tar faktisk dobbelt så lang tid, omtrent $28\enh{min}$.)
+
+% ---------------------------------------------------------------------
+\lfoppgave{8}{Lastebommen}
+\lfdel{a} Moment om A. Bare den loddrette komponenten av vaierkraften, $S\sin 30\degr$, har arm ($4.0\enh{m}$):
+\begin{align}
+S\sin 30\degr\cdot 4.0 &= 150\cdot 9.81\cdot 2.0 + 500\cdot 9.81\cdot 4.0 = 2943 + 19\,620 = 22\,563\enh{N\,m}\\
+S &= \frac{22\,563}{0.50\cdot 4.0} = \svar{11.3\enh{kN}}
+\end{align}
+
+\lfdel{b} Vaieren drar tuppen inn mot masta og oppover. Kraftsummene gir
+\begin{align}
+F_{Ax} &= S\cos 30\degr = 11\,282\cdot 0.866 = \svar{9.77\enh{kN}} \text{ (bort fra masta)}\\
+F_{Ay} &= (150 + 500)\cdot 9.81 - S\sin 30\degr = 6377 - 5641 = \svar{736\enh{N}} \text{ (oppover)}
+\end{align}
+Hengslet skyver altså bommen ut fra masta. Kraften er $\sqrt{9770^2 + 736^2} = 9.80\enh{kN}$.
+
+\lfdel{c} Sett $S = 15\,000\enh{N}$ i momentligningen:
+\begin{align}
+15\,000\cdot 0.50\cdot 4.0 = 2943 + m\cdot 9.81\cdot 4.0 \ \to\ m = \frac{30\,000 - 2943}{39.24} = \svar{690\enh{kg}}
+\end{align}
+
+\begin{kortsvar}
+1 & a) $1.92\enh{s}$, $18.8\enh{m/s}$ \quad b) $141\enh{J}$ \quad c) nei, $13.0\enh{m}$; $18.0\enh{m/s}$ \quad d) $1.5\enh{s}$, $6.96\enh{m}$, på vei ned\\
+2 & a) $505\enh{kPa}$, 5.0 ganger \quad b) $312\enh{N}$ \quad c) $31.8\enh{L}$ \quad d) $S_A = 589\enh{N}$, $S_B = 277\enh{N}$\\
+3 & a) $25.9\enh{L/s}$, $93.3\enh{m^3/h}$ \quad b) $3.30\enh{m/s}$ \quad c) $28.9\enh{min}$ \quad d) $3.94\enh{kPa}$, størst i kanalen\\
+4 & a) $19.3\degr$ \quad b) $259\enh{N}$ \quad c) $1.92\enh{m/s^2}$, $3.67\enh{m/s}$ \quad d) $3.63\enh{kJ}$ $= 1.68\enh{kJ} + 1.94\enh{kJ}$\\
+5 & a) $33.9\enh{kg\,m^2}$ \quad b) $1.57\enh{rad/s^2}$, $53.3\enh{N\,m}$ \quad c) $16.7\enh{kJ}$, 50 omdr. \quad d) $7.1\enh{N\,m}$, 375 omdr.\\
+6 & a) $41.2\enh{kN}$ \quad b) $33.4\enh{kN}$ nedover \quad c) $6000\enh{kg\,m^2}$, $3.43\enh{rad/s^2}$, $10.3\enh{m/s^2}$ \quad d) $1.85\enh{rad/s}$, $5.56\enh{m/s}$\\
+7 & a) $30.9$ tonn \quad b) $126.6\enh{kPa}$, $303\enh{kN}$ \quad c) $4.96\enh{kN}$ \quad d) $7.00\enh{m/s}$, $35.2\enh{L/s}$, ca.\ $14\enh{min}$, lengre\\
+8 & a) $11.3\enh{kN}$ \quad b) $9.77\enh{kN}$ bort fra masta, $736\enh{N}$ opp \quad c) $690\enh{kg}$\\
+\end{kortsvar}
 \fi
 
 \end{document}

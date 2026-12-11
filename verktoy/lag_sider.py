@@ -17,9 +17,8 @@ _TR = ROT / "docs/data/trening.json"
 TRENING = json.loads(_TR.read_text(encoding="utf8")) if _TR.exists() else None
 REPO_SIDER = "https://felixeriksen04-maker.github.io/Fysikk-eksamen/"
 
-KONSTANTER = ("g = 9,81 m/s², ρ<sub>sjø</sub> = 1025 kg/m³, ρ<sub>ferskvann</sub> = 1000 kg/m³, "
-              "ρ<sub>luft</sub> = 1,24 kg/m³, p<sub>0</sub> = 101,3 kPa = 1 atm, "
-              "1 nm = 1852 m, 1 knop = 0,5144 m/s")
+KONSTANTER = ("oppgis i oppgaveteksten, som på eksamen 2024 og 2025 (g = 9.81 m/s², ρ<sub>sjø</sub> = 1030 kg/m³, "
+              "ρ<sub>ferskvann</sub> = 1000 kg/m³, p<sub>0</sub> = 101.3 kPa, 1 knop = 0.514 m/s)")
 STJ = "**(\\*)**"
 
 
@@ -57,7 +56,8 @@ def eksamen_side(e):
     l = ['<a name="topp"></a>', "", f"# Prøveeksamen {n}", "", " · ".join(nav), "",
          f"**Tid:** 5 timer · **Hjelpemidler:** godkjent kalkulator og utdelt formelsamling  ",
          f"**Konstanter:** {KONSTANTER}", "",
-         f"> Deloppgaver merket {STJ} er på nivå med stjerneoppgavene i ukeoppgavene. "
+         f"> Deloppgaver merket {STJ} er på nivå med stjerneoppgavene i ukeoppgavene. I PDF-en vises merket bare i "
+         "versjonen med løsningsforslag, slik som på en ekte eksamen. "
          "Prøv selv først, åpne så «Fasit» under deloppgaven, og se løsningsforslaget for hele utregningen.",
          "", "| Nr | Oppgave | Tema | Uke | Vekt |", "|---:|---|---|---|---:|"]
     for o in e["oppgaver"]:
@@ -75,6 +75,8 @@ def eksamen_side(e):
             l += [f"> **Figur:** se [oppgavesettet (PDF)](../{pdf(e)}), side {o['side']}.", ""]
         for p in o["deler"]:
             stj = f"{STJ} " if p["stjerne"] else ""
+            if p.get("forHtml"):
+                l += [md(p["forHtml"]), ""]
             l += [f"**{p['bokstav']})** {stj}{md(p['html'])}", "",
                   f"<details><summary>Fasit {p['bokstav']})</summary>", "", md(p["fasitHtml"]), "", "</details>", ""]
         l += [f"Hele utregningen står i [løsningsforslaget (PDF)](../{pdf(e, True)}), side {o['sideLf']}. "
@@ -87,9 +89,13 @@ def readme():
     ek = DATA["eksamener"]
     alle = [(e, o) for e in ek for o in e["oppgaver"]]
     l = ["# Prøveeksamener i fysikk – ING2321 Fysikk for navigatører 1", "",
-         "Fem prøveeksamener med fasit og løsningsforslag, laget for å øve til eksamen. Oppgavene er vinklet mot "
-         "maritime situasjoner og bygger på temaene fra ukeoppgavene. Hvert sett har 8 hovedoppgaver med 3–4 "
-         f"deloppgaver, og deloppgaver merket {STJ} er på nivå med stjerneoppgavene.", "",
+         "Fem prøveeksamener med fasit og løsningsforslag, laget for å øve til eksamen. Settene følger formen til "
+         "eksamen høst 2024 og høst 2025: maritime oppgaver med en sammenhengende historie, flere tema i samme "
+         "oppgave, vekt i prosent på hver oppgave, konstantene oppgitt i teksten og desimalpunktum. Hvert sett har "
+         "8 hovedoppgaver med 3–4 deloppgaver og 5 timer. Deloppgaver merket "
+         f"{STJ} er på nivå med stjerneoppgavene. I PDF-ene vises merket bare i versjonen med løsningsforslag.", "",
+         "Løsningsforslaget har en del per oppgave («Oppgave N Tittel - Fasit») med nummererte ligninger, og en "
+         "fasit i kortform til slutt.", "",
          "I tillegg er det 24 treningsoppgaver med hint og fullstendig løsning i krefter på skråplan, statikk, "
          "hydrodynamikk og rotasjonsdynamikk.", "",
          "> Øvingssett for egentrening – ikke en offisiell eksamen.", "",

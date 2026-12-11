@@ -162,7 +162,8 @@ def math(s, html):
 def prose(s, html):
     """Konverter løpende tekst med innebygd matte."""
     s = re.sub(r"(?<!\\)%.*", "", s)
-    s = s.replace("\\stj", "").replace("~", "\u00a0").replace("---", "—").replace("--", "–")
+    s = s.replace("\\stj", "").replace("\\sluttoppgaver", "").replace("~", "\u00a0").replace("---", "—").replace("--", "–")
+    s = re.sub(r"\\merknad\{([^{}]*)\}", r"\\emph{\1}", s)
     s = re.sub(r"\s*\n\s*", " ", s)
     parts = re.split(r"(\\\[.*?\\\]|\$.*?\$)", s)
     out = []
@@ -204,7 +205,7 @@ def parse_forside(tex):
         ukeliste = []
         for a, b in re.findall(r"(\d)(?:--(\d))?", uker):
             ukeliste += list(range(int(a), int(b or a) + 1))
-        rows.append({"nr": int(nr), "tittel": title, "tema": topic, "uker": sorted(set(ukeliste)),
+        rows.append({"nr": int(nr), "tittel": prose(title, False), "tema": prose(topic, False), "uker": sorted(set(ukeliste)),
                      "stjerneTittel": star, "vekt": int(re.match(r"\d+", vekt).group(0))})
     return rows
 
@@ -258,12 +259,12 @@ def main():
         rows = parse_forside(tex)
         tasks_part = tex.split("\\iflosning")[0]
         tasks_part = tasks_part.split("\\begin{center}\\textit{Slutt")[0]
-        chunks = re.split(r"\\oppgave\{", tasks_part)[1:]
+        chunks = re.split(r"\\oppgave\*?\{", tasks_part)[1:]
         ks = parse_kortsvar(tex)
         pdf = PDFDIR / f"Proveeksamen_{n}.pdf"
         pdf_lf = PDFDIR / f"Proveeksamen_{n}_med_losningsforslag.pdf"
         pt, plf = page_texts(pdf), page_texts(pdf_lf)
-        lf_start = find_page(plf, r"Løsningsforslag\s+[–-]\s+Prøveeksamen")
+        lf_start = find_page(plf, r"^\s*Oppgave\s+1\s+.*[–-]\s*Fasit\s*$")
         exam = {"nr": n, "pdf": pdf.name, "pdfLf": pdf_lf.name, "sider": len(pt), "siderLf": len(plf),
                 "lfStartSide": lf_start, "oppgaver": []}
         assert len(chunks) == 8 == len(rows), (n, len(chunks))
@@ -272,15 +273,25 @@ def main():
             body = chunk.split("}", 2)[2]
             has_fig = "\\begin{tikzpicture}" in body
             body = strip_figures(body)
-            intro, rest = body.split("\\begin{deloppg}")
-            items_src = rest.split("\\end{deloppg}")[0]
-            items = [it for it in re.split(r"\\item\b", items_src)[1:]]
+            # Deloppgavene kan komme i flere blokker med fortellende tekst imellom.
+            blokker = list(re.finditer(r"\\begin\{deloppg\}(?:\[resume\])?(.*?)\\end\{deloppg\}", body, re.S))
+            intro = body[:blokker[0].start()]
+            items, for_tekst = [], []
+            for b, m in enumerate(blokker):
+                mellom = "" if b == 0 else body[blokker[b - 1].end():m.start()]
+                for j, it in enumerate(re.split(r"\\item\b", m.group(1))[1:]):
+                    items.append(it)
+                    for_tekst.append(mellom if j == 0 else "")
+            etter = body[blokker[-1].end():]
+            assert not prose(etter, False), (n, k, etter)
             deler = []
             for j, it in enumerate(items):
                 letter = "abcde"[j]
                 deler.append({
                     "bokstav": letter,
                     "stjerne": "\\stj" in it,
+                    "for": prose(for_tekst[j], False),
+                    "forHtml": prose(for_tekst[j], True),
                     "tekst": prose(it, False),
                     "html": prose(it, True),
                     "fasit": prose(ks[k][letter], False),
@@ -288,8 +299,8 @@ def main():
                 })
             assert len(deler) == len(ks[k]), (n, k, len(deler), ks[k].keys())
             side = find_page(pt, rf"^\s*Oppgave\s+{k}\s{{2,}}")
-            side_lf = find_page(plf, rf"^\s*Oppgave\s+{k}\s+[–-]\s", start=lf_start or 1)
-            clean_title = re.sub(r"\s*\(\*\)\s*$", "", title)
+            side_lf = find_page(plf, rf"^\s*Oppgave\s+{k}\s+.*[–-]\s*Fasit\s*$", start=lf_start or 1)
+            clean_title = prose(re.sub(r"\s*\(\*\)\s*$", "", title), False)
             exam["oppgaver"].append({
                 "nr": k, "tittel": clean_title, "tema": row["tema"], "uker": row["uker"],
                 "vekt": row["vekt"], "figur": has_fig,

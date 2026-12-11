@@ -5,382 +5,372 @@
 [← Oversikt](../README.md) · [Oppgavesett (PDF)](../docs/pdf/Proveeksamen_2.pdf) · [Løsningsforslag (PDF)](../docs/pdf/Proveeksamen_2_med_losningsforslag.pdf) · [← Prøveeksamen 1](eksamen-1.md) · [Prøveeksamen 3 →](eksamen-3.md)
 
 **Tid:** 5 timer · **Hjelpemidler:** godkjent kalkulator og utdelt formelsamling  
-**Konstanter:** g = 9,81 m/s², ρ<sub>sjø</sub> = 1025 kg/m³, ρ<sub>ferskvann</sub> = 1000 kg/m³, ρ<sub>luft</sub> = 1,24 kg/m³, p<sub>0</sub> = 101,3 kPa = 1 atm, 1 nm = 1852 m, 1 knop = 0,5144 m/s
+**Konstanter:** oppgis i oppgaveteksten, som på eksamen 2024 og 2025 (g = 9.81 m/s², ρ<sub>sjø</sub> = 1030 kg/m³, ρ<sub>ferskvann</sub> = 1000 kg/m³, p<sub>0</sub> = 101.3 kPa, 1 knop = 0.514 m/s)
 
-> Deloppgaver merket **(\*)** er på nivå med stjerneoppgavene i ukeoppgavene. Prøv selv først, åpne så «Fasit» under deloppgaven, og se løsningsforslaget for hele utregningen.
+> Deloppgaver merket **(\*)** er på nivå med stjerneoppgavene i ukeoppgavene. I PDF-en vises merket bare i versjonen med løsningsforslag, slik som på en ekte eksamen. Prøv selv først, åpne så «Fasit» under deloppgaven, og se løsningsforslaget for hele utregningen.
 
 | Nr | Oppgave | Tema | Uke | Vekt |
 |---:|---|---|---|---:|
-| 1 | [Torpedo](#oppgave-1) **(\*)** | Bevegelse | 1 | 12 % |
-| 2 | [Containerløft](#oppgave-2) | Newtons lover | 2, 3 | 12 % |
-| 3 | [Kasse på lasterampe](#oppgave-3) | Friksjon og energi | 3, 4 | 12 % |
-| 4 | [Linekaster](#oppgave-4) **(\*)** | Fjær og energi | 3, 4 | 12 % |
-| 5 | [Hydrofon med ballong](#oppgave-5) | Oppdrift | 5 | 12 % |
-| 6 | [Hull i skroget](#oppgave-6) | Hydrodynamikk | 5 | 12 % |
-| 7 | [Propell](#oppgave-7) | Rotasjon | 6 | 14 % |
-| 8 | [Landgang og båre](#oppgave-8) | Statikk | 7 | 14 % |
+| 1 | [ROV ved inspeksjon](#oppgave-1) **(\*)** | Oppdrift, fritt fall og Newtons 2. lov | 1, 2, 3, 5 | 14 % |
+| 2 | [Lekteren](#oppgave-2) **(\*)** | Oppdrift og trykk | 2, 5 | 12 % |
+| 3 | [Venturimåler i kjølevannet](#oppgave-3) **(\*)** | Strømning | 5 | 10 % |
+| 4 | [Livbåten opp slippen](#oppgave-4) **(\*)** | Skråplan, friksjon og energi | 3, 4 | 16 % |
+| 5 | [Vanntett dør](#oppgave-5) **(\*)** | Rotasjon | 6 | 14 % |
+| 6 | [Båre under øvelsen](#oppgave-6) **(\*)** | Statikk og friksjon | 3, 7 | 12 % |
+| 7 | [Brannøvelse](#oppgave-7) **(\*)** | Strømning, Bernoulli og kast | 1, 5 | 14 % |
+| 8 | [Gangvei over lasteluka](#oppgave-8) **(\*)** | Statikk | 7 | 8 % |
 
 ---
 
 <a name="oppgave-1"></a>
 
-## Oppgave 1 – Torpedo
+## Oppgave 1 – ROV ved inspeksjon
 
-*Bevegelse · uke 1 · vekt 12 %* · **(\*)** hele oppgaven
+*Oppdrift, fritt fall og Newtons 2. lov · uke 1, 2, 3, 5 · vekt 14 %* · **(\*)** noen deloppgaver
 
-En torpedo skytes ut fra et fartøy. I akselerasjonsfasen er posisjonen gitt ved &lt;br&gt;s(t) = (1,8 m/s<sup>2</sup>)·t<sup>2</sup> − (0,060 m/s<sup>3</sup>)·t<sup>3</sup>,&lt;br&gt; der t er tiden etter utskytingen. Når akselerasjonen har blitt null, går torpedoen videre rett fram med konstant fart (toppfarten). Legg merke til at akselerasjonen ikke er konstant i akselerasjonsfasen.
+Et forsyningsskip bruker en fjernstyrt undervannsfarkost (ROV) til å inspisere en rørledning. ROV-en har masse 180 kg og et ytre volum på 0.16 m<sup>3</sup>. Den senkes ned i sjøen med en vaier fra en kran. Massetettheten til sjøvann er 1030 kg/m<sup>3</sup>.
 
-**a)** Finn uttrykk for farten v(t) og akselerasjonen a(t) i akselerasjonsfasen.
+> **Figur:** se [oppgavesettet (PDF)](../docs/pdf/Proveeksamen_2.pdf), side 2.
+
+**a)** Finn den midlere massetettheten til ROV-en. Vil den flyte eller synke hvis vaieren ble koblet fra i vannet?
 
 <details><summary>Fasit a)</summary>
 
-v = 3,6t − 0,18t<sup>2</sup>, a = 3,6 − 0,36t
+1125 kg/m<sup>3</sup>, synker
 
 </details>
 
-**b)** Finn posisjonen, farten og akselerasjonen etter 5,0 s.
+**b)** Hvor stor er kraften i vaieren når ROV-en henger i ro i lufta, og når den henger i ro helt under vann?
 
 <details><summary>Fasit b)</summary>
 
-37,5 m, 13,5 m/s, 1,8 m/s<sup>2</sup>
+1.77 kN, 149 N
 
 </details>
 
-**c)** Hvor lenge varer akselerasjonsfasen? Hva blir toppfarten, og hvor langt har torpedoen gått når den når toppfarten?
+Under en løfteoperasjon henger ROV-en i ro 2.5 m over vannflaten. Kroken løser seg ut ved et uhell. Se bort fra luftmotstand.
+
+**c)** Hvor lang tid tar det før ROV-en treffer vannet, og hvor stor fart har den da?
 
 <details><summary>Fasit c)</summary>
 
-10 s, 18,0 m/s, 120 m
+0.714 s, 7.00 m/s
 
 </details>
 
-**d)** Målet ligger 1,50 km rett fram. Hvor lang tid tar det fra utskyting til treff? Oppgi også toppfarten i knop.
+**d)** **(\*)** Etter at ROV-en er hentet opp, slippes den helt fri i vannet (fra ro) uten at thrusterne går. Finn akselerasjonen i det første øyeblikket. Hvor stor kraft må thrusterne gi for at ROV-en i stedet skal få en akselerasjon på 0.20 m/s<sup>2</sup> rett oppover? Se bort fra vannmotstanden.
 
 <details><summary>Fasit d)</summary>
 
-86,7 s, 35,0 knop
+0.828 m/s<sup>2</sup>, 185 N
 
 </details>
 
-Hele utregningen står i [løsningsforslaget (PDF)](../docs/pdf/Proveeksamen_2_med_losningsforslag.pdf), side 6. [Til toppen ↑](#topp)
+Hele utregningen står i [løsningsforslaget (PDF)](../docs/pdf/Proveeksamen_2_med_losningsforslag.pdf), side 10. [Til toppen ↑](#topp)
 
 ---
 
 <a name="oppgave-2"></a>
 
-## Oppgave 2 – Containerløft
+## Oppgave 2 – Lekteren
 
-*Newtons lover · uke 2, 3 · vekt 12 %*
+*Oppdrift og trykk · uke 2, 5 · vekt 12 %* · **(\*)** noen deloppgaver
 
-En skipskran løfter en container med masse 12,0 tonn rett opp fra kaia. Containeren starter i ro og akselererer jevnt med 0,40 m/s<sup>2</sup> i 3,0 s. Deretter løftes den med konstant fart, før den bremses jevnt ned til ro med en akselerasjon på 0,60 m/s<sup>2</sup> rettet nedover. Se bort fra massen til kranwiren.
+En lekter har form som en rettvinklet kasse med lengde 30 m og bredde 9.0 m. Tom lekter har masse 120 tonn. Lekteren skal laste containere som hver har masse 20 tonn. Største tillatte dypgang er 2.0 m. Massetettheten til sjøvann er 1030 kg/m<sup>3</sup> og til ferskvann 1000 kg/m<sup>3</sup>. Lufttrykket er 101.3 kPa.
 
-> **Figur:** se [oppgavesettet (PDF)](../docs/pdf/Proveeksamen_2.pdf), side 2.
+> **Figur:** se [oppgavesettet (PDF)](../docs/pdf/Proveeksamen_2.pdf), side 3.
 
-**a)** Tegn kreftene på containeren, og finn kraften i kranwiren i hver av de tre fasene.
+**a)** Hvor stor er dypgangen til den tomme lekteren i sjøvann?
 
 <details><summary>Fasit a)</summary>
 
-122,5 kN, 117,7 kN, 110,5 kN
+0.43 m
 
 </details>
 
-**b)** Containeren skal løftes 15,0 m til sammen. Hvor lang tid tar hele løftet?
+**b)** Hvor mange containere kan lekteren laste i sjøvann uten å overskride største tillatte dypgang?
 
 <details><summary>Fasit b)</summary>
 
-15,0 s
+21 containere
 
 </details>
 
-**c)** Kranwiren har en bruddlast på 150 kN, og det kreves en sikkerhetsfaktor på 1,2, det vil si at wiren aldri skal belastes med mer enn 150 kN/1,2. Hva er den største tillatte akselerasjonen oppover med denne containeren?
+Lekteren lastes med det antallet containere du fant i b), og slepes så opp en elv med ferskvann.
+
+**c)** Finn dypgangen i sjøvann og i ferskvann. Kommenter svaret.
 
 <details><summary>Fasit c)</summary>
 
-0,61 m/s<sup>2</sup>
+1.94 m og 2.00 m
 
 </details>
 
-**d)** Containeren henger i kroken med to like lange stropper som går til hver sin ende av containeren (se figuren). Hver stropp danner 60° med horisontalen. Hvor stor er kraften i hver stropp når containeren henger i ro? Hva skjer med stroppekraften hvis vinkelen med horisontalen blir mindre?
+**d)** **(\*)** Finn trykket mot bunnen av lekteren i sjøvann. Blir trykket mot bunnen større, mindre eller like stort når lekteren kommer opp i ferskvannet? Begrunn svaret.
 
 <details><summary>Fasit d)</summary>
 
-68,0 kN; kraften øker
+120.9 kPa, likt
 
 </details>
 
-Hele utregningen står i [løsningsforslaget (PDF)](../docs/pdf/Proveeksamen_2_med_losningsforslag.pdf), side 6. [Til toppen ↑](#topp)
+Hele utregningen står i [løsningsforslaget (PDF)](../docs/pdf/Proveeksamen_2_med_losningsforslag.pdf), side 10. [Til toppen ↑](#topp)
 
 ---
 
 <a name="oppgave-3"></a>
 
-## Oppgave 3 – Kasse på lasterampe
+## Oppgave 3 – Venturimåler i kjølevannet
 
-*Friksjon og energi · uke 3, 4 · vekt 12 %*
+*Strømning · uke 5 · vekt 10 %* · **(\*)** noen deloppgaver
 
-En kasse med masse 50 kg står på en lasterampe som heller 15° med horisontalen. Friksjonstallene mellom kassen og rampa er μ<sub>s</sub> = 0,40 og μ<sub>k</sub> = 0,30.
+Kjølevannet (sjøvann, 1030 kg/m<sup>3</sup>) til hovedmotoren går gjennom et rør med indre diameter 100 mm. For å måle volumstrømmen er det satt inn en venturimåler der røret smalner av til diameter 50 mm. Røret ligger vannrett.
 
-> **Figur:** se [oppgavesettet (PDF)](../docs/pdf/Proveeksamen_2.pdf), side 3.
+> **Figur:** se [oppgavesettet (PDF)](../docs/pdf/Proveeksamen_2.pdf), side 4.
 
-**a)** Tegn kreftene som virker på kassen. Finn komponentene av tyngdekraften parallelt med og normalt på rampa, og vis at kassen blir liggende i ro.
+**a)** Volumstrømmen er 18 L/s. Finn strømningsfarten i det vide røret og i innsnevringen.
 
 <details><summary>Fasit a)</summary>
 
-127 N og 474 N; R<sub>s,max</sub> = 190 N &gt; 127 N
+2.29 m/s, 9.17 m/s
 
 </details>
 
-**b)** Hvor stor kraft parallelt med rampa må til for at kassen skal begynne å gli oppover?
+**b)** Hvor stor er trykkforskjellen p<sub>1</sub> − p<sub>2</sub>?
 
 <details><summary>Fasit b)</summary>
 
-316 N
+40.6 kPa
 
 </details>
 
-**c)** Kassen er i bevegelse oppover rampa, og trekkraften parallelt med rampa er 300 N. Finn akselerasjonen.
+**c)** **(\*)** En annen dag viser venturimåleren en trykkforskjell på 25 kPa. Hvor stor er volumstrømmen da? Oppgi svaret i L/s.
 
 <details><summary>Fasit c)</summary>
 
-0,62 m/s<sup>2</sup>
+14.1 L/s
 
 </details>
 
-**d)** Kassen får et lite dytt slik at den så vidt kommer i bevegelse oppover (startfart tilnærmet null), og blir deretter dratt 8,0 m oppover rampa med trekkraften 300 N. Sett opp et energiregnskap med arbeidet fra trekkraften, økningen i potensiell energi og friksjonsarbeidet, og finn farten til kassen til slutt.
-
-<details><summary>Fasit d)</summary>
-
-3,15 m/s
-
-</details>
-
-Hele utregningen står i [løsningsforslaget (PDF)](../docs/pdf/Proveeksamen_2_med_losningsforslag.pdf), side 7. [Til toppen ↑](#topp)
+Hele utregningen står i [løsningsforslaget (PDF)](../docs/pdf/Proveeksamen_2_med_losningsforslag.pdf), side 11. [Til toppen ↑](#topp)
 
 ---
 
 <a name="oppgave-4"></a>
 
-## Oppgave 4 – Linekaster
+## Oppgave 4 – Livbåten opp slippen
 
-*Fjær og energi · uke 3, 4 · vekt 12 %* · **(\*)** hele oppgaven
+*Skråplan, friksjon og energi · uke 3, 4 · vekt 16 %* · **(\*)** noen deloppgaver
 
-For å få en kastline over til et annet fartøy brukes en linekaster med en fjær. Fjæra har fjærstivhet k = 2,4 kN/m og presses sammen 25 cm. Prosjektilet med line har masse 0,50 kg. Se bort fra massen til fjæra, fra vekten av lina og fra høydeforskjellen mens fjæra strekkes ut.
+En livbåt med masse 2.8 tonn står på en slipp som heller 25°. Båten dras opp slippen av en vinsj med en vaier som er parallell med slippen. Den statiske friksjonskoeffisienten mellom båten og slippen er 0.45, og den kinetiske er 0.30.
 
-**a)** Hvor stor energi er lagret i den sammenpressede fjæra?
+> **Figur:** se [oppgavesettet (PDF)](../docs/pdf/Proveeksamen_2.pdf), side 5.
+
+**a)** Båten står i ro nederst på slippen. Hvor stor kraft må vinsjen dra med for at båten akkurat skal begynne å gli oppover?
 
 <details><summary>Fasit a)</summary>
 
-75 J
+22.8 kN
 
 </details>
 
-**b)** Hvor stor fart får prosjektilet når det forlater linekasteren? Hvor høyt ville det steget om det ble skutt loddrett opp, uten luftmotstand?
+Når båten først er i bevegelse, dras den med konstant akselerasjon fra ro, og den løftes 6.0 m i høyden på 30 s.
+
+**b)** Hvor langt dras båten langs slippen, og hvor stor er akselerasjonen? Hvor stor er kraften i vaieren?
 
 <details><summary>Fasit b)</summary>
 
-17,3 m/s, 15,3 m
+14.2 m, 0.0316 m/s<sup>2</sup>, 19.2 kN
 
 </details>
 
-**c)** I en test loddrett opp når prosjektilet bare 12,0 m høyde. Hvor mye mekanisk energi gikk tapt, og hvor stor gjennomsnittlig luftmotstand tilsvarer det på vei opp?
+**c)** Hvor mye øker den potensielle energien til båten, og hvor mye arbeid gjør friksjonen på den samme strekningen?
 
 <details><summary>Fasit c)</summary>
 
-16,1 J, 1,35 N
+165 kJ, 106 kJ
 
 </details>
 
-**d)** Hvor mye må fjæra presses sammen for at prosjektilet (uten luftmotstand) skal nå 20 m høyde?
+**d)** **(\*)** Båten står stille halvveis oppe på slippen da vaieren ryker. Blir båten stående? Hvis ikke, finn akselerasjonen nedover slippen.
 
 <details><summary>Fasit d)</summary>
 
-28,6 cm
+glir, 1.48 m/s<sup>2</sup>
 
 </details>
 
-Hele utregningen står i [løsningsforslaget (PDF)](../docs/pdf/Proveeksamen_2_med_losningsforslag.pdf), side 8. [Til toppen ↑](#topp)
+Hele utregningen står i [løsningsforslaget (PDF)](../docs/pdf/Proveeksamen_2_med_losningsforslag.pdf), side 11. [Til toppen ↑](#topp)
 
 ---
 
 <a name="oppgave-5"></a>
 
-## Oppgave 5 – Hydrofon med ballong
+## Oppgave 5 – Vanntett dør
 
-*Oppdrift · uke 5 · vekt 12 %*
+*Rotasjon · uke 6 · vekt 14 %* · **(\*)** noen deloppgaver
 
-En hydrofon (undervannsmikrofon) er formet som en kule med radius 20 cm og har masse 60 kg. Den skal holdes svevende i sjøvann ved hjelp av en luftfylt ballong. Se bort fra massen og volumet til tauene og fra massen til selve ballongduken.
+En vanntett dør er en stålplate med høyde 1.0 m, bredde 0.80 m og tykkelse 15 mm. Massetettheten til stål er 7800 kg/m<sup>3</sup>. Døra er hengslet langs den ene loddrette kanten og åpnes av en hydraulisk motor. Døra kan regnes som en tynn plate. Treghetsmomentet om hengslene blir da som for en stav om den ene enden, I = ⅓Mb<sup>2</sup>, der b er bredden. Se bort fra friksjon i hengslene.
 
-> **Figur:** se [oppgavesettet (PDF)](../docs/pdf/Proveeksamen_2.pdf), side 4.
+> **Figur:** se [oppgavesettet (PDF)](../docs/pdf/Proveeksamen_2.pdf), side 6.
 
-**a)** Finn oppdriften på hydrofonen og strekket i tauet mellom hydrofonen og ballongen.
+**a)** Finn massen til døra, og vis at treghetsmomentet om hengslene er omtrent 20 kg m<sup>2</sup>.
 
 <details><summary>Fasit a)</summary>
 
-337 N, 252 N
+93.6 kg, 20.0 kg m<sup>2</sup>
 
 </details>
 
-**b)** Hvor stor radius må ballongen ha for at systemet skal sveve i ro?
+Døra åpnes fra ro, og motoren gir den en konstant vinkelakselerasjon slik at den er åpnet 90° etter 2.0 s.
+
+**b)** Finn vinkelakselerasjonen og vinkelfarten etter 2.0 s.
 
 <details><summary>Fasit b)</summary>
 
-18,2 cm
+0.785 rad/s<sup>2</sup>, 1.57 rad/s
 
 </details>
 
-**c)** Ballongen byttes ut med en ballong med radius 30 cm, og hydrofonen festes i tillegg med et tau ned til et lodd på havbunnen (figuren til høyre). Tegn kreftene på ballongen og på hydrofonen, og finn strekket i tau A og tau B.
+**c)** Hvor stort dreiemoment gir motoren? Hvor stor kraft svarer det til hvis kraften virker vinkelrett på døra i ytterkanten? Hvor stor er rotasjonsenergien til døra etter 2.0 s?
 
 <details><summary>Fasit c)</summary>
 
-T<sub>A</sub> = 1,14 kN, T<sub>B</sub> = 884 N
+15.7 N m, 19.6 N, 24.6 J
 
 </details>
 
-**d)** Hydrofonen henger på 75 m dyp. Hvor stort er trykket der? Forklar kort hvorfor en myk ballong gir mindre oppdrift jo dypere den kommer.
+**d)** **(\*)** Når døra er åpnet 90°, tar en hydraulisk demper over og bremser døra jevnt til ro over ytterligere 10°. Hvor stort dreiemoment må demperen gi?
 
 <details><summary>Fasit d)</summary>
 
-855 kPa
+141 N m
 
 </details>
 
-Hele utregningen står i [løsningsforslaget (PDF)](../docs/pdf/Proveeksamen_2_med_losningsforslag.pdf), side 8. [Til toppen ↑](#topp)
+Hele utregningen står i [løsningsforslaget (PDF)](../docs/pdf/Proveeksamen_2_med_losningsforslag.pdf), side 12. [Til toppen ↑](#topp)
 
 ---
 
 <a name="oppgave-6"></a>
 
-## Oppgave 6 – Hull i skroget
+## Oppgave 6 – Båre under øvelsen
 
-*Hydrodynamikk · uke 5 · vekt 12 %*
+*Statikk og friksjon · uke 3, 7 · vekt 12 %* · **(\*)** noen deloppgaver
 
-Et fartøy får et sirkulært hull med diameter 5,0 cm i skroget, 3,0 m under vannlinjen. Anta at vannet inne i rommet står lavere enn hullet, og at det er lufttrykk p<sub>0</sub> inne i rommet, slik at vi kan bruke Torricellis lov.
+Under en mann-over-bord-øvelse skal en markør fraktes på en båre. Båren med markøren har en samlet masse på 80 kg. Avstanden mellom håndtakene i A (hodeenden) og B (fotenden) er 2.4 m, og tyngdepunktet ligger 1.0 m fra A. Bærerne holder i håndtakene og drar bare loddrett når ikke annet er oppgitt.
 
-**a)** Finn farten til vannet gjennom hullet og volumstrømmen inn i fartøyet, i L/s og i m<sup>3</sup>/h.
+> **Figur:** se [oppgavesettet (PDF)](../docs/pdf/Proveeksamen_2.pdf), side 7.
+
+**a)** Båren bæres vannrett. Hvor stor kraft må hver av bærerne løfte med?
 
 <details><summary>Fasit a)</summary>
 
-7,67 m/s, 15,1 L/s = 54,2 m<sup>3</sup>/h
+F<sub>A</sub> = 458 N, F<sub>B</sub> = 327 N
 
 </details>
 
-**b)** Lensepumpa har kapasitet 40 m<sup>3</sup>/h. Hvor mye øker vannmengden i rommet per time, og hvor lang tid tar det før det står 25 m<sup>3</sup> vann i rommet?
+**b)** Bæreren i B setter sin ende ned på dekket. Bæreren i A løfter sin ende loddrett opp til båren heller 20° med dekket. Hvor stor kraft må A løfte med nå? Forklar resultatet.
 
 <details><summary>Fasit b)</summary>
 
-14,2 m<sup>3</sup>/h, 1,76 h
+458 N
 
 </details>
 
-**c)** Mannskapet skal presse en plate mot hullet fra innsiden. Hvor stor kraft må de minst presse med?
+Ved en trang dør må bæreren i A dra båren alene. Han holder håndtakene i A 0.90 m over dekket, mens enden i B sklir langs dekket. Den kinetiske friksjonskoeffisienten mellom båren og dekket er 0.50, og båren dras med konstant fart.
+
+**c)** **(\*)** Finn normalkraften fra dekket i B og friksjonskraften. Hvor stor er den vannrette og den loddrette komponenten av kraften fra bæreren?
 
 <details><summary>Fasit c)</summary>
 
-59 N
+N = 272 N, R = 136 N, F<sub>x</sub> = 136 N, F<sub>y</sub> = 513 N
 
 </details>
 
-**d)** Hvor stor ville volumstrømmen vært om hullet hadde ligget 6,0 m under vannlinjen (samme diameter)? Hvor mange ganger større er dette enn i a)?
-
-<details><summary>Fasit d)</summary>
-
-21,3 L/s, √2 = 1,41 ganger
-
-</details>
-
-Hele utregningen står i [løsningsforslaget (PDF)](../docs/pdf/Proveeksamen_2_med_losningsforslag.pdf), side 8. [Til toppen ↑](#topp)
+Hele utregningen står i [løsningsforslaget (PDF)](../docs/pdf/Proveeksamen_2_med_losningsforslag.pdf), side 13. [Til toppen ↑](#topp)
 
 ---
 
 <a name="oppgave-7"></a>
 
-## Oppgave 7 – Propell
+## Oppgave 7 – Brannøvelse
 
-*Rotasjon · uke 6 · vekt 14 %*
+*Strømning, Bernoulli og kast · uke 1, 5 · vekt 14 %* · **(\*)** noen deloppgaver
 
-En propell består av et nav og tre blader. Navet kan regnes som en massiv sylinder med masse 4,0 kg og radius 8,0 cm. Hvert blad kan regnes som en tynn, homogen stav med masse 1,5 kg og lengde 50 cm, som går radielt ut fra navets ytterkant, altså fra 8,0 cm til 58 cm fra rotasjonsaksen.
+Under en brannøvelse pumpes sjøvann (1030 kg/m<sup>3</sup>) gjennom en brannslange med indre diameter 5.0 cm. Strålerøret i enden av slangen har en åpning med diameter 2.0 cm. Pumpa leverer 600 L/min.
 
-> **Figur:** se [oppgavesettet (PDF)](../docs/pdf/Proveeksamen_2.pdf), side 5.
-
-**a)** Vis at treghetsmomentet til propellen om rotasjonsaksen er I = 0,60 kg m<sup>2</sup>.
+**a)** Hvor stor er strømningsfarten i slangen og i åpningen på strålerøret?
 
 <details><summary>Fasit a)</summary>
 
-0,597 kg m<sup>2</sup>
+5.09 m/s, 31.8 m/s
 
 </details>
 
-**b)** Motoren gir et konstant dreiemoment på 12 N m. Hvor lang tid tar det fra ro til propellen roterer med 180 rpm? Se bort fra vannmotstand.
+**b)** Strålerøret holdes vannrett. Hvor stort er overtrykket i slangen like før strålerøret?
 
 <details><summary>Fasit b)</summary>
 
-0,94 s
+508 kPa
 
 </details>
 
-**c)** Hvor mange omdreininger tar oppstarten? Hvor stor rotasjonsenergi har propellen ved 180 rpm, og hvor stor fart har bladtuppene?
+**c)** Strålerøret rettes loddrett oppover. Hvor høyt kan vannstrålen nå, og hvor lang tid bruker vannet på å nå toppen? Se bort fra luftmotstanden.
 
 <details><summary>Fasit c)</summary>
 
-1,41 omdr., 106 J, 10,9 m/s
+51.6 m, 3.24 s
 
 </details>
 
-**d)** Motoren kobles fra, og et konstant bremsende dreiemoment på 1,5 N m stopper propellen. Hvor lang tid tar det, og hvor mange omdreininger går propellen før den stopper?
+**d)** **(\*)** Pumpa står 8.0 m lavere enn strålerøret, og slangen har samme diameter hele veien. Hvor stort overtrykk må pumpa gi når strålerøret holdes vannrett? Se bort fra friksjon i slangen.
 
 <details><summary>Fasit d)</summary>
 
-7,50 s, 11,2 omdr.
+589 kPa
 
 </details>
 
-Hele utregningen står i [løsningsforslaget (PDF)](../docs/pdf/Proveeksamen_2_med_losningsforslag.pdf), side 9. [Til toppen ↑](#topp)
+Hele utregningen står i [løsningsforslaget (PDF)](../docs/pdf/Proveeksamen_2_med_losningsforslag.pdf), side 14. [Til toppen ↑](#topp)
 
 ---
 
 <a name="oppgave-8"></a>
 
-## Oppgave 8 – Landgang og båre
+## Oppgave 8 – Gangvei over lasteluka
 
-*Statikk · uke 7 · vekt 14 %*
+*Statikk · uke 7 · vekt 8 %* · **(\*)** noen deloppgaver
 
-En landgang mellom kai og skip er 6,0 m lang og har masse 80 kg (homogen). Den hviler på et opplegg A i enden på kaia og på et opplegg B på skipsrelingen, 4,5 m fra A, slik at 1,5 m stikker ut over dekket. Oppleggene kan bare gi krefter oppover (unntatt i c).
+En planke som er 5.0 m lang, brukes som gangvei over en åpen lasteluke. Planken ligger på en støtte A i den venstre enden og en støtte B 4.0 m fra A, slik at 1.0 m stikker ut over luka. Tyngden til planken er 400 N og virker midt på planken. En person med tyngde 750 N går på planken. Støttene kan bare skyve oppover.
 
-> **Figur:** se [oppgavesettet (PDF)](../docs/pdf/Proveeksamen_2.pdf), side 5.
+> **Figur:** se [oppgavesettet (PDF)](../docs/pdf/Proveeksamen_2.pdf), side 9.
 
-**a)** En person med masse 100 kg står 5,0 m fra A. Finn kreftene fra oppleggene A og B på landgangen.
+**a)** Personen står 1.5 m fra A. Hvor store krefter virker fra støttene på planken?
 
 <details><summary>Fasit a)</summary>
 
-F<sub>A</sub> = 153 N, F<sub>B</sub> = 1,61 kN
+F<sub>A</sub> = 619 N, F<sub>B</sub> = 531 N
 
 </details>
 
-**b)** Hvor langt fra A kan personen gå før landgangen begynner å vippe om B?
+**b)** Personen går helt ut til enden av planken. Regn ut kreftene fra støttene. Hva forteller svaret deg?
 
 <details><summary>Fasit b)</summary>
 
-5,7 m
+F<sub>A</sub> = −38 N, F<sub>B</sub> = 1188 N: vipper
 
 </details>
 
-**c)** Landgangen boltes fast i A, slik at A også kan holde landgangen nede. Personen går helt ut til enden (6,0 m fra A). Finn kreftene fra A og B på landgangen, med retning.
+**c)** **(\*)** Hvor langt fra A kan personen gå før planken begynner å vippe?
 
 <details><summary>Fasit c)</summary>
 
-F<sub>B</sub> = 1,83 kN opp, F<sub>A</sub> = 65 N ned
+4.8 m
 
 </details>
 
-**d)** To mannskaper bærer en båre med en skadet person (til sammen 90 kg) vannrett. Avstanden mellom håndtakene er 2,4 m, og tyngdepunktet ligger 0,90 m fra håndtakene til den fremste bæreren. Hvor stor kraft må hver av bærerne løfte med? (Kreftene fra bærerne er loddrette.)
-
-<details><summary>Fasit d)</summary>
-
-552 N (fremst), 331 N (bakerst)
-
-</details>
-
-Hele utregningen står i [løsningsforslaget (PDF)](../docs/pdf/Proveeksamen_2_med_losningsforslag.pdf), side 9. [Til toppen ↑](#topp)
+Hele utregningen står i [løsningsforslaget (PDF)](../docs/pdf/Proveeksamen_2_med_losningsforslag.pdf), side 14. [Til toppen ↑](#topp)
 
 ---
 

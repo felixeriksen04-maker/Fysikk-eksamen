@@ -155,6 +155,7 @@ tr.valgt .nr { background: var(--teal); color: #FFFFFF; }
 .brikke { padding: 4px 10px; border-radius: 999px; background: var(--flate); font-size: 13px; font-weight: 650; }
 .brikke-stj { background: var(--oransje-lys); color: var(--oransje); }
 .intro { margin: 0; font-size: 17px; line-height: 1.65; overflow-wrap: anywhere; }
+.for-tekst { margin: 0; padding: 10px 14px; background: var(--flate); border-left: 4px solid var(--teal); border-radius: 8px; font-size: 16px; line-height: 1.6; overflow-wrap: anywhere; }
 .figur-merknad { margin: 0; padding: 10px 14px; background: #F1F5F9; border-radius: 10px; font-size: 15px; color: #334155; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
 .deler { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
 .del { border: 1px solid var(--linje); border-radius: 12px; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; }

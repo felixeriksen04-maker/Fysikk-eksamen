@@ -1,18 +1,21 @@
-% Felles oppsett for prøveeksamenene i ING2321
+% Felles oppsett for prøveeksamenene i ING2321.
+% Formen følger eksamen høst 2024 og høst 2025: forside med faktaboks, oppgaver med
+% vekt i prosent, deloppgaver med fortellende tekst imellom, desimalpunktum og
+% fasit etter oppgavesettet med nummererte ligninger.
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage[norsk]{babel}
 \usepackage{lmodern}
 \usepackage{microtype}
-\usepackage[a4paper,margin=2.3cm,top=2.6cm,bottom=2.5cm,headheight=14pt]{geometry}
+\usepackage[a4paper,margin=2.5cm,top=3.4cm,bottom=2.6cm,headheight=42pt,headsep=16pt]{geometry}
 \usepackage{amsmath,amssymb}
-\usepackage{icomma}
 \usepackage{textcomp}
 \usepackage{xcolor}
+\usepackage{xparse}
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta,calc,patterns,angles,quotes,decorations.pathmorphing,decorations.markings,positioning,babel}
 \usepackage{pgfplots}
-\pgfplotsset{compat=1.18,/pgf/number format/use comma,/pgf/number format/1000 sep={\,}}
+\pgfplotsset{compat=1.18}
 \usepackage{enumitem}
 \usepackage{fancyhdr}
 \usepackage{lastpage}
@@ -26,76 +29,84 @@
 \ifdefined\medlf \losningtrue \else \losningfalse \fi
 
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{4pt}
+\setlength{\parskip}{6pt}
 \allowdisplaybreaks
 
 \pagestyle{fancy}
 \fancyhf{}
-\renewcommand{\headrulewidth}{0.4pt}
-\fancyhead[L]{\small Prøveeksamen \eksnr\ -- ING2321 Fysikk for navigatører 1}
-\fancyhead[R]{\small Side \thepage\ av \pageref{LastPage}}
-\fancyfoot[C]{\footnotesize Øvingssett for egentrening -- ikke en offisiell eksamen}
+\renewcommand{\headrulewidth}{0pt}
+\fancyhead[R]{\small Prøveeksamen \eksnr\\ ING2321 - Fysikk for navigatører 1, SLN-2\\ Side \thepage\ av \pageref{LastPage}}
+\fancyfoot[C]{\footnotesize\color{gray} Øvingssett for egentrening -- ikke en offisiell eksamen}
 
 % ---------- Oppgaver ----------
+% \oppgave{Tittel}{vekt} begynner på ny side, med «...fortsettelse på neste side...» nederst på forrige.
+% \oppgave*{Tittel}{vekt} fortsetter på samme side.
 \newcounter{oppg}
-\newcommand{\oppgave}[2]{%
-  \par\needspace{8\baselineskip}\bigskip
+\newif\iffoersteoppg \foersteoppgtrue
+\newcommand{\fortsetter}{\par\vfill\noindent{\itshape ...fortsettelse på neste side...}\newpage}
+\NewDocumentCommand{\oppgave}{s m m}{%
+  \iffoersteoppg\global\foersteoppgfalse\else\IfBooleanTF{#1}{\par\vspace{8mm}}{\fortsetter}\fi
   \refstepcounter{oppg}%
-  \noindent{\large\bfseries Oppgave \theoppg\quad #1}\hfill{\bfseries (#2\,\%)}\par\nopagebreak\smallskip}
-\newenvironment{deloppg}{\begin{enumerate}[label=\textbf{\alph*)},leftmargin=2.0em,itemsep=5pt,topsep=4pt]}{\end{enumerate}}
-\newcommand{\stj}{\textbf{(*)}\ }
+  \noindent{\large\bfseries Oppgave \theoppg\qquad #2 (#3\,\%)}\par\nopagebreak\smallskip}
+% Deloppgaver: a), b), ... Tekst mellom deloppgaver: avslutt miljøet, skriv teksten og
+% fortsett med \begin{deloppg}[resume].
+\newlist{deloppg}{enumerate}{1}
+\setlist[deloppg]{label=\textbf{\alph*)},leftmargin=0pt,itemindent=*,labelsep=0.45em,itemsep=8pt,topsep=6pt}
+% (*) vises bare i versjonen med løsningsforslag
+\newcommand{\stj}{\iflosning\textbf{(*)}\ \fi}
+\newcommand{\merknad}[1]{\par{\itshape #1}\par}
 \newcommand{\enh}[1]{\,\mathrm{#1}}
 \newcommand{\degr}{^\circ}
-\newcommand{\svar}[1]{\underline{\underline{\mbox{\boldmath$#1$}}}}
-\newcommand{\figtekst}[1]{\par\centering{\small\itshape #1}\par}
+\newcommand{\svar}[1]{\underline{\underline{#1}}}
+\newcommand{\sluttoppgaver}{\label{oppgaveslutt}}
 
 % ---------- Forside ----------
+% Argumentet er en liste med tema og ukeoppgaver for nettappen. Den skrives ikke ut.
+\newcommand{\faktarad}[2]{\textbf{#1} & #2\\\hline}
 \newcommand{\forside}[1]{%
-\thispagestyle{fancy}
+\thispagestyle{empty}
+\vspace*{2mm}
 \begin{center}
-{\LARGE\bfseries Prøveeksamen \eksnr}\par\medskip
-{\large ING2321 Fysikk for navigatører 1}\par\smallskip
-{Øvingssett til eksamen\iflosning\ -- \emph{med løsningsforslag}\fi}
+{\LARGE\bfseries PRØVEEKSAMEN \eksnr}\par\medskip
+{\large\bfseries\iflosning MED LØSNINGSFORSLAG\else ØVINGSSETT\fi}\par\medskip
+{\small\itshape Øvingssett for egentrening -- ikke en offisiell eksamen}
 \end{center}
-\vspace{3mm}
-\begin{tcolorbox}[colback=gray!4,colframe=gray!55,boxrule=0.6pt,arc=2pt,left=8pt,right=8pt]
-\begin{tabular}{@{}p{3.1cm}p{12.0cm}@{}}
-\textbf{Tid:} & 5 timer\\[2pt]
-\textbf{Hjelpemidler:} & Godkjent kalkulator og utdelt formelsamling\\[2pt]
-\textbf{Oppgavesettet:} & 8 hovedoppgaver med 3--4 deloppgaver hver. Vektingen står ved hver oppgave.\\[2pt]
-\textbf{Merknader:} & Les hele oppgavesettet før du begynner, og ta gjerne de deloppgavene som går raskt først.
-Vis utregninger og begrunn svarene. Står du fast, anta en verdi og regn videre.
-Deloppgaver merket \textbf{(*)} er på nivå med stjerneoppgavene i ukeoppgavene.\\[2pt]
-\textbf{Konstanter:} & $g = 9,81\enh{m/s^2}$, \quad $\rho_{\text{sjø}} = 1025\enh{kg/m^3}$, \quad $\rho_{\text{ferskvann}} = 1000\enh{kg/m^3}$,\newline
-$\rho_{\text{luft}} = 1,24\enh{kg/m^3}$, \quad $p_0 = 101,3\enh{kPa} = 1\enh{atm}$,\newline
-1 nautisk mil (nm) $= 1852\enh{m}$, \quad 1 knop $= 1\enh{nm/h} = 0,5144\enh{m/s}$\newline
-Bruk disse verdiene når ikke annet er oppgitt.
-\end{tabular}
-\end{tcolorbox}
-\vspace{4mm}
+\vspace{10mm}
+\renewcommand{\arraystretch}{1.45}
 \begin{center}
-\renewcommand{\arraystretch}{1.25}
-\begin{tabular}{clcr}
-\toprule
-\textbf{Oppgave} & \textbf{Tema} & \textbf{Ukeoppgaver} & \textbf{Vekt}\\
-\midrule
-#1
-\bottomrule
+\begin{tabular}{|p{4.0cm}|p{9.4cm}|}\hline
+\faktarad{Emnekode}{ING2321}
+\faktarad{Emnenavn}{Fysikk for navigatører 1}
+\faktarad{Klasse}{SLN-2}
+\end{tabular}
+
+\vspace{6mm}
+\begin{tabular}{|p{4.0cm}|p{9.4cm}|}\hline
+\faktarad{Vurderingsform}{Prøveeksamen\iflosning\ med løsningsforslag\fi}
+\faktarad{Tid}{5 timer}
+\faktarad{Hjelpemiddel}{Godkjent kalkulator\newline Formelsamling}
+\faktarad{Antall oppgaver}{8}
+\faktarad{Antall sider}{\pageref{LastPage} sider, inkludert forsiden.\newline Oppgavene er på sidene 2 til \pageref{oppgaveslutt}.}
+\end{tabular}
+
+\vspace{6mm}
+\begin{tabular}{|p{4.0cm}|p{9.4cm}|}\hline
+\faktarad{Eventuelle merknader}{Les oppgavene nøye.\newline Ta først de deloppgavene som går fort.\iflosning\newline
+Deloppgaver merket \textbf{(*)} er på nivå med stjerneoppgavene.\fi}
 \end{tabular}
 \end{center}
 \vfill
-{\small\itshape Dette er et øvingssett laget for egentrening til eksamen. Oppgavene er bygget på oppgavetypene fra
-ukeoppgavene i emnet, med maritime problemstillinger. Det er ikke en offisiell eksamen.}
+{\small\itshape Oppgavesettet følger formen til eksamen høst 2024 og høst 2025 i emnet. Det er laget for egentrening og er
+ikke en offisiell eksamen.}
 \newpage}
 
 % ---------- Løsningsforslag ----------
-\newcommand{\lfstart}{%
-  \newpage
-  \begin{center}{\LARGE\bfseries Løsningsforslag -- Prøveeksamen \eksnr}\end{center}\medskip}
-\newcommand{\lfoppgave}[1]{\par\needspace{6\baselineskip}\bigskip\noindent{\large\bfseries Oppgave #1}\par\nopagebreak\smallskip}
-\newcommand{\lfdel}[1]{\par\smallskip\noindent\textbf{#1)}\ }
+\newcommand{\lfstart}{\par\vfill\newpage}
+\newcommand{\lfoppgave}[2]{\par\needspace{7\baselineskip}\bigskip\noindent{\large\bfseries Oppgave #1\qquad #2 - Fasit}\par\nopagebreak\smallskip}
+\newcommand{\lfdel}[1]{\par\medskip\noindent\textbf{#1)}\ }
 \newenvironment{kortsvar}{%
-  \begin{tcolorbox}[colback=blue!3,colframe=blue!40!black,boxrule=0.6pt,arc=2pt,title=Kortsvar (fasit)]
+  \par\needspace{10\baselineskip}\bigskip
+  \begin{tcolorbox}[colback=blue!3,colframe=blue!40!black,boxrule=0.6pt,arc=2pt,title=Fasit i kortform]
   \small\renewcommand{\arraystretch}{1.3}
-  \begin{tabular}{@{}>{\bfseries}l p{14.5cm}@{}}}{%
+  \begin{tabular}{@{}>{\bfseries}l p{14.0cm}@{}}}{%
   \end{tabular}\end{tcolorbox}}
