@@ -18,17 +18,500 @@ window.EKSAMENER = {
    "sider": 9,
    "siderLf": 15,
    "lfStartSide": 10,
+   "fokusKort": "Speiler eksamen 2025",
+   "fokus": "Oppgave 1–7 er varianter av oppgave 1–7 på eksamen høst 2025, i samme rekkefølge. Oppgave 8 bygger på ukeoppgavene.",
    "oppgaver": [
     {
      "nr": 1,
-     "tittel": "Redningsbøye over bord",
-     "tema": "kast, energi og oppdrift",
+     "tittel": "Øvingstorpedo",
+     "tema": "fritt fall, energi og oppdrift",
      "uker": [
       1,
       4,
       5
      ],
+     "vekt": 16,
+     "kilde": "eksamen 2025, oppgave 1",
+     "figur": true,
+     "stjerne": false,
+     "helStjerne": false,
+     "intro": "En øvingstorpedo med masse 320 kg slippes fra en kran på akterdekket til et fartøy. Torpedoen henger i ro 6.0 m over vannflaten når den slippes, som vist i figuren. Se bort fra luftmotstand og vannmotstand. Massetettheten til sjøvann er 1030 kg/m³.",
+     "introHtml": "En øvingstorpedo med masse 320 kg slippes fra en kran på akterdekket til et fartøy. Torpedoen henger i ro 6.0 m over vannflaten når den slippes, som vist i figuren. Se bort fra luftmotstand og vannmotstand. Massetettheten til sjøvann er 1030 kg/m<sup>3</sup>.",
+     "side": 2,
+     "sideLf": 10,
+     "deler": [
+      {
+       "bokstav": "a",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Hva er farten til torpedoen ved vannflaten hvis den faller fritt? Hvor lang tid tar fallet?",
+       "html": "Hva er farten til torpedoen ved vannflaten hvis den faller fritt? Hvor lang tid tar fallet?",
+       "fasit": "10.8 m/s, 1.11 s",
+       "fasitHtml": "10.8 m/s, 1.11 s"
+      },
+      {
+       "bokstav": "b",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Hva er den kinetiske energien til torpedoen idet den treffer vannet?",
+       "html": "Hva er den kinetiske energien til torpedoen idet den treffer vannet?",
+       "fasit": "18.8 kJ",
+       "fasitHtml": "18.8 kJ"
+      },
+      {
+       "bokstav": "c",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Torpedoen har lengde 2.6 m og diameter 38 cm. Du kan anta at den har form som en sylinder. Hva er volumet og massetettheten til torpedoen?",
+       "html": "Torpedoen har lengde 2.6 m og diameter 38 cm. Du kan anta at den har form som en sylinder. Hva er volumet og massetettheten til torpedoen?",
+       "fasit": "0.295 m³, 1085 kg/m³",
+       "fasitHtml": "0.295 m<sup>3</sup>, 1085 kg/m<sup>3</sup>"
+      },
+      {
+       "bokstav": "d",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Hva er tyngden og oppdriften til torpedoen når den er helt under vann? Hva er akselerasjonen når den synker passivt (uten motor)?",
+       "html": "Hva er tyngden og oppdriften til torpedoen når den er helt under vann? Hva er akselerasjonen når den synker passivt (uten motor)?",
+       "fasit": "G = 3.14 kN, B = 2.98 kN, 0.50 m/s²",
+       "fasitHtml": "G = 3.14 kN, B = 2.98 kN, 0.50 m/s<sup>2</sup>"
+      }
+     ]
+    },
+    {
+     "nr": 2,
+     "tittel": "Flytebrygga",
+     "tema": "oppdrift",
+     "uker": [
+      2,
+      5
+     ],
+     "vekt": 12,
+     "kilde": "eksamen 2025, oppgave 2",
+     "figur": true,
+     "stjerne": true,
+     "helStjerne": false,
+     "intro": "En flytebrygge i en småbåthavn er en rettvinklet kasse med lengde 6.0 m, bredde 2.5 m og høyde 0.50 m. Brygga er forankret til bunnen, men ved lavvann kan vi se bort fra forankringen. Da stikker den tomme brygga 0.20 m dypt i sjøvannet (1030 kg/m³).",
+     "introHtml": "En flytebrygge i en småbåthavn er en rettvinklet kasse med lengde 6.0 m, bredde 2.5 m og høyde 0.50 m. Brygga er forankret til bunnen, men ved lavvann kan vi se bort fra forankringen. Da stikker den tomme brygga 0.20 m dypt i sjøvannet (1030 kg/m<sup>3</sup>).",
+     "side": 3,
+     "sideLf": 11,
+     "deler": [
+      {
+       "bokstav": "a",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Hvor stor masse har brygga?",
+       "html": "Hvor stor masse har brygga?",
+       "fasit": "3090 kg",
+       "fasitHtml": "3090 kg"
+      },
+      {
+       "bokstav": "b",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Hva er den midlere massetettheten til brygga?",
+       "html": "Hva er den midlere massetettheten til brygga?",
+       "fasit": "412 kg/m³",
+       "fasitHtml": "412 kg/m<sup>3</sup>"
+      },
+      {
+       "bokstav": "c",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Av sikkerhetshensyn skal dypgangen ikke være mer enn 0.40 m. Hvor mange personer med masse 80 kg kan stå på brygga samtidig?",
+       "html": "Av sikkerhetshensyn skal dypgangen ikke være mer enn 0.40 m. Hvor mange personer med masse 80 kg kan stå på brygga samtidig?",
+       "fasit": "38 personer",
+       "fasitHtml": "38 personer"
+      },
+      {
+       "bokstav": "d",
+       "stjerne": true,
+       "for": "Brygga er festet med fire like lange kjettinger rett under brygga, men kjettingene er litt for korte. Ved høyvann blir derfor hele brygga trukket under vann.",
+       "forHtml": "Brygga er festet med fire like lange kjettinger rett under brygga, men kjettingene er litt for korte. Ved høyvann blir derfor hele brygga trukket under vann.",
+       "tekst": "Hvor stor er kraften i hver kjetting når brygga er helt under vann? Anta at kjettingene er loddrette og deler lasten likt.",
+       "html": "Hvor stor er kraften i hver kjetting når brygga er helt under vann? Anta at kjettingene er loddrette og deler lasten likt.",
+       "fasit": "11.4 kN",
+       "fasitHtml": "11.4 kN"
+      }
+     ]
+    },
+    {
+     "nr": 3,
+     "tittel": "Kabeltrommel på hydraulisk arm",
+     "tema": "statikk og rotasjon",
+     "uker": [
+      6,
+      7
+     ],
+     "vekt": 16,
+     "kilde": "eksamen 2025, oppgave 3",
+     "figur": true,
+     "stjerne": true,
+     "helStjerne": false,
+     "intro": "En hydraulisk arm på et forsyningsskip holder en kabeltrommel ut over siden. Armen er hengslet i A og holdes vannrett av en hydraulisk sylinder som skyver loddrett oppover på armen 10 cm fra A. Kabeltrommelen er boltet fast ytterst på armen, med sentrum 1.2 m fra A. Trommelen kan regnes som en massiv sylinder med masse 120 kg og diameter 40 cm. Se bort fra massen til armen.",
+     "introHtml": "En hydraulisk arm på et forsyningsskip holder en kabeltrommel ut over siden. Armen er hengslet i A og holdes vannrett av en hydraulisk sylinder som skyver loddrett oppover på armen 10 cm fra A. Kabeltrommelen er boltet fast ytterst på armen, med sentrum 1.2 m fra A. Trommelen kan regnes som en massiv sylinder med masse 120 kg og diameter 40 cm. Se bort fra massen til armen.",
+     "side": 4,
+     "sideLf": 11,
+     "deler": [
+      {
+       "bokstav": "a",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Hva er dreiemomentet fra tyngden til trommelen om A når armen er vannrett? Hvor stor kraft F_S må sylinderen skyve med for å holde armen i ro?",
+       "html": "Hva er dreiemomentet fra tyngden til trommelen om A når armen er vannrett? Hvor stor kraft F<sub>S</sub> må sylinderen skyve med for å holde armen i ro?",
+       "fasit": "1.41 kN m, F_S = 14.1 kN",
+       "fasitHtml": "1.41 kN m, F<sub>S</sub> = 14.1 kN"
+      },
+      {
+       "bokstav": "b",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Hvor stor kraft virker fra hengslet i A på armen? Angi både størrelse og retning.",
+       "html": "Hvor stor kraft virker fra hengslet i A på armen? Angi både størrelse og retning.",
+       "fasit": "12.9 kN nedover",
+       "fasitHtml": "12.9 kN nedover"
+      },
+      {
+       "bokstav": "c",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Vis at treghetsmomentet til trommelen om aksen gjennom A er omtrent 175 kg m².",
+       "html": "Vis at treghetsmomentet til trommelen om aksen gjennom A er omtrent 175 kg m<sup>2</sup>.",
+       "fasit": "I = 2.40 + 172.8 = 175 kg m²",
+       "fasitHtml": "I = 2.40 + 172.8 = 175 kg m<sup>2</sup>"
+      },
+      {
+       "bokstav": "d",
+       "stjerne": true,
+       "for": "En hydraulikkslange ryker, og sylinderen mister kraften. Armen svinger da ned om A. Egentlig endrer dreiemomentet seg under rotasjonen, men vi antar at det er like stort hele tiden som når armen er vannrett.",
+       "forHtml": "En hydraulikkslange ryker, og sylinderen mister kraften. Armen svinger da ned om A. Egentlig endrer dreiemomentet seg under rotasjonen, men vi antar at det er like stort hele tiden som når armen er vannrett.",
+       "tekst": "Hvor stor er vinkelakselerasjonen? Hvor lang tid tar det før armen har svingt 90° ned til loddrett stilling, og hvor stor vinkelfart har den da?",
+       "html": "Hvor stor er vinkelakselerasjonen? Hvor lang tid tar det før armen har svingt 90° ned til loddrett stilling, og hvor stor vinkelfart har den da?",
+       "fasit": "8.06 rad/s², 0.624 s, 5.03 rad/s",
+       "fasitHtml": "8.06 rad/s<sup>2</sup>, 0.624 s, 5.03 rad/s"
+      }
+     ]
+    },
+    {
+     "nr": 4,
+     "tittel": "Livbåten opp slippen",
+     "tema": "skråplan, friksjon og energi",
+     "uker": [
+      3,
+      4
+     ],
+     "vekt": 16,
+     "kilde": "eksamen 2025, oppgave 4 (= uke 6, oppg. 17)",
+     "figur": true,
+     "stjerne": true,
+     "helStjerne": false,
+     "intro": "En livbåt med masse 2.8 tonn står på en slipp som heller 25°. Båten dras opp slippen av en vinsj med en vaier som er parallell med slippen. Den statiske friksjonskoeffisienten mellom båten og slippen er 0.45, og den kinetiske er 0.30.",
+     "introHtml": "En livbåt med masse 2.8 tonn står på en slipp som heller 25°. Båten dras opp slippen av en vinsj med en vaier som er parallell med slippen. Den statiske friksjonskoeffisienten mellom båten og slippen er 0.45, og den kinetiske er 0.30.",
+     "side": 5,
+     "sideLf": 12,
+     "deler": [
+      {
+       "bokstav": "a",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Båten står i ro nederst på slippen. Tegn kreftene som virker på båten når den dras oppover. Hvor stor er tyngden, og hvor store er komponentene av tyngden parallelt med og normalt på slippen? Hvor stor kraft må vinsjen dra med for at båten akkurat skal begynne å gli oppover?",
+       "html": "Båten står i ro nederst på slippen. Tegn kreftene som virker på båten når den dras oppover. Hvor stor er tyngden, og hvor store er komponentene av tyngden parallelt med og normalt på slippen? Hvor stor kraft må vinsjen dra med for at båten akkurat skal begynne å gli oppover?",
+       "fasit": "G = 27.5 kN, F = 22.8 kN",
+       "fasitHtml": "G = 27.5 kN, F = 22.8 kN"
+      },
+      {
+       "bokstav": "b",
+       "stjerne": false,
+       "for": "Når båten først er i bevegelse, dras den med konstant akselerasjon fra ro, og den løftes 6.0 m i høyden på 30 s.",
+       "forHtml": "Når båten først er i bevegelse, dras den med konstant akselerasjon fra ro, og den løftes 6.0 m i høyden på 30 s.",
+       "tekst": "Hvor langt dras båten langs slippen, og hvor stor er akselerasjonen? Hvor stor er kraften i vaieren?",
+       "html": "Hvor langt dras båten langs slippen, og hvor stor er akselerasjonen? Hvor stor er kraften i vaieren?",
+       "fasit": "14.2 m, 0.0316 m/s², 19.2 kN",
+       "fasitHtml": "14.2 m, 0.0316 m/s<sup>2</sup>, 19.2 kN"
+      },
+      {
+       "bokstav": "c",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Hvor mye øker den potensielle energien til båten, og hvor mye arbeid gjør friksjonen på den samme strekningen?",
+       "html": "Hvor mye øker den potensielle energien til båten, og hvor mye arbeid gjør friksjonen på den samme strekningen?",
+       "fasit": "165 kJ, 106 kJ",
+       "fasitHtml": "165 kJ, 106 kJ"
+      },
+      {
+       "bokstav": "d",
+       "stjerne": true,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Båten står stille halvveis oppe på slippen da vaieren ryker. Blir båten stående? Hvis ikke, finn akselerasjonen nedover slippen.",
+       "html": "Båten står stille halvveis oppe på slippen da vaieren ryker. Blir båten stående? Hvis ikke, finn akselerasjonen nedover slippen.",
+       "fasit": "glir, 1.48 m/s²",
+       "fasitHtml": "glir, 1.48 m/s<sup>2</sup>"
+      }
+     ]
+    },
+    {
+     "nr": 5,
+     "tittel": "Kraft på roret",
+     "tema": "Bernoulli",
+     "uker": [
+      5,
+      6
+     ],
+     "vekt": 8,
+     "kilde": "eksamen 2025, oppgave 5 (= uke 6, oppg. 14)",
+     "figur": true,
+     "stjerne": true,
+     "helStjerne": false,
+     "intro": "Et fartøy går med konstant fart 12 knop i stille vann (1 knop = 0.514 m/s). Roret har et sideareal på 2.5 m² og står i en liten vinkel φ i forhold til strømningsretningen. Da er strømningsfarten på den ene siden av roret 40 % større enn farten til fartøyet, mens den på den andre siden er tilnærmet lik farten til fartøyet. Massetettheten til sjøvann er 1030 kg/m³.",
+     "introHtml": "Et fartøy går med konstant fart 12 knop i stille vann (1 knop = 0.514 m/s). Roret har et sideareal på 2.5 m<sup>2</sup> og står i en liten vinkel φ i forhold til strømningsretningen. Da er strømningsfarten på den ene siden av roret 40 % større enn farten til fartøyet, mens den på den andre siden er tilnærmet lik farten til fartøyet. Massetettheten til sjøvann er 1030 kg/m<sup>3</sup>.",
+     "side": 6,
+     "sideLf": 13,
+     "deler": [
+      {
+       "bokstav": "a",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Hva er farten til fartøyet i m/s, og hva er strømningsfarten på side 1?",
+       "html": "Hva er farten til fartøyet i m/s, og hva er strømningsfarten på side 1?",
+       "fasit": "6.17 m/s, 8.64 m/s",
+       "fasitHtml": "6.17 m/s, 8.64 m/s"
+      },
+      {
+       "bokstav": "b",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Bruk Bernoullis ligning til å finne trykkforskjellen mellom de to sidene av roret.",
+       "html": "Bruk Bernoullis ligning til å finne trykkforskjellen mellom de to sidene av roret.",
+       "fasit": "18.8 kPa",
+       "fasitHtml": "18.8 kPa"
+      },
+      {
+       "bokstav": "c",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Hvor stor kraft virker på roret, og i hvilken retning virker den?",
+       "html": "Hvor stor kraft virker på roret, og i hvilken retning virker den?",
+       "fasit": "47.0 kN mot siden med størst fart",
+       "fasitHtml": "47.0 kN mot siden med størst fart"
+      },
+      {
+       "bokstav": "d",
+       "stjerne": true,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Hvor stor må farten til fartøyet være for at kraften på roret skal bli dobbelt så stor, med samme rorvinkel? Oppgi svaret i knop.",
+       "html": "Hvor stor må farten til fartøyet være for at kraften på roret skal bli dobbelt så stor, med samme rorvinkel? Oppgi svaret i knop.",
+       "fasit": "17.0 knop",
+       "fasitHtml": "17.0 knop"
+      }
+     ]
+    },
+    {
+     "nr": 6,
+     "tittel": "Bjelke i lasterommet",
+     "tema": "statikk",
+     "uker": [
+      7
+     ],
+     "vekt": 8,
+     "kilde": "eksamen 2025, oppgave 6 og uke 7, oppg. 1",
+     "figur": true,
+     "stjerne": false,
+     "helStjerne": false,
+     "intro": "En bjelke i lasterommet er 8.0 m lang. Den hviler på et lager i A i venstre ende og et lager i B, 6.0 m fra A. Bjelken har tyngde 3.0 kN med tyngdepunktet på midten, og den belastes som vist i figuren.",
+     "introHtml": "En bjelke i lasterommet er 8.0 m lang. Den hviler på et lager i A i venstre ende og et lager i B, 6.0 m fra A. Bjelken har tyngde 3.0 kN med tyngdepunktet på midten, og den belastes som vist i figuren.",
+     "side": 7,
+     "sideLf": 14,
+     "deler": [
+      {
+       "bokstav": "a",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Hvor stor kraft må lagrene i A og B levere for at bjelken skal være i ro?",
+       "html": "Hvor stor kraft må lagrene i A og B levere for at bjelken skal være i ro?",
+       "fasit": "F_A = 10 kN, F_B = 18 kN",
+       "fasitHtml": "F<sub>A</sub> = 10 kN, F<sub>B</sub> = 18 kN"
+      },
+      {
+       "bokstav": "b",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Lasten på 5.0 kN ytterst byttes ut med en tyngre last. Hvor tung kan lasten ytterst bli før bjelken begynner å løfte seg fra lageret i A?",
+       "html": "Lasten på 5.0 kN ytterst byttes ut med en tyngre last. Hvor tung kan lasten ytterst bli før bjelken begynner å løfte seg fra lageret i A?",
+       "fasit": "35 kN",
+       "fasitHtml": "35 kN"
+      },
+      {
+       "bokstav": "c",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Lasten ytterst er nå en kasse med masse 3.0 tonn. Hvor store er kreftene i A og B?",
+       "html": "Lasten ytterst er nå en kasse med masse 3.0 tonn. Hvor store er kreftene i A og B?",
+       "fasit": "F_A = 1.86 kN, F_B = 50.6 kN",
+       "fasitHtml": "F<sub>A</sub> = 1.86 kN, F<sub>B</sub> = 50.6 kN"
+      }
+     ]
+    },
+    {
+     "nr": 7,
+     "tittel": "Dieseltanken",
+     "tema": "strømning, trykk og oppdrift",
+     "uker": [
+      5
+     ],
+     "vekt": 10,
+     "kilde": "eksamen 2025, oppgave 7 (= uke 5, oppg. 19)",
+     "figur": false,
+     "stjerne": false,
+     "helStjerne": false,
+     "intro": "Hjelpemotoren om bord bruker 60 L diesel per time. Massetettheten til diesel er 850 kg/m³, og dieselen tilføres gjennom et rør med indre diameter 1.2 cm. Lufttrykket er 101.3 kPa.",
+     "introHtml": "Hjelpemotoren om bord bruker 60 L diesel per time. Massetettheten til diesel er 850 kg/m<sup>3</sup>, og dieselen tilføres gjennom et rør med indre diameter 1.2 cm. Lufttrykket er 101.3 kPa.",
+     "side": 8,
+     "sideLf": 14,
+     "deler": [
+      {
+       "bokstav": "a",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Hva er farten til dieselen i røret? Angi svaret i cm/s.",
+       "html": "Hva er farten til dieselen i røret? Angi svaret i cm/s.",
+       "fasit": "14.7 cm/s",
+       "fasitHtml": "14.7 cm/s"
+      },
+      {
+       "bokstav": "b",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Dieselen er lagret i en åpen tank med grunnareal 2.0 m², og det er nok til tre døgn med drift. Hvor høyt står dieselen i tanken, og hva er trykket i bunnen av tanken?",
+       "html": "Dieselen er lagret i en åpen tank med grunnareal 2.0 m<sup>2</sup>, og det er nok til tre døgn med drift. Hvor høyt står dieselen i tanken, og hva er trykket i bunnen av tanken?",
+       "fasit": "2.16 m, 119.3 kPa",
+       "fasitHtml": "2.16 m, 119.3 kPa"
+      },
+      {
+       "bokstav": "c",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "I bunnen av tanken er det en inspeksjonsluke på 30 cm × 30 cm. Hvor stor kraft virker på luka fra dieselen (overtrykket)?",
+       "html": "I bunnen av tanken er det en inspeksjonsluke på 30 cm × 30 cm. Hvor stor kraft virker på luka fra dieselen (overtrykket)?",
+       "fasit": "1.62 kN",
+       "fasitHtml": "1.62 kN"
+      },
+      {
+       "bokstav": "d",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "En rektangulær flottør flyter på dieselen og viser hvor mye som er igjen. Den skal ligge med 75 % av volumet under overflaten. Tegn kreftene som virker på flottøren. Hva må massetettheten til flottøren være?",
+       "html": "En rektangulær flottør flyter på dieselen og viser hvor mye som er igjen. Den skal ligge med 75 % av volumet under overflaten. Tegn kreftene som virker på flottøren. Hva må massetettheten til flottøren være?",
+       "fasit": "638 kg/m³",
+       "fasitHtml": "638 kg/m<sup>3</sup>"
+      }
+     ]
+    },
+    {
+     "nr": 8,
+     "tittel": "Ankerspillet",
+     "tema": "rotasjon og oppdrift",
+     "uker": [
+      5,
+      6
+     ],
      "vekt": 14,
+     "kilde": "uke 6, oppg. 17 d–f og uke 5, oppg. 9",
+     "figur": true,
+     "stjerne": true,
+     "helStjerne": false,
+     "intro": "Ankeret på et mindre fartøy har masse 400 kg og er laget av stål med massetetthet 7800 kg/m³. Kjettingen er viklet på en trommel som kan regnes som en massiv sylinder med masse 250 kg og radius 40 cm. Massetettheten til sjøvann er 1030 kg/m³. Se bort fra massen og oppdriften til kjettingen, og fra friksjon i lagrene.",
+     "introHtml": "Ankeret på et mindre fartøy har masse 400 kg og er laget av stål med massetetthet 7800 kg/m<sup>3</sup>. Kjettingen er viklet på en trommel som kan regnes som en massiv sylinder med masse 250 kg og radius 40 cm. Massetettheten til sjøvann er 1030 kg/m<sup>3</sup>. Se bort fra massen og oppdriften til kjettingen, og fra friksjon i lagrene.",
+     "side": 9,
+     "sideLf": 15,
+     "deler": [
+      {
+       "bokstav": "a",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Vis at treghetsmomentet til trommelen er 20 kg m².",
+       "html": "Vis at treghetsmomentet til trommelen er 20 kg m<sup>2</sup>.",
+       "fasit": "20 kg m²",
+       "fasitHtml": "20 kg m<sup>2</sup>"
+      },
+      {
+       "bokstav": "b",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Ankeret henger i ro under vann, og bremsen på trommelen holder det. Hvor stor er kraften i kjettingen?",
+       "html": "Ankeret henger i ro under vann, og bremsen på trommelen holder det. Hvor stor er kraften i kjettingen?",
+       "fasit": "3.41 kN",
+       "fasitHtml": "3.41 kN"
+      },
+      {
+       "bokstav": "c",
+       "stjerne": true,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Bremsen slippes, og ankeret synker. Finn akselerasjonen til ankeret og kraften i kjettingen. Se bort fra vannmotstanden.",
+       "html": "Bremsen slippes, og ankeret synker. Finn akselerasjonen til ankeret og kraften i kjettingen. Se bort fra vannmotstanden.",
+       "fasit": "6.49 m/s², 811 N",
+       "fasitHtml": "6.49 m/s<sup>2</sup>, 811 N"
+      },
+      {
+       "bokstav": "d",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Hvor stor vinkelfart og rotasjonsenergi har trommelen 2.0 s etter at bremsen ble sluppet?",
+       "html": "Hvor stor vinkelfart og rotasjonsenergi har trommelen 2.0 s etter at bremsen ble sluppet?",
+       "fasit": "32.4 rad/s, 10.5 kJ",
+       "fasitHtml": "32.4 rad/s, 10.5 kJ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nr": 2,
+   "pdf": "Proveeksamen_2.pdf",
+   "pdfLf": "Proveeksamen_2_med_losningsforslag.pdf",
+   "sider": 9,
+   "siderLf": 16,
+   "lfStartSide": 10,
+   "fokusKort": "Speiler eksamen 2024",
+   "fokus": "Oppgave 1–6 er varianter av oppgave 1–6 på eksamen høst 2024, i samme rekkefølge. Oppgave 7–8 bygger på ukeoppgavene.",
+   "oppgaver": [
+    {
+     "nr": 1,
+     "tittel": "Redningsbøye over bord",
+     "tema": "kast og oppdrift",
+     "uker": [
+      1,
+      5
+     ],
+     "vekt": 12,
+     "kilde": "eksamen 2024, oppgave 1",
      "figur": true,
      "stjerne": false,
      "helStjerne": false,
@@ -52,20 +535,20 @@ window.EKSAMENER = {
        "stjerne": false,
        "for": "",
        "forHtml": "",
-       "tekst": "Hvor lang tid tar det fra kastet til bøyen treffer vannet? Hvor stor fart har den da?",
-       "html": "Hvor lang tid tar det fra kastet til bøyen treffer vannet? Hvor stor fart har den da?",
-       "fasit": "2.15 s, 16.1 m/s",
-       "fasitHtml": "2.15 s, 16.1 m/s"
+       "tekst": "Hvor lang tid tar det før bøyen er tilbake i høyde med brovingen? Hvor lang tid tar det fra kastet til bøyen treffer vannet, og hvor stor fart har den da?",
+       "html": "Hvor lang tid tar det før bøyen er tilbake i høyde med brovingen? Hvor lang tid tar det fra kastet til bøyen treffer vannet, og hvor stor fart har den da?",
+       "fasit": "1.02 s; 2.15 s, 16.1 m/s",
+       "fasitHtml": "1.02 s; 2.15 s, 16.1 m/s"
       },
       {
        "bokstav": "c",
        "stjerne": false,
        "for": "",
        "forHtml": "",
-       "tekst": "Hvor stor kinetisk energi har bøyen idet den treffer vannet? Vis at svaret stemmer med energibevaring.",
-       "html": "Hvor stor kinetisk energi har bøyen idet den treffer vannet? Vis at svaret stemmer med energibevaring.",
-       "fasit": "326 J",
-       "fasitHtml": "326 J"
+       "tekst": "Hvor lang tid bruker bøyen på de siste 4.0 m ned til vannflaten?",
+       "html": "Hvor lang tid bruker bøyen på de siste 4.0 m ned til vannflaten?",
+       "fasit": "0.270 s",
+       "fasitHtml": "0.270 s"
       },
       {
        "bokstav": "d",
@@ -81,18 +564,18 @@ window.EKSAMENER = {
     },
     {
      "nr": 2,
-     "tittel": "Merkebøye ved innseilingen",
-     "tema": "oppdrift og trykk",
+     "tittel": "Ballastvann",
+     "tema": "kontinuitet og Bernoulli",
      "uker": [
-      2,
       5
      ],
-     "vekt": 12,
-     "figur": true,
-     "stjerne": true,
+     "vekt": 8,
+     "kilde": "eksamen 2024, oppgave 2 og uke 5, oppg. 14",
+     "figur": false,
+     "stjerne": false,
      "helStjerne": false,
-     "intro": "En merkebøye ved innseilingen til havna har form som en loddrett sylinder med diameter 1.2 m og høyde 2.0 m. Massen til bøyen er 600 kg. Bøyen er festet til et lodd på bunnen med en kjetting. Massetettheten til sjøvannet er 1030 kg/m³, og lufttrykket er 101.3 kPa. Se bort fra massen og oppdriften til kjettingen.",
-     "introHtml": "En merkebøye ved innseilingen til havna har form som en loddrett sylinder med diameter 1.2 m og høyde 2.0 m. Massen til bøyen er 600 kg. Bøyen er festet til et lodd på bunnen med en kjetting. Massetettheten til sjøvannet er 1030 kg/m<sup>3</sup>, og lufttrykket er 101.3 kPa. Se bort fra massen og oppdriften til kjettingen.",
+     "intro": "Ballastvann (sjøvann, 1030 kg/m³) strømmer gjennom en kvadratisk kanal med tverrsnitt 12 cm × 12 cm med farten 1.8 m/s. Kanalen går over i et sirkulært rør med indre diameter 10 cm i samme høyde.",
+     "introHtml": "Ballastvann (sjøvann, 1030 kg/m<sup>3</sup>) strømmer gjennom en kvadratisk kanal med tverrsnitt 12 cm × 12 cm med farten 1.8 m/s. Kanalen går over i et sirkulært rør med indre diameter 10 cm i samme høyde.",
      "side": 3,
      "sideLf": 11,
      "deler": [
@@ -101,98 +584,100 @@ window.EKSAMENER = {
        "stjerne": false,
        "for": "",
        "forHtml": "",
-       "tekst": "Ved lavvann er kjettingen slakk. Hvor dypt stikker bøyen da i vannet?",
-       "html": "Ved lavvann er kjettingen slakk. Hvor dypt stikker bøyen da i vannet?",
-       "fasit": "0.515 m",
-       "fasitHtml": "0.515 m"
+       "tekst": "Finn volumstrømmen i liter per sekund og i kubikkmeter per time.",
+       "html": "Finn volumstrømmen i liter per sekund og i kubikkmeter per time.",
+       "fasit": "25.9 L/s, 93.3 m³/h",
+       "fasitHtml": "25.9 L/s, 93.3 m<sup>3</sup>/h"
       },
       {
        "bokstav": "b",
        "stjerne": false,
        "for": "",
        "forHtml": "",
-       "tekst": "Hvor stort er trykket mot bunnen av bøyen ved lavvann? Oppgi både absolutt trykk og overtrykk.",
-       "html": "Hvor stort er trykket mot bunnen av bøyen ved lavvann? Oppgi både absolutt trykk og overtrykk.",
-       "fasit": "106.5 kPa (overtrykk 5.20 kPa)",
-       "fasitHtml": "106.5 kPa (overtrykk 5.20 kPa)"
+       "tekst": "Hvor stor er farten i det sirkulære røret?",
+       "html": "Hvor stor er farten i det sirkulære røret?",
+       "fasit": "3.30 m/s",
+       "fasitHtml": "3.30 m/s"
       },
       {
        "bokstav": "c",
        "stjerne": false,
-       "for": "Ved høyvann er kjettingen for kort, og bøyen blir trukket ned slik at den stikker 1.10 m dypt.",
-       "forHtml": "Ved høyvann er kjettingen for kort, og bøyen blir trukket ned slik at den stikker 1.10 m dypt.",
-       "tekst": "Hvor stor er kraften i kjettingen ved høyvann? (Anta at kjettingen står loddrett.)",
-       "html": "Hvor stor er kraften i kjettingen ved høyvann? (Anta at kjettingen står loddrett.)",
-       "fasit": "6.68 kN",
-       "fasitHtml": "6.68 kN"
+       "for": "",
+       "forHtml": "",
+       "tekst": "Hvor lang tid tar det å fylle en ballasttank på 45 m³?",
+       "html": "Hvor lang tid tar det å fylle en ballasttank på 45 m<sup>3</sup>?",
+       "fasit": "28.9 min",
+       "fasitHtml": "28.9 min"
       },
       {
        "bokstav": "d",
-       "stjerne": true,
+       "stjerne": false,
        "for": "",
        "forHtml": "",
-       "tekst": "Kjettingen ryker ved høyvann. Hva er akselerasjonen til bøyen i det første øyeblikket? Se bort fra vannmotstanden. Kommenter svaret.",
-       "html": "Kjettingen ryker ved høyvann. Hva er akselerasjonen til bøyen i det første øyeblikket? Se bort fra vannmotstanden. Kommenter svaret.",
-       "fasit": "11.1 m/s² oppover",
-       "fasitHtml": "11.1 m/s<sup>2</sup> oppover"
+       "tekst": "Hvor stor er trykkforskjellen mellom kanalen og røret? Hvor er trykket størst?",
+       "html": "Hvor stor er trykkforskjellen mellom kanalen og røret? Hvor er trykket størst?",
+       "fasit": "3.94 kPa, størst i kanalen",
+       "fasitHtml": "3.94 kPa, størst i kanalen"
       }
      ]
     },
     {
      "nr": 3,
-     "tittel": "Lekkasje i forpiggen",
-     "tema": "strømning",
+     "tittel": "Hydrofonen",
+     "tema": "trykk og oppdrift",
      "uker": [
+      2,
       5
      ],
-     "vekt": 10,
-     "figur": false,
+     "vekt": 16,
+     "kilde": "eksamen 2024, oppgave 3 og uke 5, oppg. 18",
+     "figur": true,
      "stjerne": true,
      "helStjerne": false,
-     "intro": "Under en øvelse får skipet et hull i skroget i forpiggen. Hullet er sirkulært med diameter 3.0 cm og ligger 1.8 m under vannlinjen. Rommet innenfor er tomt for vann og har lufttrykk. Massetettheten til sjøvann er 1030 kg/m³.",
-     "introHtml": "Under en øvelse får skipet et hull i skroget i forpiggen. Hullet er sirkulært med diameter 3.0 cm og ligger 1.8 m under vannlinjen. Rommet innenfor er tomt for vann og har lufttrykk. Massetettheten til sjøvann er 1030 kg/m<sup>3</sup>.",
+     "intro": "En hydrofon (undervannsmikrofon) skal plasseres på 40 m dyp. Hydrofonen er en sylinder med radius 15 cm, lengde 80 cm og masse 90 kg. Massetettheten til sjøvann er 1030 kg/m³, og lufttrykket er 101.3 kPa. Se bort fra massen og volumet til tauene.",
+     "introHtml": "En hydrofon (undervannsmikrofon) skal plasseres på 40 m dyp. Hydrofonen er en sylinder med radius 15 cm, lengde 80 cm og masse 90 kg. Massetettheten til sjøvann er 1030 kg/m<sup>3</sup>, og lufttrykket er 101.3 kPa. Se bort fra massen og volumet til tauene.",
      "side": 4,
-     "sideLf": 11,
+     "sideLf": 12,
      "deler": [
       {
        "bokstav": "a",
        "stjerne": false,
        "for": "",
        "forHtml": "",
-       "tekst": "Hvor stor fart har vannet som strømmer inn gjennom hullet?",
-       "html": "Hvor stor fart har vannet som strømmer inn gjennom hullet?",
-       "fasit": "5.94 m/s",
-       "fasitHtml": "5.94 m/s"
+       "tekst": "Hvor stort er trykket på 40 m dyp? Hvor mange ganger større er det enn lufttrykket?",
+       "html": "Hvor stort er trykket på 40 m dyp? Hvor mange ganger større er det enn lufttrykket?",
+       "fasit": "505 kPa, 5.0 ganger",
+       "fasitHtml": "505 kPa, 5.0 ganger"
       },
       {
        "bokstav": "b",
        "stjerne": false,
        "for": "",
        "forHtml": "",
-       "tekst": "Hvor mange liter vann strømmer inn per sekund? Hvor mange kubikkmeter blir det per time?",
-       "html": "Hvor mange liter vann strømmer inn per sekund? Hvor mange kubikkmeter blir det per time?",
-       "fasit": "4.20 L/s, 15.1 m³/h",
-       "fasitHtml": "4.20 L/s, 15.1 m<sup>3</sup>/h"
+       "tekst": "Hydrofonen henger i ro i et tau fra et fartøy. Hvor stor er kraften i tauet?",
+       "html": "Hydrofonen henger i ro i et tau fra et fartøy. Hvor stor er kraften i tauet?",
+       "fasit": "312 N",
+       "fasitHtml": "312 N"
       },
       {
        "bokstav": "c",
        "stjerne": false,
        "for": "",
        "forHtml": "",
-       "tekst": "Lensepumpa skal pumpe ut like mye vann som det som strømmer inn, gjennom et rør med indre diameter 5.0 cm. Hvor stor fart må vannet ha i røret?",
-       "html": "Lensepumpa skal pumpe ut like mye vann som det som strømmer inn, gjennom et rør med indre diameter 5.0 cm. Hvor stor fart må vannet ha i røret?",
-       "fasit": "2.14 m/s",
-       "fasitHtml": "2.14 m/s"
+       "tekst": "Du vurderer å holde hydrofonen i konstant dybde med en luftfylt ballong (ρ_luft = 1.24 kg/m³) festet over den, slik at den verken synker eller stiger. Hvor stor radius må ballongen ha? Se bort fra massen til selve ballongduken.",
+       "html": "Du vurderer å holde hydrofonen i konstant dybde med en luftfylt ballong (ρ<sub>luft</sub> = 1.24 kg/m<sup>3</sup>) festet over den, slik at den verken synker eller stiger. Hvor stor radius må ballongen ha? Se bort fra massen til selve ballongduken.",
+       "fasit": "R = 19.5 cm",
+       "fasitHtml": "R = 19.5 cm"
       },
       {
        "bokstav": "d",
        "stjerne": true,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Lensepumpa svikter, og vannet inne i forpiggen stiger. Hvor stor er innstrømningsfarten og volumstrømmen når vannet inne står 0.60 m over hullet?",
-       "html": "Lensepumpa svikter, og vannet inne i forpiggen stiger. Hvor stor er innstrømningsfarten og volumstrømmen når vannet inne står 0.60 m over hullet?",
-       "fasit": "4.85 m/s, 3.43 L/s",
-       "fasitHtml": "4.85 m/s, 3.43 L/s"
+       "for": "En fritt svevende hydrofon vil drive av sted med strømmen. Hydrofonen festes derfor i tillegg til et lodd på bunnen med tau B, og ballongen byttes ut med en litt større ballong med radius 25 cm, festet over hydrofonen med tau A. Alt henger i ro.",
+       "forHtml": "En fritt svevende hydrofon vil drive av sted med strømmen. Hydrofonen festes derfor i tillegg til et lodd på bunnen med tau B, og ballongen byttes ut med en litt større ballong med radius 25 cm, festet over hydrofonen med tau A. Alt henger i ro.",
+       "tekst": "Finn kraften i tau A og i tau B.",
+       "html": "Finn kraften i tau A og i tau B.",
+       "fasit": "S_A = 661 N, S_B = 349 N",
+       "fasitHtml": "S<sub>A</sub> = 661 N, S<sub>B</sub> = 349 N"
       }
      ]
     },
@@ -205,6 +690,7 @@ window.EKSAMENER = {
       4
      ],
      "vekt": 14,
+     "kilde": "eksamen 2024, oppgave 4 og uke 4, oppg. 20",
      "figur": true,
      "stjerne": false,
      "helStjerne": false,
@@ -257,18 +743,19 @@ window.EKSAMENER = {
     },
     {
      "nr": 5,
-     "tittel": "Ankerspillet",
-     "tema": "rotasjon og oppdrift",
+     "tittel": "Lekkasje og vanntett luke",
+     "tema": "strømning og rotasjon",
      "uker": [
       5,
       6
      ],
-     "vekt": 16,
+     "vekt": 18,
+     "kilde": "eksamen 2024, oppgave 5",
      "figur": true,
      "stjerne": true,
      "helStjerne": false,
-     "intro": "Ankeret på et mindre fartøy har masse 400 kg og er laget av stål med massetetthet 7800 kg/m³. Kjettingen er viklet på en trommel som kan regnes som en massiv sylinder med masse 250 kg og radius 40 cm. Massetettheten til sjøvann er 1030 kg/m³. Se bort fra massen og oppdriften til kjettingen, og fra friksjon i lagrene.",
-     "introHtml": "Ankeret på et mindre fartøy har masse 400 kg og er laget av stål med massetetthet 7800 kg/m<sup>3</sup>. Kjettingen er viklet på en trommel som kan regnes som en massiv sylinder med masse 250 kg og radius 40 cm. Massetettheten til sjøvann er 1030 kg/m<sup>3</sup>. Se bort fra massen og oppdriften til kjettingen, og fra friksjon i lagrene.",
+     "intro": "Du er på jobb om bord på et mindre fartøy.",
+     "introHtml": "Du er på jobb om bord på et mindre fartøy.",
      "side": 6,
      "sideLf": 13,
      "deler": [
@@ -277,500 +764,40 @@ window.EKSAMENER = {
        "stjerne": false,
        "for": "",
        "forHtml": "",
-       "tekst": "Vis at treghetsmomentet til trommelen er 20 kg m².",
-       "html": "Vis at treghetsmomentet til trommelen er 20 kg m<sup>2</sup>.",
-       "fasit": "20 kg m²",
-       "fasitHtml": "20 kg m<sup>2</sup>"
+       "tekst": "I messen forteller noen at skipet en gang fikk et hull i skroget 2.5 m under vannlinjen. Hullet hadde en diameter på 5.0 cm, og rommet innenfor var tomt for vann. Hvor mange kubikkmeter vann strømmet inn per sekund? Hvor mye blir det per time? Massetettheten til sjøvann er 1030 kg/m³.",
+       "html": "I messen forteller noen at skipet en gang fikk et hull i skroget 2.5 m under vannlinjen. Hullet hadde en diameter på 5.0 cm, og rommet innenfor var tomt for vann. Hvor mange kubikkmeter vann strømmet inn per sekund? Hvor mye blir det per time? Massetettheten til sjøvann er 1030 kg/m<sup>3</sup>.",
+       "fasit": "0.0138 m³/s, 49.5 m³/h",
+       "fasitHtml": "0.0138 m<sup>3</sup>/s, 49.5 m<sup>3</sup>/h"
       },
       {
        "bokstav": "b",
        "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Ankeret henger i ro under vann, og bremsen på trommelen holder det. Hvor stor er kraften i kjettingen?",
-       "html": "Ankeret henger i ro under vann, og bremsen på trommelen holder det. Hvor stor er kraften i kjettingen?",
-       "fasit": "3.41 kN",
-       "fasitHtml": "3.41 kN"
-      },
-      {
-       "bokstav": "c",
-       "stjerne": true,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Bremsen slippes, og ankeret synker. Finn akselerasjonen til ankeret og kraften i kjettingen. Se bort fra vannmotstanden.",
-       "html": "Bremsen slippes, og ankeret synker. Finn akselerasjonen til ankeret og kraften i kjettingen. Se bort fra vannmotstanden.",
-       "fasit": "6.49 m/s², 811 N",
-       "fasitHtml": "6.49 m/s<sup>2</sup>, 811 N"
-      },
-      {
-       "bokstav": "d",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Hvor stor vinkelfart og rotasjonsenergi har trommelen 2.0 s etter at bremsen ble sluppet?",
-       "html": "Hvor stor vinkelfart og rotasjonsenergi har trommelen 2.0 s etter at bremsen ble sluppet?",
-       "fasit": "32.4 rad/s, 10.5 kJ",
-       "fasitHtml": "32.4 rad/s, 10.5 kJ"
-      }
-     ]
-    },
-    {
-     "nr": 6,
-     "tittel": "Bjelke i lasterommet",
-     "tema": "statikk",
-     "uker": [
-      7
-     ],
-     "vekt": 12,
-     "figur": true,
-     "stjerne": false,
-     "helStjerne": false,
-     "intro": "En bjelke i lasterommet er 8.0 m lang. Den hviler på et lager i A i venstre ende og et lager i B, 6.0 m fra A. Bjelken har tyngde 3.0 kN med tyngdepunktet på midten, og den belastes som vist i figuren.",
-     "introHtml": "En bjelke i lasterommet er 8.0 m lang. Den hviler på et lager i A i venstre ende og et lager i B, 6.0 m fra A. Bjelken har tyngde 3.0 kN med tyngdepunktet på midten, og den belastes som vist i figuren.",
-     "side": 7,
-     "sideLf": 13,
-     "deler": [
-      {
-       "bokstav": "a",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Hvor stor kraft må lagrene i A og B levere for at bjelken skal være i ro?",
-       "html": "Hvor stor kraft må lagrene i A og B levere for at bjelken skal være i ro?",
-       "fasit": "F_A = 10 kN, F_B = 18 kN",
-       "fasitHtml": "F<sub>A</sub> = 10 kN, F<sub>B</sub> = 18 kN"
-      },
-      {
-       "bokstav": "b",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Lasten på 5.0 kN ytterst byttes ut med en tyngre last. Hvor tung kan lasten ytterst bli før bjelken begynner å løfte seg fra lageret i A?",
-       "html": "Lasten på 5.0 kN ytterst byttes ut med en tyngre last. Hvor tung kan lasten ytterst bli før bjelken begynner å løfte seg fra lageret i A?",
-       "fasit": "35 kN",
-       "fasitHtml": "35 kN"
+       "for": "Senere går du gjennom en vanntett luke i et loddrett skott, og du bestemmer deg for å regne litt på den. Luken er sirkulær med diameter 80 cm. Lokket er laget av stål med massetetthet 7800 kg/m³ og har tykkelsen 2.5 cm. Det er hengslet langs en loddrett akse helt ved kanten, som vist i figuren. Tyngden gir derfor ikke noe dreiemoment om hengslet. Se bort fra friksjon.",
+       "forHtml": "Senere går du gjennom en vanntett luke i et loddrett skott, og du bestemmer deg for å regne litt på den. Luken er sirkulær med diameter 80 cm. Lokket er laget av stål med massetetthet 7800 kg/m<sup>3</sup> og har tykkelsen 2.5 cm. Det er hengslet langs en loddrett akse helt ved kanten, som vist i figuren. Tyngden gir derfor ikke noe dreiemoment om hengslet. Se bort fra friksjon.",
+       "tekst": "Regn ut massen og treghetsmomentet til lokket om hengslet. Du kan behandle lokket som en tynn skive. (Treghetsmomentet til en tynn skive om en diameter er ¼MR².)",
+       "html": "Regn ut massen og treghetsmomentet til lokket om hengslet. Du kan behandle lokket som en tynn skive. (Treghetsmomentet til en tynn skive om en diameter er ¼MR<sup>2</sup>.)",
+       "fasit": "98.0 kg, 19.6 kg m²",
+       "fasitHtml": "98.0 kg, 19.6 kg m<sup>2</sup>"
       },
       {
        "bokstav": "c",
        "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Lasten ytterst er nå en kasse med masse 3.0 tonn. Hvor store er kreftene i A og B?",
-       "html": "Lasten ytterst er nå en kasse med masse 3.0 tonn. Hvor store er kreftene i A og B?",
-       "fasit": "F_A = 1.86 kN, F_B = 50.6 kN",
-       "fasitHtml": "F<sub>A</sub> = 1.86 kN, F<sub>B</sub> = 50.6 kN"
-      }
-     ]
-    },
-    {
-     "nr": 7,
-     "tittel": "Kraft på roret",
-     "tema": "Bernoulli",
-     "uker": [
-      1,
-      5
-     ],
-     "vekt": 10,
-     "figur": true,
-     "stjerne": true,
-     "helStjerne": false,
-     "intro": "Et fartøy går med konstant fart 12 knop i stille vann (1 knop = 0.514 m/s). Roret har et sideareal på 2.5 m² og står i en liten vinkel φ i forhold til strømningsretningen. Da er strømningsfarten på den ene siden av roret 40 % større enn farten til fartøyet, mens den på den andre siden er tilnærmet lik farten til fartøyet. Massetettheten til sjøvann er 1030 kg/m³.",
-     "introHtml": "Et fartøy går med konstant fart 12 knop i stille vann (1 knop = 0.514 m/s). Roret har et sideareal på 2.5 m<sup>2</sup> og står i en liten vinkel φ i forhold til strømningsretningen. Da er strømningsfarten på den ene siden av roret 40 % større enn farten til fartøyet, mens den på den andre siden er tilnærmet lik farten til fartøyet. Massetettheten til sjøvann er 1030 kg/m<sup>3</sup>.",
-     "side": 8,
-     "sideLf": 14,
-     "deler": [
-      {
-       "bokstav": "a",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Hva er farten til fartøyet i m/s, og hva er strømningsfarten på side 1?",
-       "html": "Hva er farten til fartøyet i m/s, og hva er strømningsfarten på side 1?",
-       "fasit": "6.17 m/s, 8.64 m/s",
-       "fasitHtml": "6.17 m/s, 8.64 m/s"
-      },
-      {
-       "bokstav": "b",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Bruk Bernoullis ligning til å finne trykkforskjellen mellom de to sidene av roret.",
-       "html": "Bruk Bernoullis ligning til å finne trykkforskjellen mellom de to sidene av roret.",
-       "fasit": "18.8 kPa",
-       "fasitHtml": "18.8 kPa"
-      },
-      {
-       "bokstav": "c",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Hvor stor kraft virker på roret, og i hvilken retning virker den?",
-       "html": "Hvor stor kraft virker på roret, og i hvilken retning virker den?",
-       "fasit": "47.0 kN mot siden med størst fart",
-       "fasitHtml": "47.0 kN mot siden med størst fart"
+       "for": "Når luken er helt åpen, står lokket 90° ut fra skottet. Luken skal lukke seg fra ro i løpet av 2.0 s, og motoren som lukker den gir et konstant dreiemoment under lukkingen.",
+       "forHtml": "Når luken er helt åpen, står lokket 90° ut fra skottet. Luken skal lukke seg fra ro i løpet av 2.0 s, og motoren som lukker den gir et konstant dreiemoment under lukkingen.",
+       "tekst": "Hva er vinkelakselerasjonen under lukkingen? Hvilket dreiemoment må motoren levere? Hvor stor vinkelfart har lokket når det slår igjen?",
+       "html": "Hva er vinkelakselerasjonen under lukkingen? Hvilket dreiemoment må motoren levere? Hvor stor vinkelfart har lokket når det slår igjen?",
+       "fasit": "0.785 rad/s², 15.4 N m, 1.57 rad/s",
+       "fasitHtml": "0.785 rad/s<sup>2</sup>, 15.4 N m, 1.57 rad/s"
       },
       {
        "bokstav": "d",
        "stjerne": true,
        "for": "",
        "forHtml": "",
-       "tekst": "Hvor stor må farten til fartøyet være for at kraften på roret skal bli dobbelt så stor, med samme rorvinkel? Oppgi svaret i knop.",
-       "html": "Hvor stor må farten til fartøyet være for at kraften på roret skal bli dobbelt så stor, med samme rorvinkel? Oppgi svaret i knop.",
-       "fasit": "17.0 knop",
-       "fasitHtml": "17.0 knop"
-      }
-     ]
-    },
-    {
-     "nr": 8,
-     "tittel": "Dieseltanken",
-     "tema": "strømning og trykk",
-     "uker": [
-      5
-     ],
-     "vekt": 12,
-     "figur": false,
-     "stjerne": false,
-     "helStjerne": false,
-     "intro": "Hjelpemotoren om bord bruker 60 L diesel per time. Massetettheten til diesel er 850 kg/m³, og dieselen tilføres gjennom et rør med indre diameter 1.2 cm. Lufttrykket er 101.3 kPa.",
-     "introHtml": "Hjelpemotoren om bord bruker 60 L diesel per time. Massetettheten til diesel er 850 kg/m<sup>3</sup>, og dieselen tilføres gjennom et rør med indre diameter 1.2 cm. Lufttrykket er 101.3 kPa.",
-     "side": 9,
-     "sideLf": 14,
-     "deler": [
-      {
-       "bokstav": "a",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Hva er farten til dieselen i røret? Angi svaret i cm/s.",
-       "html": "Hva er farten til dieselen i røret? Angi svaret i cm/s.",
-       "fasit": "14.7 cm/s",
-       "fasitHtml": "14.7 cm/s"
-      },
-      {
-       "bokstav": "b",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Dieselen er lagret i en åpen tank med grunnareal 2.0 m², og det er nok til tre døgn med drift. Hvor høyt står dieselen i tanken, og hva er trykket i bunnen av tanken?",
-       "html": "Dieselen er lagret i en åpen tank med grunnareal 2.0 m<sup>2</sup>, og det er nok til tre døgn med drift. Hvor høyt står dieselen i tanken, og hva er trykket i bunnen av tanken?",
-       "fasit": "2.16 m, 119.3 kPa",
-       "fasitHtml": "2.16 m, 119.3 kPa"
-      },
-      {
-       "bokstav": "c",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "I bunnen av tanken er det en inspeksjonsluke på 30 cm × 30 cm. Hvor stor kraft virker på luka fra dieselen (overtrykket)?",
-       "html": "I bunnen av tanken er det en inspeksjonsluke på 30 cm × 30 cm. Hvor stor kraft virker på luka fra dieselen (overtrykket)?",
-       "fasit": "1.62 kN",
-       "fasitHtml": "1.62 kN"
-      },
-      {
-       "bokstav": "d",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Tanken skal fylles fra en lagertank som ligger 4.0 m lavere. Hvor stort overtrykk må pumpa minst lage for å løfte dieselen opp? Se bort fra farten til dieselen og friksjon i rørene.",
-       "html": "Tanken skal fylles fra en lagertank som ligger 4.0 m lavere. Hvor stort overtrykk må pumpa minst lage for å løfte dieselen opp? Se bort fra farten til dieselen og friksjon i rørene.",
-       "fasit": "33.4 kPa",
-       "fasitHtml": "33.4 kPa"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "nr": 2,
-   "pdf": "Proveeksamen_2.pdf",
-   "pdfLf": "Proveeksamen_2_med_losningsforslag.pdf",
-   "sider": 9,
-   "siderLf": 15,
-   "lfStartSide": 10,
-   "oppgaver": [
-    {
-     "nr": 1,
-     "tittel": "ROV ved inspeksjon",
-     "tema": "oppdrift, fritt fall og Newtons 2. lov",
-     "uker": [
-      1,
-      2,
-      3,
-      5
-     ],
-     "vekt": 14,
-     "figur": true,
-     "stjerne": true,
-     "helStjerne": false,
-     "intro": "Et forsyningsskip bruker en fjernstyrt undervannsfarkost (ROV) til å inspisere en rørledning. ROV-en har masse 180 kg og et ytre volum på 0.16 m³. Den senkes ned i sjøen med en vaier fra en kran. Massetettheten til sjøvann er 1030 kg/m³.",
-     "introHtml": "Et forsyningsskip bruker en fjernstyrt undervannsfarkost (ROV) til å inspisere en rørledning. ROV-en har masse 180 kg og et ytre volum på 0.16 m<sup>3</sup>. Den senkes ned i sjøen med en vaier fra en kran. Massetettheten til sjøvann er 1030 kg/m<sup>3</sup>.",
-     "side": 2,
-     "sideLf": 10,
-     "deler": [
-      {
-       "bokstav": "a",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Finn den midlere massetettheten til ROV-en. Vil den flyte eller synke hvis vaieren ble koblet fra i vannet?",
-       "html": "Finn den midlere massetettheten til ROV-en. Vil den flyte eller synke hvis vaieren ble koblet fra i vannet?",
-       "fasit": "1125 kg/m³, synker",
-       "fasitHtml": "1125 kg/m<sup>3</sup>, synker"
-      },
-      {
-       "bokstav": "b",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Hvor stor er kraften i vaieren når ROV-en henger i ro i lufta, og når den henger i ro helt under vann?",
-       "html": "Hvor stor er kraften i vaieren når ROV-en henger i ro i lufta, og når den henger i ro helt under vann?",
-       "fasit": "1.77 kN, 149 N",
-       "fasitHtml": "1.77 kN, 149 N"
-      },
-      {
-       "bokstav": "c",
-       "stjerne": false,
-       "for": "Under en løfteoperasjon henger ROV-en i ro 2.5 m over vannflaten. Kroken løser seg ut ved et uhell. Se bort fra luftmotstand.",
-       "forHtml": "Under en løfteoperasjon henger ROV-en i ro 2.5 m over vannflaten. Kroken løser seg ut ved et uhell. Se bort fra luftmotstand.",
-       "tekst": "Hvor lang tid tar det før ROV-en treffer vannet, og hvor stor fart har den da?",
-       "html": "Hvor lang tid tar det før ROV-en treffer vannet, og hvor stor fart har den da?",
-       "fasit": "0.714 s, 7.00 m/s",
-       "fasitHtml": "0.714 s, 7.00 m/s"
-      },
-      {
-       "bokstav": "d",
-       "stjerne": true,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Etter at ROV-en er hentet opp, slippes den helt fri i vannet (fra ro) uten at thrusterne går. Finn akselerasjonen i det første øyeblikket. Hvor stor kraft må thrusterne gi for at ROV-en i stedet skal få en akselerasjon på 0.20 m/s² rett oppover? Se bort fra vannmotstanden.",
-       "html": "Etter at ROV-en er hentet opp, slippes den helt fri i vannet (fra ro) uten at thrusterne går. Finn akselerasjonen i det første øyeblikket. Hvor stor kraft må thrusterne gi for at ROV-en i stedet skal få en akselerasjon på 0.20 m/s<sup>2</sup> rett oppover? Se bort fra vannmotstanden.",
-       "fasit": "0.828 m/s², 185 N",
-       "fasitHtml": "0.828 m/s<sup>2</sup>, 185 N"
-      }
-     ]
-    },
-    {
-     "nr": 2,
-     "tittel": "Lekteren",
-     "tema": "oppdrift og trykk",
-     "uker": [
-      2,
-      5
-     ],
-     "vekt": 12,
-     "figur": true,
-     "stjerne": true,
-     "helStjerne": false,
-     "intro": "En lekter har form som en rettvinklet kasse med lengde 30 m og bredde 9.0 m. Tom lekter har masse 120 tonn. Lekteren skal laste containere som hver har masse 20 tonn. Største tillatte dypgang er 2.0 m. Massetettheten til sjøvann er 1030 kg/m³ og til ferskvann 1000 kg/m³. Lufttrykket er 101.3 kPa.",
-     "introHtml": "En lekter har form som en rettvinklet kasse med lengde 30 m og bredde 9.0 m. Tom lekter har masse 120 tonn. Lekteren skal laste containere som hver har masse 20 tonn. Største tillatte dypgang er 2.0 m. Massetettheten til sjøvann er 1030 kg/m<sup>3</sup> og til ferskvann 1000 kg/m<sup>3</sup>. Lufttrykket er 101.3 kPa.",
-     "side": 3,
-     "sideLf": 10,
-     "deler": [
-      {
-       "bokstav": "a",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Hvor stor er dypgangen til den tomme lekteren i sjøvann?",
-       "html": "Hvor stor er dypgangen til den tomme lekteren i sjøvann?",
-       "fasit": "0.43 m",
-       "fasitHtml": "0.43 m"
-      },
-      {
-       "bokstav": "b",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Hvor mange containere kan lekteren laste i sjøvann uten å overskride største tillatte dypgang?",
-       "html": "Hvor mange containere kan lekteren laste i sjøvann uten å overskride største tillatte dypgang?",
-       "fasit": "21 containere",
-       "fasitHtml": "21 containere"
-      },
-      {
-       "bokstav": "c",
-       "stjerne": false,
-       "for": "Lekteren lastes med det antallet containere du fant i b), og slepes så opp en elv med ferskvann.",
-       "forHtml": "Lekteren lastes med det antallet containere du fant i b), og slepes så opp en elv med ferskvann.",
-       "tekst": "Finn dypgangen i sjøvann og i ferskvann. Kommenter svaret.",
-       "html": "Finn dypgangen i sjøvann og i ferskvann. Kommenter svaret.",
-       "fasit": "1.94 m og 2.00 m",
-       "fasitHtml": "1.94 m og 2.00 m"
-      },
-      {
-       "bokstav": "d",
-       "stjerne": true,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Finn trykket mot bunnen av lekteren i sjøvann. Blir trykket mot bunnen større, mindre eller like stort når lekteren kommer opp i ferskvannet? Begrunn svaret.",
-       "html": "Finn trykket mot bunnen av lekteren i sjøvann. Blir trykket mot bunnen større, mindre eller like stort når lekteren kommer opp i ferskvannet? Begrunn svaret.",
-       "fasit": "120.9 kPa, likt",
-       "fasitHtml": "120.9 kPa, likt"
-      }
-     ]
-    },
-    {
-     "nr": 3,
-     "tittel": "Venturimåler i kjølevannet",
-     "tema": "strømning",
-     "uker": [
-      5
-     ],
-     "vekt": 10,
-     "figur": true,
-     "stjerne": true,
-     "helStjerne": false,
-     "intro": "Kjølevannet (sjøvann, 1030 kg/m³) til hovedmotoren går gjennom et rør med indre diameter 100 mm. For å måle volumstrømmen er det satt inn en venturimåler der røret smalner av til diameter 50 mm. Røret ligger vannrett.",
-     "introHtml": "Kjølevannet (sjøvann, 1030 kg/m<sup>3</sup>) til hovedmotoren går gjennom et rør med indre diameter 100 mm. For å måle volumstrømmen er det satt inn en venturimåler der røret smalner av til diameter 50 mm. Røret ligger vannrett.",
-     "side": 4,
-     "sideLf": 11,
-     "deler": [
-      {
-       "bokstav": "a",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Volumstrømmen er 18 L/s. Finn strømningsfarten i det vide røret og i innsnevringen.",
-       "html": "Volumstrømmen er 18 L/s. Finn strømningsfarten i det vide røret og i innsnevringen.",
-       "fasit": "2.29 m/s, 9.17 m/s",
-       "fasitHtml": "2.29 m/s, 9.17 m/s"
-      },
-      {
-       "bokstav": "b",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Hvor stor er trykkforskjellen p₁ − p₂?",
-       "html": "Hvor stor er trykkforskjellen p<sub>1</sub> − p<sub>2</sub>?",
-       "fasit": "40.6 kPa",
-       "fasitHtml": "40.6 kPa"
-      },
-      {
-       "bokstav": "c",
-       "stjerne": true,
-       "for": "",
-       "forHtml": "",
-       "tekst": "En annen dag viser venturimåleren en trykkforskjell på 25 kPa. Hvor stor er volumstrømmen da? Oppgi svaret i L/s.",
-       "html": "En annen dag viser venturimåleren en trykkforskjell på 25 kPa. Hvor stor er volumstrømmen da? Oppgi svaret i L/s.",
-       "fasit": "14.1 L/s",
-       "fasitHtml": "14.1 L/s"
-      }
-     ]
-    },
-    {
-     "nr": 4,
-     "tittel": "Livbåten opp slippen",
-     "tema": "skråplan, friksjon og energi",
-     "uker": [
-      3,
-      4
-     ],
-     "vekt": 16,
-     "figur": true,
-     "stjerne": true,
-     "helStjerne": false,
-     "intro": "En livbåt med masse 2.8 tonn står på en slipp som heller 25°. Båten dras opp slippen av en vinsj med en vaier som er parallell med slippen. Den statiske friksjonskoeffisienten mellom båten og slippen er 0.45, og den kinetiske er 0.30.",
-     "introHtml": "En livbåt med masse 2.8 tonn står på en slipp som heller 25°. Båten dras opp slippen av en vinsj med en vaier som er parallell med slippen. Den statiske friksjonskoeffisienten mellom båten og slippen er 0.45, og den kinetiske er 0.30.",
-     "side": 5,
-     "sideLf": 11,
-     "deler": [
-      {
-       "bokstav": "a",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Båten står i ro nederst på slippen. Hvor stor kraft må vinsjen dra med for at båten akkurat skal begynne å gli oppover?",
-       "html": "Båten står i ro nederst på slippen. Hvor stor kraft må vinsjen dra med for at båten akkurat skal begynne å gli oppover?",
-       "fasit": "22.8 kN",
-       "fasitHtml": "22.8 kN"
-      },
-      {
-       "bokstav": "b",
-       "stjerne": false,
-       "for": "Når båten først er i bevegelse, dras den med konstant akselerasjon fra ro, og den løftes 6.0 m i høyden på 30 s.",
-       "forHtml": "Når båten først er i bevegelse, dras den med konstant akselerasjon fra ro, og den løftes 6.0 m i høyden på 30 s.",
-       "tekst": "Hvor langt dras båten langs slippen, og hvor stor er akselerasjonen? Hvor stor er kraften i vaieren?",
-       "html": "Hvor langt dras båten langs slippen, og hvor stor er akselerasjonen? Hvor stor er kraften i vaieren?",
-       "fasit": "14.2 m, 0.0316 m/s², 19.2 kN",
-       "fasitHtml": "14.2 m, 0.0316 m/s<sup>2</sup>, 19.2 kN"
-      },
-      {
-       "bokstav": "c",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Hvor mye øker den potensielle energien til båten, og hvor mye arbeid gjør friksjonen på den samme strekningen?",
-       "html": "Hvor mye øker den potensielle energien til båten, og hvor mye arbeid gjør friksjonen på den samme strekningen?",
-       "fasit": "165 kJ, 106 kJ",
-       "fasitHtml": "165 kJ, 106 kJ"
-      },
-      {
-       "bokstav": "d",
-       "stjerne": true,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Båten står stille halvveis oppe på slippen da vaieren ryker. Blir båten stående? Hvis ikke, finn akselerasjonen nedover slippen.",
-       "html": "Båten står stille halvveis oppe på slippen da vaieren ryker. Blir båten stående? Hvis ikke, finn akselerasjonen nedover slippen.",
-       "fasit": "glir, 1.48 m/s²",
-       "fasitHtml": "glir, 1.48 m/s<sup>2</sup>"
-      }
-     ]
-    },
-    {
-     "nr": 5,
-     "tittel": "Vanntett dør",
-     "tema": "rotasjon",
-     "uker": [
-      6
-     ],
-     "vekt": 14,
-     "figur": true,
-     "stjerne": true,
-     "helStjerne": false,
-     "intro": "En vanntett dør er en stålplate med høyde 1.0 m, bredde 0.80 m og tykkelse 15 mm. Massetettheten til stål er 7800 kg/m³. Døra er hengslet langs den ene loddrette kanten og åpnes av en hydraulisk motor. Døra kan regnes som en tynn plate. Treghetsmomentet om hengslene blir da som for en stav om den ene enden, I = ⅓Mb², der b er bredden. Se bort fra friksjon i hengslene.",
-     "introHtml": "En vanntett dør er en stålplate med høyde 1.0 m, bredde 0.80 m og tykkelse 15 mm. Massetettheten til stål er 7800 kg/m<sup>3</sup>. Døra er hengslet langs den ene loddrette kanten og åpnes av en hydraulisk motor. Døra kan regnes som en tynn plate. Treghetsmomentet om hengslene blir da som for en stav om den ene enden, I = ⅓Mb<sup>2</sup>, der b er bredden. Se bort fra friksjon i hengslene.",
-     "side": 6,
-     "sideLf": 12,
-     "deler": [
-      {
-       "bokstav": "a",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Finn massen til døra, og vis at treghetsmomentet om hengslene er omtrent 20 kg m².",
-       "html": "Finn massen til døra, og vis at treghetsmomentet om hengslene er omtrent 20 kg m<sup>2</sup>.",
-       "fasit": "93.6 kg, 20.0 kg m²",
-       "fasitHtml": "93.6 kg, 20.0 kg m<sup>2</sup>"
-      },
-      {
-       "bokstav": "b",
-       "stjerne": false,
-       "for": "Døra åpnes fra ro, og motoren gir den en konstant vinkelakselerasjon slik at den er åpnet 90° etter 2.0 s.",
-       "forHtml": "Døra åpnes fra ro, og motoren gir den en konstant vinkelakselerasjon slik at den er åpnet 90° etter 2.0 s.",
-       "tekst": "Finn vinkelakselerasjonen og vinkelfarten etter 2.0 s.",
-       "html": "Finn vinkelakselerasjonen og vinkelfarten etter 2.0 s.",
-       "fasit": "0.785 rad/s², 1.57 rad/s",
-       "fasitHtml": "0.785 rad/s<sup>2</sup>, 1.57 rad/s"
-      },
-      {
-       "bokstav": "c",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Hvor stort dreiemoment gir motoren? Hvor stor kraft svarer det til hvis kraften virker vinkelrett på døra i ytterkanten? Hvor stor er rotasjonsenergien til døra etter 2.0 s?",
-       "html": "Hvor stort dreiemoment gir motoren? Hvor stor kraft svarer det til hvis kraften virker vinkelrett på døra i ytterkanten? Hvor stor er rotasjonsenergien til døra etter 2.0 s?",
-       "fasit": "15.7 N m, 19.6 N, 24.6 J",
-       "fasitHtml": "15.7 N m, 19.6 N, 24.6 J"
-      },
-      {
-       "bokstav": "d",
-       "stjerne": true,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Når døra er åpnet 90°, tar en hydraulisk demper over og bremser døra jevnt til ro over ytterligere 10°. Hvor stort dreiemoment må demperen gi?",
-       "html": "Når døra er åpnet 90°, tar en hydraulisk demper over og bremser døra jevnt til ro over ytterligere 10°. Hvor stort dreiemoment må demperen gi?",
-       "fasit": "141 N m",
-       "fasitHtml": "141 N m"
+       "tekst": "Noen prøver å holde igjen lokket for hånd i det det begynner å lukke seg. De tar tak helt ytterst, rett overfor hengslet. Hvor stor kraft må de minst holde igjen med for å stoppe lokket?",
+       "html": "Noen prøver å holde igjen lokket for hånd i det det begynner å lukke seg. De tar tak helt ytterst, rett overfor hengslet. Hvor stor kraft må de minst holde igjen med for å stoppe lokket?",
+       "fasit": "19.2 N",
+       "fasitHtml": "19.2 N"
       }
      ]
     },
@@ -782,14 +809,15 @@ window.EKSAMENER = {
       3,
       7
      ],
-     "vekt": 12,
+     "vekt": 14,
+     "kilde": "eksamen 2024, oppgave 6 og uke 7, oppg. 8",
      "figur": true,
      "stjerne": true,
      "helStjerne": false,
      "intro": "Under en mann-over-bord-øvelse skal en markør fraktes på en båre. Båren med markøren har en samlet masse på 80 kg. Avstanden mellom håndtakene i A (hodeenden) og B (fotenden) er 2.4 m, og tyngdepunktet ligger 1.0 m fra A. Bærerne holder i håndtakene og drar bare loddrett når ikke annet er oppgitt.",
      "introHtml": "Under en mann-over-bord-øvelse skal en markør fraktes på en båre. Båren med markøren har en samlet masse på 80 kg. Avstanden mellom håndtakene i A (hodeenden) og B (fotenden) er 2.4 m, og tyngdepunktet ligger 1.0 m fra A. Bærerne holder i håndtakene og drar bare loddrett når ikke annet er oppgitt.",
      "side": 7,
-     "sideLf": 13,
+     "sideLf": 14,
      "deler": [
       {
        "bokstav": "a",
@@ -814,31 +842,33 @@ window.EKSAMENER = {
       {
        "bokstav": "c",
        "stjerne": true,
-       "for": "Ved en trang dør må bæreren i A dra båren alene. Han holder håndtakene i A 0.90 m over dekket, mens enden i B sklir langs dekket. Den kinetiske friksjonskoeffisienten mellom båren og dekket er 0.50, og båren dras med konstant fart.",
-       "forHtml": "Ved en trang dør må bæreren i A dra båren alene. Han holder håndtakene i A 0.90 m over dekket, mens enden i B sklir langs dekket. Den kinetiske friksjonskoeffisienten mellom båren og dekket er 0.50, og båren dras med konstant fart.",
-       "tekst": "Finn normalkraften fra dekket i B og friksjonskraften. Hvor stor er den vannrette og den loddrette komponenten av kraften fra bæreren?",
-       "html": "Finn normalkraften fra dekket i B og friksjonskraften. Hvor stor er den vannrette og den loddrette komponenten av kraften fra bæreren?",
-       "fasit": "N = 272 N, R = 136 N, Fₓ = 136 N, F_y = 513 N",
-       "fasitHtml": "N = 272 N, R = 136 N, F<sub>x</sub> = 136 N, F<sub>y</sub> = 513 N"
+       "for": "Ved en trang dør må bæreren i A dra båren alene. Bæreren holder håndtakene i A 0.90 m over dekket, mens enden i B sklir langs dekket. Bæreren setter i gang og akselererer jevnt fra ro til farten 0.60 m/s i løpet av 1.5 s. Den kinetiske friksjonskoeffisienten mellom båren og dekket er 0.50.",
+       "forHtml": "Ved en trang dør må bæreren i A dra båren alene. Bæreren holder håndtakene i A 0.90 m over dekket, mens enden i B sklir langs dekket. Bæreren setter i gang og akselererer jevnt fra ro til farten 0.60 m/s i løpet av 1.5 s. Den kinetiske friksjonskoeffisienten mellom båren og dekket er 0.50.",
+       "tekst": "Finn de fire kraftandelene under akselerasjonen: normalkraften N og friksjonskraften R fra dekket i B, og den vannrette (Fₓ) og den loddrette (F_y) komponenten av kraften fra bæreren.",
+       "html": "Finn de fire kraftandelene under akselerasjonen: normalkraften N og friksjonskraften R fra dekket i B, og den vannrette (F<sub>x</sub>) og den loddrette (F<sub>y</sub>) komponenten av kraften fra bæreren.",
+       "fasit": "N = 272 N, R = 136 N, Fₓ = 168 N, F_y = 513 N",
+       "fasitHtml": "N = 272 N, R = 136 N, F<sub>x</sub> = 168 N, F<sub>y</sub> = 513 N"
       }
      ]
     },
     {
      "nr": 7,
      "tittel": "Brannøvelse",
-     "tema": "strømning, Bernoulli og kast",
+     "tema": "strømning og kast",
      "uker": [
       1,
+      4,
       5
      ],
-     "vekt": 14,
+     "vekt": 10,
+     "kilde": "uke 4, oppg. 14 og uke 5, oppg. 12–13",
      "figur": false,
      "stjerne": true,
      "helStjerne": false,
      "intro": "Under en brannøvelse pumpes sjøvann (1030 kg/m³) gjennom en brannslange med indre diameter 5.0 cm. Strålerøret i enden av slangen har en åpning med diameter 2.0 cm. Pumpa leverer 600 L/min.",
      "introHtml": "Under en brannøvelse pumpes sjøvann (1030 kg/m<sup>3</sup>) gjennom en brannslange med indre diameter 5.0 cm. Strålerøret i enden av slangen har en åpning med diameter 2.0 cm. Pumpa leverer 600 L/min.",
      "side": 8,
-     "sideLf": 14,
+     "sideLf": 15,
      "deler": [
       {
        "bokstav": "a",
@@ -890,13 +920,14 @@ window.EKSAMENER = {
       7
      ],
      "vekt": 8,
+     "kilde": "uke 7, oppg. 5",
      "figur": true,
      "stjerne": true,
      "helStjerne": false,
      "intro": "En planke som er 5.0 m lang, brukes som gangvei over en åpen lasteluke. Planken ligger på en støtte A i den venstre enden og en støtte B 4.0 m fra A, slik at 1.0 m stikker ut over luka. Tyngden til planken er 400 N og virker midt på planken. En person med tyngde 750 N går på planken. Støttene kan bare skyve oppover.",
      "introHtml": "En planke som er 5.0 m lang, brukes som gangvei over en åpen lasteluke. Planken ligger på en støtte A i den venstre enden og en støtte B 4.0 m fra A, slik at 1.0 m stikker ut over luka. Tyngden til planken er 400 N og virker midt på planken. En person med tyngde 750 N går på planken. Støttene kan bare skyve oppover.",
      "side": 9,
-     "sideLf": 14,
+     "sideLf": 15,
      "deler": [
       {
        "bokstav": "a",
@@ -937,20 +968,23 @@ window.EKSAMENER = {
    "pdf": "Proveeksamen_3.pdf",
    "pdfLf": "Proveeksamen_3_med_losningsforslag.pdf",
    "sider": 9,
-   "siderLf": 14,
+   "siderLf": 15,
    "lfStartSide": 10,
+   "fokusKort": "Varianter av ukeoppgavene",
+   "fokus": "Alle oppgavene er varianter av ukeoppgavene fra uke 1–7.",
    "oppgaver": [
     {
      "nr": 1,
      "tittel": "Verktøy fra masta",
-     "tema": "fritt fall, kast og energi",
+     "tema": "fritt fall og kast",
      "uker": [
       1,
       4
      ],
      "vekt": 12,
+     "kilde": "uke 1, oppg. 6–7 og uke 4, oppg. 10",
      "figur": false,
-     "stjerne": true,
+     "stjerne": false,
      "helStjerne": false,
      "intro": "En matros arbeider i masta, 18 m over dekk. Han mister en fastnøkkel med masse 0.80 kg. Se bort fra luftmotstand i hele oppgaven.",
      "introHtml": "En matros arbeider i masta, 18 m over dekk. Han mister en fastnøkkel med masse 0.80 kg. Se bort fra luftmotstand i hele oppgaven.",
@@ -989,89 +1023,32 @@ window.EKSAMENER = {
       },
       {
        "bokstav": "d",
-       "stjerne": true,
+       "stjerne": false,
        "for": "",
        "forHtml": "",
-       "tekst": "I det nøkkelen slippes fra 18 m, kastes en ball rett oppover fra dekket med farten 12 m/s. Når og hvor høyt over dekket passerer de hverandre? Er ballen på vei opp eller ned da?",
-       "html": "I det nøkkelen slippes fra 18 m, kastes en ball rett oppover fra dekket med farten 12 m/s. Når og hvor høyt over dekket passerer de hverandre? Er ballen på vei opp eller ned da?",
-       "fasit": "1.5 s, 6.96 m, på vei ned",
-       "fasitHtml": "1.5 s, 6.96 m, på vei ned"
+       "tekst": "Hvor langt faller nøkkelen fra masta i det siste sekundet før den treffer dekket?",
+       "html": "Hvor langt faller nøkkelen fra masta i det siste sekundet før den treffer dekket?",
+       "fasit": "13.9 m",
+       "fasitHtml": "13.9 m"
       }
      ]
     },
     {
      "nr": 2,
-     "tittel": "Hydrofonen",
-     "tema": "trykk og oppdrift",
+     "tittel": "Bøye med instrument",
+     "tema": "oppdrift",
      "uker": [
       2,
       5
      ],
-     "vekt": 14,
+     "vekt": 16,
+     "kilde": "uke 5, oppg. 20 og 11",
      "figur": true,
      "stjerne": true,
      "helStjerne": false,
-     "intro": "En hydrofon (undervannsmikrofon) skal plasseres på 40 m dyp. Hydrofonen er en sylinder med radius 15 cm, lengde 80 cm og masse 90 kg. Massetettheten til sjøvann er 1030 kg/m³, og lufttrykket er 101.3 kPa. Se bort fra massen og volumet til tauene.",
-     "introHtml": "En hydrofon (undervannsmikrofon) skal plasseres på 40 m dyp. Hydrofonen er en sylinder med radius 15 cm, lengde 80 cm og masse 90 kg. Massetettheten til sjøvann er 1030 kg/m<sup>3</sup>, og lufttrykket er 101.3 kPa. Se bort fra massen og volumet til tauene.",
+     "intro": "En luftfylt ballong (ρ_luft = 1.24 kg/m³) med diameter 50 cm flyter i sjøen og holder et måleinstrument under vann i et tau. Ballongen ligger akkurat halvveis nede i vannet. Massen til ballongen er tilnærmet bare massen til lufta i den. Instrumentet er en kule med diameter 24 cm. Massetettheten til sjøvann er 1030 kg/m³. Se bort fra massen og oppdriften til tauet.",
+     "introHtml": "En luftfylt ballong (ρ<sub>luft</sub> = 1.24 kg/m<sup>3</sup>) med diameter 50 cm flyter i sjøen og holder et måleinstrument under vann i et tau. Ballongen ligger akkurat halvveis nede i vannet. Massen til ballongen er tilnærmet bare massen til lufta i den. Instrumentet er en kule med diameter 24 cm. Massetettheten til sjøvann er 1030 kg/m<sup>3</sup>. Se bort fra massen og oppdriften til tauet.",
      "side": 3,
-     "sideLf": 10,
-     "deler": [
-      {
-       "bokstav": "a",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Hvor stort er trykket på 40 m dyp? Hvor mange ganger større er det enn lufttrykket?",
-       "html": "Hvor stort er trykket på 40 m dyp? Hvor mange ganger større er det enn lufttrykket?",
-       "fasit": "505 kPa, 5.0 ganger",
-       "fasitHtml": "505 kPa, 5.0 ganger"
-      },
-      {
-       "bokstav": "b",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Hydrofonen henger i ro i et tau fra et fartøy. Hvor stor er kraften i tauet?",
-       "html": "Hydrofonen henger i ro i et tau fra et fartøy. Hvor stor er kraften i tauet?",
-       "fasit": "312 N",
-       "fasitHtml": "312 N"
-      },
-      {
-       "bokstav": "c",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Hydrofonen skal få en flottør av skumplast med massetetthet 30 kg/m³, slik at den svever i vannet uten å synke eller stige. Hvor stort volum må flottøren ha?",
-       "html": "Hydrofonen skal få en flottør av skumplast med massetetthet 30 kg/m<sup>3</sup>, slik at den svever i vannet uten å synke eller stige. Hvor stort volum må flottøren ha?",
-       "fasit": "31.8 L",
-       "fasitHtml": "31.8 L"
-      },
-      {
-       "bokstav": "d",
-       "stjerne": true,
-       "for": "Man velger i stedet en større flottør på 60 L. Hydrofonen festes til et lodd på bunnen med tau B, og flottøren festes over hydrofonen med tau A. Alt henger i ro.",
-       "forHtml": "Man velger i stedet en større flottør på 60 L. Hydrofonen festes til et lodd på bunnen med tau B, og flottøren festes over hydrofonen med tau A. Alt henger i ro.",
-       "tekst": "Finn kraften i tau A og i tau B.",
-       "html": "Finn kraften i tau A og i tau B.",
-       "fasit": "S_A = 589 N, S_B = 277 N",
-       "fasitHtml": "S<sub>A</sub> = 589 N, S<sub>B</sub> = 277 N"
-      }
-     ]
-    },
-    {
-     "nr": 3,
-     "tittel": "Ballastvann",
-     "tema": "kontinuitet og Bernoulli",
-     "uker": [
-      5
-     ],
-     "vekt": 8,
-     "figur": false,
-     "stjerne": false,
-     "helStjerne": false,
-     "intro": "Ballastvann (sjøvann, 1030 kg/m³) strømmer gjennom en kvadratisk kanal med tverrsnitt 12 cm × 12 cm med farten 1.8 m/s. Kanalen går over i et sirkulært rør med indre diameter 10 cm i samme høyde.",
-     "introHtml": "Ballastvann (sjøvann, 1030 kg/m<sup>3</sup>) strømmer gjennom en kvadratisk kanal med tverrsnitt 12 cm × 12 cm med farten 1.8 m/s. Kanalen går over i et sirkulært rør med indre diameter 10 cm i samme høyde.",
-     "side": 4,
      "sideLf": 11,
      "deler": [
       {
@@ -1079,40 +1056,99 @@ window.EKSAMENER = {
        "stjerne": false,
        "for": "",
        "forHtml": "",
-       "tekst": "Finn volumstrømmen i liter per sekund og i kubikkmeter per time.",
-       "html": "Finn volumstrømmen i liter per sekund og i kubikkmeter per time.",
-       "fasit": "25.9 L/s, 93.3 m³/h",
-       "fasitHtml": "25.9 L/s, 93.3 m<sup>3</sup>/h"
+       "tekst": "Hvor stor masse har lufta i ballongen, og hvor stor masse sjøvann fortrenger ballongen?",
+       "html": "Hvor stor masse har lufta i ballongen, og hvor stor masse sjøvann fortrenger ballongen?",
+       "fasit": "0.081 kg, 33.7 kg",
+       "fasitHtml": "0.081 kg, 33.7 kg"
       },
       {
        "bokstav": "b",
        "stjerne": false,
        "for": "",
        "forHtml": "",
-       "tekst": "Hvor stor er farten i det sirkulære røret?",
-       "html": "Hvor stor er farten i det sirkulære røret?",
-       "fasit": "3.30 m/s",
-       "fasitHtml": "3.30 m/s"
+       "tekst": "Tegn kreftene som virker på ballongen og på instrumentet. Hvor stor er kraften i tauet?",
+       "html": "Tegn kreftene som virker på ballongen og på instrumentet. Hvor stor er kraften i tauet?",
+       "fasit": "S = 330 N",
+       "fasitHtml": "S = 330 N"
       },
       {
        "bokstav": "c",
        "stjerne": false,
        "for": "",
        "forHtml": "",
-       "tekst": "Hvor lang tid tar det å fylle en ballasttank på 45 m³?",
-       "html": "Hvor lang tid tar det å fylle en ballasttank på 45 m<sup>3</sup>?",
-       "fasit": "28.9 min",
-       "fasitHtml": "28.9 min"
+       "tekst": "Hva er massen og massetettheten til instrumentet?",
+       "html": "Hva er massen og massetettheten til instrumentet?",
+       "fasit": "41.1 kg, 5680 kg/m³",
+       "fasitHtml": "41.1 kg, 5680 kg/m<sup>3</sup>"
       },
       {
        "bokstav": "d",
+       "stjerne": true,
+       "for": "Du skal nå dra instrumentet opp med konstant fart rett oppover.",
+       "forHtml": "Du skal nå dra instrumentet opp med konstant fart rett oppover.",
+       "tekst": "Hvor stor kraft må du dra med idet ballongen er helt over vannet, mens instrumentet fortsatt er under vann? Hvor stor kraft trengs når også instrumentet er over vannet? Se bort fra oppdriften til ballongen i lufta.",
+       "html": "Hvor stor kraft må du dra med idet ballongen er helt over vannet, mens instrumentet fortsatt er under vann? Hvor stor kraft trengs når også instrumentet er over vannet? Se bort fra oppdriften til ballongen i lufta.",
+       "fasit": "331 N og 404 N",
+       "fasitHtml": "331 N og 404 N"
+      }
+     ]
+    },
+    {
+     "nr": 3,
+     "tittel": "Ballasttanken",
+     "tema": "trykk og strømning",
+     "uker": [
+      5
+     ],
+     "vekt": 12,
+     "kilde": "uke 5, oppg. 16 og 3",
+     "figur": false,
+     "stjerne": true,
+     "helStjerne": false,
+     "intro": "En ballasttank har vannrett bunn med mål 4.0 m × 3.0 m og loddrette vegger. Tanken er luftet til friluft og inneholder sjøvann (1030 kg/m³) til en høyde på 2.5 m. Lufttrykket er 101.3 kPa.",
+     "introHtml": "En ballasttank har vannrett bunn med mål 4.0 m × 3.0 m og loddrette vegger. Tanken er luftet til friluft og inneholder sjøvann (1030 kg/m<sup>3</sup>) til en høyde på 2.5 m. Lufttrykket er 101.3 kPa.",
+     "side": 4,
+     "sideLf": 12,
+     "deler": [
+      {
+       "bokstav": "a",
        "stjerne": false,
        "for": "",
        "forHtml": "",
-       "tekst": "Hvor stor er trykkforskjellen mellom kanalen og røret? Hvor er trykket størst?",
-       "html": "Hvor stor er trykkforskjellen mellom kanalen og røret? Hvor er trykket størst?",
-       "fasit": "3.94 kPa, størst i kanalen",
-       "fasitHtml": "3.94 kPa, størst i kanalen"
+       "tekst": "Hvor stor masse har ballastvannet?",
+       "html": "Hvor stor masse har ballastvannet?",
+       "fasit": "30.9 tonn",
+       "fasitHtml": "30.9 tonn"
+      },
+      {
+       "bokstav": "b",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Finn trykket i bunnen av tanken. Hvor stor kraft virker på bunnen fra vannet (overtrykket)? Sammenlign med tyngden til vannet.",
+       "html": "Finn trykket i bunnen av tanken. Hvor stor kraft virker på bunnen fra vannet (overtrykket)? Sammenlign med tyngden til vannet.",
+       "fasit": "126.6 kPa, 303 kN",
+       "fasitHtml": "126.6 kPa, 303 kN"
+      },
+      {
+       "bokstav": "c",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "I bunnen er det en sirkulær mannhullsluke med diameter 0.50 m. Hvor stor kraft virker på luka fra vannet?",
+       "html": "I bunnen er det en sirkulær mannhullsluke med diameter 0.50 m. Hvor stor kraft virker på luka fra vannet?",
+       "fasit": "4.96 kN",
+       "fasitHtml": "4.96 kN"
+      },
+      {
+       "bokstav": "d",
+       "stjerne": true,
+       "for": "",
+       "forHtml": "",
+       "tekst": "I bunnen åpnes en ventil med diameter 8.0 cm, og vannet renner fritt ut. Finn utstrømningsfarten og volumstrømmen i det første øyeblikket. Hvor lang tid ville det tatt å tømme tanken hvis volumstrømmen holdt seg konstant? Vil det i virkeligheten ta lengre eller kortere tid? Begrunn svaret.",
+       "html": "I bunnen åpnes en ventil med diameter 8.0 cm, og vannet renner fritt ut. Finn utstrømningsfarten og volumstrømmen i det første øyeblikket. Hvor lang tid ville det tatt å tømme tanken hvis volumstrømmen holdt seg konstant? Vil det i virkeligheten ta lengre eller kortere tid? Begrunn svaret.",
+       "fasit": "7.00 m/s, 35.2 L/s, ca. 14 min, lengre",
+       "fasitHtml": "7.00 m/s, 35.2 L/s, ca. 14 min, lengre"
       }
      ]
     },
@@ -1125,13 +1161,14 @@ window.EKSAMENER = {
       4
      ],
      "vekt": 14,
+     "kilde": "uke 3, oppg. 4 og uke 4, oppg. 20",
      "figur": true,
      "stjerne": true,
      "helStjerne": false,
      "intro": "En kasse med reservedeler har masse 250 kg og står på et flatt dekk. Den statiske friksjonskoeffisienten mellom kassen og dekket er 0.35, og den kinetiske er 0.25. I sjøgang kan skipet krenge. Se bort fra at skipet akselererer, og regn som om dekket bare er et skråplan med vinkelen θ.",
      "introHtml": "En kasse med reservedeler har masse 250 kg og står på et flatt dekk. Den statiske friksjonskoeffisienten mellom kassen og dekket er 0.35, og den kinetiske er 0.25. I sjøgang kan skipet krenge. Se bort fra at skipet akselererer, og regn som om dekket bare er et skråplan med vinkelen θ.",
      "side": 5,
-     "sideLf": 11,
+     "sideLf": 12,
      "deler": [
       {
        "bokstav": "a",
@@ -1182,14 +1219,15 @@ window.EKSAMENER = {
      "uker": [
       6
      ],
-     "vekt": 14,
+     "vekt": 12,
+     "kilde": "uke 6, oppg. 2, 3 og 10",
      "figur": true,
      "stjerne": true,
      "helStjerne": false,
      "intro": "En propell testes på en prøvebenk i verkstedet. Navet kan regnes som en massiv sylinder med masse 60 kg og radius 0.25 m. Propellen har fire blader. Hvert blad har masse 20 kg og kan regnes som en tynn stav med lengde 0.70 m som går radielt fra 0.25 m til 0.95 m fra aksen.",
      "introHtml": "En propell testes på en prøvebenk i verkstedet. Navet kan regnes som en massiv sylinder med masse 60 kg og radius 0.25 m. Propellen har fire blader. Hvert blad har masse 20 kg og kan regnes som en tynn stav med lengde 0.70 m som går radielt fra 0.25 m til 0.95 m fra aksen.",
      "side": 6,
-     "sideLf": 12,
+     "sideLf": 13,
      "deler": [
       {
        "bokstav": "a",
@@ -1235,135 +1273,19 @@ window.EKSAMENER = {
     },
     {
      "nr": 6,
-     "tittel": "Kranarm med hydraulisk sylinder",
-     "tema": "statikk og rotasjon",
-     "uker": [
-      6,
-      7
-     ],
-     "vekt": 16,
-     "figur": true,
-     "stjerne": true,
-     "helStjerne": false,
-     "intro": "En kranarm om bord er 3.0 m lang, har masse 200 kg og kan regnes som en jevn stav. Armen er hengslet i A i den venstre enden og holdes vannrett av en hydraulisk sylinder som skyver loddrett oppover på armen 0.50 m fra A. Ytterst på armen er det boltet fast en gripeklo med masse 600 kg, som kan regnes som en punktmasse.",
-     "introHtml": "En kranarm om bord er 3.0 m lang, har masse 200 kg og kan regnes som en jevn stav. Armen er hengslet i A i den venstre enden og holdes vannrett av en hydraulisk sylinder som skyver loddrett oppover på armen 0.50 m fra A. Ytterst på armen er det boltet fast en gripeklo med masse 600 kg, som kan regnes som en punktmasse.",
-     "side": 7,
-     "sideLf": 13,
-     "deler": [
-      {
-       "bokstav": "a",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Hvor stor kraft må sylinderen skyve med for å holde armen i ro?",
-       "html": "Hvor stor kraft må sylinderen skyve med for å holde armen i ro?",
-       "fasit": "41.2 kN",
-       "fasitHtml": "41.2 kN"
-      },
-      {
-       "bokstav": "b",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Hvor stor er kraften fra hengslet i A på armen, og hvilken retning har den?",
-       "html": "Hvor stor er kraften fra hengslet i A på armen, og hvilken retning har den?",
-       "fasit": "33.4 kN nedover",
-       "fasitHtml": "33.4 kN nedover"
-      },
-      {
-       "bokstav": "c",
-       "stjerne": false,
-       "for": "En hydraulikkslange ryker, og sylinderen mister kraften momentant.",
-       "forHtml": "En hydraulikkslange ryker, og sylinderen mister kraften momentant.",
-       "tekst": "Finn treghetsmomentet til armen med gripekloen om A, og vinkelakselerasjonen i det første øyeblikket. Hvor stor er akselerasjonen til gripekloen? Kommenter svaret.",
-       "html": "Finn treghetsmomentet til armen med gripekloen om A, og vinkelakselerasjonen i det første øyeblikket. Hvor stor er akselerasjonen til gripekloen? Kommenter svaret.",
-       "fasit": "6000 kg m², 3.43 rad/s², 10.3 m/s²",
-       "fasitHtml": "6000 kg m<sup>2</sup>, 3.43 rad/s<sup>2</sup>, 10.3 m/s<sup>2</sup>"
-      },
-      {
-       "bokstav": "d",
-       "stjerne": true,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Bruk energibevaring til å finne vinkelfarten til armen og farten til gripekloen når armen har rotert 30° nedover.",
-       "html": "Bruk energibevaring til å finne vinkelfarten til armen og farten til gripekloen når armen har rotert 30° nedover.",
-       "fasit": "1.85 rad/s, 5.56 m/s",
-       "fasitHtml": "1.85 rad/s, 5.56 m/s"
-      }
-     ]
-    },
-    {
-     "nr": 7,
-     "tittel": "Ballasttanken",
-     "tema": "trykk og strømning",
-     "uker": [
-      5
-     ],
-     "vekt": 12,
-     "figur": false,
-     "stjerne": true,
-     "helStjerne": false,
-     "intro": "En ballasttank har vannrett bunn med mål 4.0 m × 3.0 m og loddrette vegger. Tanken er luftet til friluft og inneholder sjøvann (1030 kg/m³) til en høyde på 2.5 m. Lufttrykket er 101.3 kPa.",
-     "introHtml": "En ballasttank har vannrett bunn med mål 4.0 m × 3.0 m og loddrette vegger. Tanken er luftet til friluft og inneholder sjøvann (1030 kg/m<sup>3</sup>) til en høyde på 2.5 m. Lufttrykket er 101.3 kPa.",
-     "side": 8,
-     "sideLf": 13,
-     "deler": [
-      {
-       "bokstav": "a",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Hvor stor masse har ballastvannet?",
-       "html": "Hvor stor masse har ballastvannet?",
-       "fasit": "30.9 tonn",
-       "fasitHtml": "30.9 tonn"
-      },
-      {
-       "bokstav": "b",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Finn trykket i bunnen av tanken. Hvor stor kraft virker på bunnen fra vannet (overtrykket)? Sammenlign med tyngden til vannet.",
-       "html": "Finn trykket i bunnen av tanken. Hvor stor kraft virker på bunnen fra vannet (overtrykket)? Sammenlign med tyngden til vannet.",
-       "fasit": "126.6 kPa, 303 kN",
-       "fasitHtml": "126.6 kPa, 303 kN"
-      },
-      {
-       "bokstav": "c",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "I bunnen er det en sirkulær mannhullsluke med diameter 0.50 m. Hvor stor kraft virker på luka fra vannet?",
-       "html": "I bunnen er det en sirkulær mannhullsluke med diameter 0.50 m. Hvor stor kraft virker på luka fra vannet?",
-       "fasit": "4.96 kN",
-       "fasitHtml": "4.96 kN"
-      },
-      {
-       "bokstav": "d",
-       "stjerne": true,
-       "for": "",
-       "forHtml": "",
-       "tekst": "I bunnen åpnes en ventil med diameter 8.0 cm, og vannet renner fritt ut. Finn utstrømningsfarten og volumstrømmen i det første øyeblikket. Hvor lang tid ville det tatt å tømme tanken hvis volumstrømmen holdt seg konstant? Vil det i virkeligheten ta lengre eller kortere tid? Begrunn svaret.",
-       "html": "I bunnen åpnes en ventil med diameter 8.0 cm, og vannet renner fritt ut. Finn utstrømningsfarten og volumstrømmen i det første øyeblikket. Hvor lang tid ville det tatt å tømme tanken hvis volumstrømmen holdt seg konstant? Vil det i virkeligheten ta lengre eller kortere tid? Begrunn svaret.",
-       "fasit": "7.00 m/s, 35.2 L/s, ca. 14 min, lengre",
-       "fasitHtml": "7.00 m/s, 35.2 L/s, ca. 14 min, lengre"
-      }
-     ]
-    },
-    {
-     "nr": 8,
      "tittel": "Lastebommen",
-     "tema": "statikk med vinkel",
+     "tema": "statikk",
      "uker": [
       7
      ],
      "vekt": 10,
+     "kilde": "uke 7, oppg. 9 og 11",
      "figur": true,
      "stjerne": true,
      "helStjerne": false,
      "intro": "En lastebom er 4.0 m lang, har masse 150 kg med tyngdepunktet på midten, og er hengslet til masta i A. Bommen holdes vannrett av en vaier fra tuppen av bommen til masta. Vaieren danner vinkelen 30° med bommen. En last med masse 500 kg henger i tuppen.",
      "introHtml": "En lastebom er 4.0 m lang, har masse 150 kg med tyngdepunktet på midten, og er hengslet til masta i A. Bommen holdes vannrett av en vaier fra tuppen av bommen til masta. Vaieren danner vinkelen 30° med bommen. En last med masse 500 kg henger i tuppen.",
-     "side": 9,
+     "side": 7,
      "sideLf": 14,
      "deler": [
       {
@@ -1397,6 +1319,115 @@ window.EKSAMENER = {
        "fasitHtml": "690 kg"
       }
      ]
+    },
+    {
+     "nr": 7,
+     "tittel": "Venturimåler i kjølevannet",
+     "tema": "strømning",
+     "uker": [
+      5
+     ],
+     "vekt": 10,
+     "kilde": "uke 5, oppg. 13",
+     "figur": true,
+     "stjerne": true,
+     "helStjerne": false,
+     "intro": "Kjølevannet (sjøvann, 1030 kg/m³) til hovedmotoren går gjennom et rør med indre diameter 100 mm. For å måle volumstrømmen er det satt inn en venturimåler der røret smalner av til diameter 50 mm. Røret ligger vannrett.",
+     "introHtml": "Kjølevannet (sjøvann, 1030 kg/m<sup>3</sup>) til hovedmotoren går gjennom et rør med indre diameter 100 mm. For å måle volumstrømmen er det satt inn en venturimåler der røret smalner av til diameter 50 mm. Røret ligger vannrett.",
+     "side": 8,
+     "sideLf": 14,
+     "deler": [
+      {
+       "bokstav": "a",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Volumstrømmen er 18 L/s. Finn strømningsfarten i det vide røret og i innsnevringen.",
+       "html": "Volumstrømmen er 18 L/s. Finn strømningsfarten i det vide røret og i innsnevringen.",
+       "fasit": "2.29 m/s, 9.17 m/s",
+       "fasitHtml": "2.29 m/s, 9.17 m/s"
+      },
+      {
+       "bokstav": "b",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Hvor stor er trykkforskjellen p₁ − p₂?",
+       "html": "Hvor stor er trykkforskjellen p<sub>1</sub> − p<sub>2</sub>?",
+       "fasit": "40.6 kPa",
+       "fasitHtml": "40.6 kPa"
+      },
+      {
+       "bokstav": "c",
+       "stjerne": true,
+       "for": "",
+       "forHtml": "",
+       "tekst": "En annen dag viser venturimåleren en trykkforskjell på 25 kPa. Hvor stor er volumstrømmen da? Oppgi svaret i L/s.",
+       "html": "En annen dag viser venturimåleren en trykkforskjell på 25 kPa. Hvor stor er volumstrømmen da? Oppgi svaret i L/s.",
+       "fasit": "14.1 L/s",
+       "fasitHtml": "14.1 L/s"
+      }
+     ]
+    },
+    {
+     "nr": 8,
+     "tittel": "Helikopterløft",
+     "tema": "Newtons lover",
+     "uker": [
+      2,
+      3
+     ],
+     "vekt": 14,
+     "kilde": "uke 3, oppg. 9 og 1",
+     "figur": true,
+     "stjerne": true,
+     "helStjerne": false,
+     "intro": "Et redningshelikopter skal heise en skadet person opp fra dekket på et fartøy. Personen har masse 80 kg og ligger i en redningskurv med masse 60 kg. Kurven henger i en vaier under helikopteret. Se bort fra massen til vaieren.",
+     "introHtml": "Et redningshelikopter skal heise en skadet person opp fra dekket på et fartøy. Personen har masse 80 kg og ligger i en redningskurv med masse 60 kg. Kurven henger i en vaier under helikopteret. Se bort fra massen til vaieren.",
+     "side": 9,
+     "sideLf": 15,
+     "deler": [
+      {
+       "bokstav": "a",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Til å begynne med stiger kurven rett opp med en akselerasjon på 0.80 m/s². Hvor stor er kraften i vaieren?",
+       "html": "Til å begynne med stiger kurven rett opp med en akselerasjon på 0.80 m/s<sup>2</sup>. Hvor stor er kraften i vaieren?",
+       "fasit": "1.49 kN",
+       "fasitHtml": "1.49 kN"
+      },
+      {
+       "bokstav": "b",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Hvilke krefter virker på personen i kurven under akselerasjonen? Hvor store er de? Forklar hvorfor personen føler seg tyngre enn vanlig.",
+       "html": "Hvilke krefter virker på personen i kurven under akselerasjonen? Hvor store er de? Forklar hvorfor personen føler seg tyngre enn vanlig.",
+       "fasit": "G = 785 N, N = 849 N",
+       "fasitHtml": "G = 785 N, N = 849 N"
+      },
+      {
+       "bokstav": "c",
+       "stjerne": true,
+       "for": "Senere flyr helikopteret vannrett med kurven hengende under seg. På et tidspunkt har helikopteret og kurven en akselerasjon på 1.5 m/s² framover, og vaieren danner en vinkel på 12° med loddlinjen.",
+       "forHtml": "Senere flyr helikopteret vannrett med kurven hengende under seg. På et tidspunkt har helikopteret og kurven en akselerasjon på 1.5 m/s<sup>2</sup> framover, og vaieren danner en vinkel på 12° med loddlinjen.",
+       "tekst": "Tegn kreftene som virker på kurven med personen. Regn ut kraften i vaieren og luftmotstanden på kurven.",
+       "html": "Tegn kreftene som virker på kurven med personen. Regn ut kraften i vaieren og luftmotstanden på kurven.",
+       "fasit": "S = 1.40 kN, L = 82 N",
+       "fasitHtml": "S = 1.40 kN, L = 82 N"
+      },
+      {
+       "bokstav": "d",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Vinsjen i helikopteret tåler en kraft på 2.5 kN. Hvor stor kan akselerasjonen rett oppover høyst være?",
+       "html": "Vinsjen i helikopteret tåler en kraft på 2.5 kN. Hvor stor kan akselerasjonen rett oppover høyst være?",
+       "fasit": "8.0 m/s²",
+       "fasitHtml": "8.0 m/s<sup>2</sup>"
+      }
+     ]
     }
    ]
   },
@@ -1405,8 +1436,10 @@ window.EKSAMENER = {
    "pdf": "Proveeksamen_4.pdf",
    "pdfLf": "Proveeksamen_4_med_losningsforslag.pdf",
    "sider": 9,
-   "siderLf": 14,
+   "siderLf": 15,
    "lfStartSide": 10,
+   "fokusKort": "Eksamen 2025, ny runde",
+   "fokus": "Nye varianter av oppgave 1–7 på eksamen høst 2025 (oppgave 5 sammen med uke 6, oppg. 15), pluss en rotasjonsoppgave fra uke 6.",
    "oppgaver": [
     {
      "nr": 1,
@@ -1418,6 +1451,7 @@ window.EKSAMENER = {
       5
      ],
      "vekt": 16,
+     "kilde": "eksamen 2025, oppgave 1",
      "figur": true,
      "stjerne": true,
      "helStjerne": false,
@@ -1470,78 +1504,310 @@ window.EKSAMENER = {
     },
     {
      "nr": 2,
-     "tittel": "Flytebrygga",
-     "tema": "oppdrift",
+     "tittel": "Merkebøye ved innseilingen",
+     "tema": "oppdrift og trykk",
      "uker": [
       2,
       5
      ],
      "vekt": 12,
+     "kilde": "eksamen 2025, oppgave 2 og uke 5, oppg. 8",
      "figur": true,
      "stjerne": true,
      "helStjerne": false,
-     "intro": "En flytebrygge i en småbåthavn er en rettvinklet kasse med lengde 6.0 m, bredde 2.5 m og høyde 0.60 m. Når brygga er tom, stikker den 0.20 m dypt i sjøvannet (1030 kg/m³).",
-     "introHtml": "En flytebrygge i en småbåthavn er en rettvinklet kasse med lengde 6.0 m, bredde 2.5 m og høyde 0.60 m. Når brygga er tom, stikker den 0.20 m dypt i sjøvannet (1030 kg/m<sup>3</sup>).",
+     "intro": "En merkebøye ved innseilingen til havna har form som en loddrett sylinder med diameter 1.2 m og høyde 2.0 m. Massen til bøyen er 600 kg. Bøyen er festet til et lodd på bunnen med en kjetting. Massetettheten til sjøvannet er 1030 kg/m³, og lufttrykket er 101.3 kPa. Se bort fra massen og oppdriften til kjettingen.",
+     "introHtml": "En merkebøye ved innseilingen til havna har form som en loddrett sylinder med diameter 1.2 m og høyde 2.0 m. Massen til bøyen er 600 kg. Bøyen er festet til et lodd på bunnen med en kjetting. Massetettheten til sjøvannet er 1030 kg/m<sup>3</sup>, og lufttrykket er 101.3 kPa. Se bort fra massen og oppdriften til kjettingen.",
      "side": 3,
-     "sideLf": 10,
+     "sideLf": 11,
      "deler": [
       {
        "bokstav": "a",
        "stjerne": false,
        "for": "",
        "forHtml": "",
-       "tekst": "Hvor stor masse har brygga?",
-       "html": "Hvor stor masse har brygga?",
-       "fasit": "3090 kg",
-       "fasitHtml": "3090 kg"
+       "tekst": "Ved lavvann er kjettingen slakk. Hvor dypt stikker bøyen da i vannet?",
+       "html": "Ved lavvann er kjettingen slakk. Hvor dypt stikker bøyen da i vannet?",
+       "fasit": "0.515 m",
+       "fasitHtml": "0.515 m"
       },
       {
        "bokstav": "b",
        "stjerne": false,
        "for": "",
        "forHtml": "",
-       "tekst": "Hva er den midlere massetettheten til brygga?",
-       "html": "Hva er den midlere massetettheten til brygga?",
-       "fasit": "343 kg/m³",
-       "fasitHtml": "343 kg/m<sup>3</sup>"
+       "tekst": "Hvor stort er trykket mot bunnen av bøyen ved lavvann? Oppgi både absolutt trykk og overtrykk.",
+       "html": "Hvor stort er trykket mot bunnen av bøyen ved lavvann? Oppgi både absolutt trykk og overtrykk.",
+       "fasit": "106.5 kPa (overtrykk 5.20 kPa)",
+       "fasitHtml": "106.5 kPa (overtrykk 5.20 kPa)"
+      },
+      {
+       "bokstav": "c",
+       "stjerne": false,
+       "for": "Ved høyvann er kjettingen for kort, og bøyen blir trukket ned slik at den stikker 1.10 m dypt.",
+       "forHtml": "Ved høyvann er kjettingen for kort, og bøyen blir trukket ned slik at den stikker 1.10 m dypt.",
+       "tekst": "Hvor stor er kraften i kjettingen ved høyvann? (Anta at kjettingen står loddrett.)",
+       "html": "Hvor stor er kraften i kjettingen ved høyvann? (Anta at kjettingen står loddrett.)",
+       "fasit": "6.68 kN",
+       "fasitHtml": "6.68 kN"
+      },
+      {
+       "bokstav": "d",
+       "stjerne": true,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Kjettingen ryker ved høyvann. Hva er akselerasjonen til bøyen i det første øyeblikket? Se bort fra vannmotstanden. Kommenter svaret.",
+       "html": "Kjettingen ryker ved høyvann. Hva er akselerasjonen til bøyen i det første øyeblikket? Se bort fra vannmotstanden. Kommenter svaret.",
+       "fasit": "11.1 m/s² oppover",
+       "fasitHtml": "11.1 m/s<sup>2</sup> oppover"
+      }
+     ]
+    },
+    {
+     "nr": 3,
+     "tittel": "Kranarm med hydraulisk sylinder",
+     "tema": "statikk og rotasjon",
+     "uker": [
+      6,
+      7
+     ],
+     "vekt": 16,
+     "kilde": "eksamen 2025, oppgave 3",
+     "figur": true,
+     "stjerne": true,
+     "helStjerne": false,
+     "intro": "En kranarm om bord er 3.0 m lang, har masse 200 kg og kan regnes som en jevn stav. Armen er hengslet i A i den venstre enden og holdes vannrett av en hydraulisk sylinder som skyver loddrett oppover på armen 0.50 m fra A. Ytterst på armen er det boltet fast en gripeklo med masse 600 kg, som kan regnes som en punktmasse.",
+     "introHtml": "En kranarm om bord er 3.0 m lang, har masse 200 kg og kan regnes som en jevn stav. Armen er hengslet i A i den venstre enden og holdes vannrett av en hydraulisk sylinder som skyver loddrett oppover på armen 0.50 m fra A. Ytterst på armen er det boltet fast en gripeklo med masse 600 kg, som kan regnes som en punktmasse.",
+     "side": 4,
+     "sideLf": 11,
+     "deler": [
+      {
+       "bokstav": "a",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Hvor stor kraft må sylinderen skyve med for å holde armen i ro?",
+       "html": "Hvor stor kraft må sylinderen skyve med for å holde armen i ro?",
+       "fasit": "41.2 kN",
+       "fasitHtml": "41.2 kN"
+      },
+      {
+       "bokstav": "b",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Hvor stor er kraften fra hengslet i A på armen, og hvilken retning har den?",
+       "html": "Hvor stor er kraften fra hengslet i A på armen, og hvilken retning har den?",
+       "fasit": "33.4 kN nedover",
+       "fasitHtml": "33.4 kN nedover"
+      },
+      {
+       "bokstav": "c",
+       "stjerne": false,
+       "for": "En hydraulikkslange ryker, og sylinderen mister kraften momentant.",
+       "forHtml": "En hydraulikkslange ryker, og sylinderen mister kraften momentant.",
+       "tekst": "Finn treghetsmomentet til armen med gripekloen om A, og vinkelakselerasjonen i det første øyeblikket. Hvor stor er akselerasjonen til gripekloen? Kommenter svaret.",
+       "html": "Finn treghetsmomentet til armen med gripekloen om A, og vinkelakselerasjonen i det første øyeblikket. Hvor stor er akselerasjonen til gripekloen? Kommenter svaret.",
+       "fasit": "6000 kg m², 3.43 rad/s², 10.3 m/s²",
+       "fasitHtml": "6000 kg m<sup>2</sup>, 3.43 rad/s<sup>2</sup>, 10.3 m/s<sup>2</sup>"
+      },
+      {
+       "bokstav": "d",
+       "stjerne": true,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Bruk energibevaring til å finne vinkelfarten til armen og farten til gripekloen når armen har rotert 30° nedover.",
+       "html": "Bruk energibevaring til å finne vinkelfarten til armen og farten til gripekloen når armen har rotert 30° nedover.",
+       "fasit": "1.85 rad/s, 5.56 m/s",
+       "fasitHtml": "1.85 rad/s, 5.56 m/s"
+      }
+     ]
+    },
+    {
+     "nr": 4,
+     "tittel": "Container på slippen",
+     "tema": "skråplan, friksjon og vinsj",
+     "uker": [
+      3,
+      4,
+      6
+     ],
+     "vekt": 14,
+     "kilde": "eksamen 2025, oppgave 4 og uke 6, oppg. 17 d–f",
+     "figur": true,
+     "stjerne": true,
+     "helStjerne": false,
+     "intro": "En container med masse 800 kg skal dras opp en slipp av tre som heller 18°. En vinsj på toppen drar i en vaier som er parallell med slippen. Den statiske friksjonskoeffisienten mellom containeren og slippen er 0.90, og den kinetiske er 0.60.",
+     "introHtml": "En container med masse 800 kg skal dras opp en slipp av tre som heller 18°. En vinsj på toppen drar i en vaier som er parallell med slippen. Den statiske friksjonskoeffisienten mellom containeren og slippen er 0.90, og den kinetiske er 0.60.",
+     "side": 5,
+     "sideLf": 12,
+     "deler": [
+      {
+       "bokstav": "a",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Containeren står i ro nederst på slippen. Hvor stor kraft må vinsjen dra med for at den akkurat skal begynne å gli oppover?",
+       "html": "Containeren står i ro nederst på slippen. Hvor stor kraft må vinsjen dra med for at den akkurat skal begynne å gli oppover?",
+       "fasit": "9.14 kN",
+       "fasitHtml": "9.14 kN"
+      },
+      {
+       "bokstav": "b",
+       "stjerne": false,
+       "for": "Når containeren har kommet i bevegelse, dras den med konstant akselerasjon fra (nesten) ro. Den løftes 8.0 m i høyden på 30 s.",
+       "forHtml": "Når containeren har kommet i bevegelse, dras den med konstant akselerasjon fra (nesten) ro. Den løftes 8.0 m i høyden på 30 s.",
+       "tekst": "Hvor lang er strekningen langs slippen, og hvor stor er akselerasjonen? Hvor stor er kraften i vaieren?",
+       "html": "Hvor lang er strekningen langs slippen, og hvor stor er akselerasjonen? Hvor stor er kraften i vaieren?",
+       "fasit": "25.9 m, 0.0575 m/s², 6.95 kN",
+       "fasitHtml": "25.9 m, 0.0575 m/s<sup>2</sup>, 6.95 kN"
       },
       {
        "bokstav": "c",
        "stjerne": false,
        "for": "",
        "forHtml": "",
-       "tekst": "Av sikkerhetshensyn skal dypgangen ikke være mer enn 0.50 m. Hvor mange personer med masse 80 kg kan stå på brygga samtidig?",
-       "html": "Av sikkerhetshensyn skal dypgangen ikke være mer enn 0.50 m. Hvor mange personer med masse 80 kg kan stå på brygga samtidig?",
-       "fasit": "57 personer",
-       "fasitHtml": "57 personer"
+       "tekst": "Hvor mye øker den potensielle energien til containeren, og hvor mye arbeid gjør friksjonen?",
+       "html": "Hvor mye øker den potensielle energien til containeren, og hvor mye arbeid gjør friksjonen?",
+       "fasit": "62.8 kJ, 116 kJ",
+       "fasitHtml": "62.8 kJ, 116 kJ"
       },
       {
        "bokstav": "d",
        "stjerne": true,
-       "for": "Ved stormflo blir brygga trukket ned av fire loddrette kjettinger som fester den til bunnen. Dypgangen blir da 0.45 m.",
-       "forHtml": "Ved stormflo blir brygga trukket ned av fire loddrette kjettinger som fester den til bunnen. Dypgangen blir da 0.45 m.",
-       "tekst": "Hvor stor er kraften i hver kjetting? Anta at kjettingene deler lasten likt.",
-       "html": "Hvor stor er kraften i hver kjetting? Anta at kjettingene deler lasten likt.",
-       "fasit": "9.47 kN",
-       "fasitHtml": "9.47 kN"
+       "for": "Neste gang skal containeren dras opp med konstant fart, uten akselerasjon. Den skal fremdeles løftes 8.0 m i høyden på 30 s. Vinsjtrommelen som vaieren kveiles opp på, har diameter 30 cm.",
+       "forHtml": "Neste gang skal containeren dras opp med konstant fart, uten akselerasjon. Den skal fremdeles løftes 8.0 m i høyden på 30 s. Vinsjtrommelen som vaieren kveiles opp på, har diameter 30 cm.",
+       "tekst": "Hvilken fart skal containeren dras med, og hvor mange omdreininger per minutt går vinsjtrommelen? Hvor stort dreiemoment virker på trommelen fra vaieren?",
+       "html": "Hvilken fart skal containeren dras med, og hvor mange omdreininger per minutt går vinsjtrommelen? Hvor stort dreiemoment virker på trommelen fra vaieren?",
+       "fasit": "0.863 m/s, 55 omdr./min, 1.04 kN m",
+       "fasitHtml": "0.863 m/s, 55 omdr./min, 1.04 kN m"
       }
      ]
     },
     {
-     "nr": 3,
+     "nr": 5,
+     "tittel": "Fartøyet snur",
+     "tema": "rotasjon og Bernoulli",
+     "uker": [
+      5,
+      6
+     ],
+     "vekt": 10,
+     "kilde": "uke 6, oppg. 15 og eksamen 2025, oppgave 5",
+     "figur": true,
+     "stjerne": true,
+     "helStjerne": false,
+     "intro": "Et stort fartøy endrer kursen med 90° i løpet av 15 s. Med hensyn til denne rotasjonen har fartøyet et treghetsmoment på 1.5·10⁸ kg m². Roret sitter 55 m fra rotasjonsaksen. Anta at rotasjonen starter fra ro, og at vinkelfarten øker jevnt. Se bort fra vannmotstanden mot rotasjonen. Massetettheten til sjøvann er 1030 kg/m³.",
+     "introHtml": "Et stort fartøy endrer kursen med 90° i løpet av 15 s. Med hensyn til denne rotasjonen har fartøyet et treghetsmoment på 1.5·10<sup>8</sup> kg m<sup>2</sup>. Roret sitter 55 m fra rotasjonsaksen. Anta at rotasjonen starter fra ro, og at vinkelfarten øker jevnt. Se bort fra vannmotstanden mot rotasjonen. Massetettheten til sjøvann er 1030 kg/m<sup>3</sup>.",
+     "side": 6,
+     "sideLf": 13,
+     "deler": [
+      {
+       "bokstav": "a",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Hvor stor vinkelakselerasjon trengs? Hvor stort dreiemoment og hvor stor resulterende kraft må det da være ved roret?",
+       "html": "Hvor stor vinkelakselerasjon trengs? Hvor stort dreiemoment og hvor stor resulterende kraft må det da være ved roret?",
+       "fasit": "0.0140 rad/s², 2.09·10⁶ N m, 38.1 kN",
+       "fasitHtml": "0.0140 rad/s<sup>2</sup>, 2.09·10<sup>6</sup> N m, 38.1 kN"
+      },
+      {
+       "bokstav": "b",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Anta at kraften på roret er 40 kN og at roret har et areal på 4.0 m². Hvor stor er trykkforskjellen mellom de to sidene av roret? På hvilken side er trykket størst? Lag en skisse.",
+       "html": "Anta at kraften på roret er 40 kN og at roret har et areal på 4.0 m<sup>2</sup>. Hvor stor er trykkforskjellen mellom de to sidene av roret? På hvilken side er trykket størst? Lag en skisse.",
+       "fasit": "10 kPa, størst på den langsomme siden",
+       "fasitHtml": "10 kPa, størst på den langsomme siden"
+      },
+      {
+       "bokstav": "c",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "I en annen manøver er trykkforskjellen over roret 80 kPa. Vannet på den ene siden av roret har farten 9.0 m/s langs roret, og det er den siden der trykket er størst. Hva er farten på den andre siden?",
+       "html": "I en annen manøver er trykkforskjellen over roret 80 kPa. Vannet på den ene siden av roret har farten 9.0 m/s langs roret, og det er den siden der trykket er størst. Hva er farten på den andre siden?",
+       "fasit": "15.4 m/s",
+       "fasitHtml": "15.4 m/s"
+      },
+      {
+       "bokstav": "d",
+       "stjerne": true,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Fartøyet går med 12 knop (1 knop = 0.514 m/s). På den ene siden av roret er strømningsfarten tilnærmet lik farten til fartøyet. Hvor mange prosent større må strømningsfarten på den andre siden være for å gi trykkforskjellen fra b)?",
+       "html": "Fartøyet går med 12 knop (1 knop = 0.514 m/s). På den ene siden av roret er strømningsfarten tilnærmet lik farten til fartøyet. Hvor mange prosent større må strømningsfarten på den andre siden være for å gi trykkforskjellen fra b)?",
+       "fasit": "23 %",
+       "fasitHtml": "23 %"
+      }
+     ]
+    },
+    {
+     "nr": 6,
+     "tittel": "Bjelke med utkraging",
+     "tema": "statikk",
+     "uker": [
+      7
+     ],
+     "vekt": 8,
+     "kilde": "eksamen 2025, oppgave 6 og uke 7, oppg. 3",
+     "figur": true,
+     "stjerne": true,
+     "helStjerne": false,
+     "intro": "En bjelke er 6.0 m lang og hviler på to lagre: A ligger 1.0 m fra den venstre enden og B 1.0 m fra den høyre enden. Bjelken er belastet som vist på figuren.",
+     "introHtml": "En bjelke er 6.0 m lang og hviler på to lagre: A ligger 1.0 m fra den venstre enden og B 1.0 m fra den høyre enden. Bjelken er belastet som vist på figuren.",
+     "side": 7,
+     "sideLf": 14,
+     "deler": [
+      {
+       "bokstav": "a",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Se bort fra tyngden til bjelken. Finn kreftene fra lagrene A og B.",
+       "html": "Se bort fra tyngden til bjelken. Finn kreftene fra lagrene A og B.",
+       "fasit": "F_A = 8.5 kN, F_B = 11.5 kN",
+       "fasitHtml": "F<sub>A</sub> = 8.5 kN, F<sub>B</sub> = 11.5 kN"
+      },
+      {
+       "bokstav": "b",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Bjelken har tyngde 3.0 kN med tyngdepunktet på midten. Finn kreftene fra lagrene nå.",
+       "html": "Bjelken har tyngde 3.0 kN med tyngdepunktet på midten. Finn kreftene fra lagrene nå.",
+       "fasit": "F_A = 10 kN, F_B = 13 kN",
+       "fasitHtml": "F<sub>A</sub> = 10 kN, F<sub>B</sub> = 13 kN"
+      },
+      {
+       "bokstav": "c",
+       "stjerne": true,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Lasten i den høyre enden økes. Hvor stor kan den bli før bjelken begynner å løfte seg fra lageret i A? Ta med tyngden til bjelken.",
+       "html": "Lasten i den høyre enden økes. Hvor stor kan den bli før bjelken begynner å løfte seg fra lageret i A? Ta med tyngden til bjelken.",
+       "fasit": "46 kN",
+       "fasitHtml": "46 kN"
+      }
+     ]
+    },
+    {
+     "nr": 7,
      "tittel": "Bunkring",
      "tema": "strømning og trykk",
      "uker": [
       5
      ],
      "vekt": 10,
+     "kilde": "eksamen 2025, oppgave 7",
      "figur": false,
      "stjerne": false,
      "helStjerne": false,
      "intro": "Et skip bunkrer diesel med massetetthet 850 kg/m³. Dieselen pumpes gjennom en slange med indre diameter 10 cm, og volumstrømmen er 60 m³/h. Lufttrykket er 101.3 kPa.",
      "introHtml": "Et skip bunkrer diesel med massetetthet 850 kg/m<sup>3</sup>. Dieselen pumpes gjennom en slange med indre diameter 10 cm, og volumstrømmen er 60 m<sup>3</sup>/h. Lufttrykket er 101.3 kPa.",
-     "side": 4,
-     "sideLf": 11,
+     "side": 8,
+     "sideLf": 14,
      "deler": [
       {
        "bokstav": "a",
@@ -1586,79 +1852,21 @@ window.EKSAMENER = {
      ]
     },
     {
-     "nr": 4,
-     "tittel": "Container på slippen",
-     "tema": "skråplan, friksjon og energi",
-     "uker": [
-      3,
-      4
-     ],
-     "vekt": 16,
-     "figur": true,
-     "stjerne": true,
-     "helStjerne": false,
-     "intro": "En container med masse 800 kg skal dras opp en slipp av tre som heller 18°. En vinsj på toppen drar i en vaier som er parallell med slippen. Den statiske friksjonskoeffisienten mellom containeren og slippen er 0.90, og den kinetiske er 0.60.",
-     "introHtml": "En container med masse 800 kg skal dras opp en slipp av tre som heller 18°. En vinsj på toppen drar i en vaier som er parallell med slippen. Den statiske friksjonskoeffisienten mellom containeren og slippen er 0.90, og den kinetiske er 0.60.",
-     "side": 5,
-     "sideLf": 11,
-     "deler": [
-      {
-       "bokstav": "a",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Containeren står i ro nederst på slippen. Hvor stor kraft må vinsjen dra med for at den akkurat skal begynne å gli oppover?",
-       "html": "Containeren står i ro nederst på slippen. Hvor stor kraft må vinsjen dra med for at den akkurat skal begynne å gli oppover?",
-       "fasit": "9.14 kN",
-       "fasitHtml": "9.14 kN"
-      },
-      {
-       "bokstav": "b",
-       "stjerne": false,
-       "for": "Når containeren har kommet i bevegelse, dras den med konstant akselerasjon fra (nesten) ro. Den løftes 8.0 m i høyden på 30 s.",
-       "forHtml": "Når containeren har kommet i bevegelse, dras den med konstant akselerasjon fra (nesten) ro. Den løftes 8.0 m i høyden på 30 s.",
-       "tekst": "Hvor lang er strekningen langs slippen, og hvor stor er akselerasjonen? Hvor stor er kraften i vaieren?",
-       "html": "Hvor lang er strekningen langs slippen, og hvor stor er akselerasjonen? Hvor stor er kraften i vaieren?",
-       "fasit": "25.9 m, 0.0575 m/s², 6.95 kN",
-       "fasitHtml": "25.9 m, 0.0575 m/s<sup>2</sup>, 6.95 kN"
-      },
-      {
-       "bokstav": "c",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Hvor mye øker den potensielle energien til containeren, og hvor mye arbeid gjør friksjonen?",
-       "html": "Hvor mye øker den potensielle energien til containeren, og hvor mye arbeid gjør friksjonen?",
-       "fasit": "62.8 kJ, 116 kJ",
-       "fasitHtml": "62.8 kJ, 116 kJ"
-      },
-      {
-       "bokstav": "d",
-       "stjerne": true,
-       "for": "",
-       "forHtml": "",
-       "tekst": "En annen vinsj kan dra med høyst 7.0 kN. Vis at den ikke klarer å sette containeren i bevegelse fra ro, men at den klarer å holde den i bevegelse når den først glir. Hvor stor akselerasjon kan den da gi containeren?",
-       "html": "En annen vinsj kan dra med høyst 7.0 kN. Vis at den ikke klarer å sette containeren i bevegelse fra ro, men at den klarer å holde den i bevegelse når den først glir. Hvor stor akselerasjon kan den da gi containeren?",
-       "fasit": "0.12 m/s²",
-       "fasitHtml": "0.12 m/s<sup>2</sup>"
-      }
-     ]
-    },
-    {
-     "nr": 5,
+     "nr": 8,
      "tittel": "Svingbar davit",
      "tema": "rotasjon",
      "uker": [
       6
      ],
      "vekt": 14,
+     "kilde": "uke 6, oppg. 2 og 10",
      "figur": true,
      "stjerne": true,
      "helStjerne": false,
      "intro": "En livbåt med masse 2.0 tonn henger i tuppen av en svingbar davit. Davitarmen er 3.5 m lang og har masse 300 kg. Armen svinger i et vannrett plan om en loddrett aksel i den ene enden og kan regnes som en jevn stav. Livbåten kan regnes som en punktmasse i tuppen av armen. Se bort fra friksjon og fra at båten svinger i vaieren.",
      "introHtml": "En livbåt med masse 2.0 tonn henger i tuppen av en svingbar davit. Davitarmen er 3.5 m lang og har masse 300 kg. Armen svinger i et vannrett plan om en loddrett aksel i den ene enden og kan regnes som en jevn stav. Livbåten kan regnes som en punktmasse i tuppen av armen. Se bort fra friksjon og fra at båten svinger i vaieren.",
-     "side": 6,
-     "sideLf": 12,
+     "side": 9,
+     "sideLf": 15,
      "deler": [
       {
        "bokstav": "a",
@@ -1701,171 +1909,6 @@ window.EKSAMENER = {
        "fasitHtml": "16.8 kN m"
       }
      ]
-    },
-    {
-     "nr": 6,
-     "tittel": "Landgangen",
-     "tema": "statikk",
-     "uker": [
-      7
-     ],
-     "vekt": 14,
-     "figur": true,
-     "stjerne": true,
-     "helStjerne": false,
-     "intro": "En landgang mellom skipet og kaia er 6.0 m lang og har masse 120 kg med tyngdepunktet på midten. Den hviler på en støtte A på skipet og en støtte B på kaia, i hver sin ende. Støttene gir bare loddrette krefter. En person med masse 90 kg går over landgangen.",
-     "introHtml": "En landgang mellom skipet og kaia er 6.0 m lang og har masse 120 kg med tyngdepunktet på midten. Den hviler på en støtte A på skipet og en støtte B på kaia, i hver sin ende. Støttene gir bare loddrette krefter. En person med masse 90 kg går over landgangen.",
-     "side": 7,
-     "sideLf": 12,
-     "deler": [
-      {
-       "bokstav": "a",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Personen står 2.0 m fra A. Hvor store krefter virker fra støttene A og B?",
-       "html": "Personen står 2.0 m fra A. Hvor store krefter virker fra støttene A og B?",
-       "fasit": "F_A = 1177 N, F_B = 883 N",
-       "fasitHtml": "F<sub>A</sub> = 1177 N, F<sub>B</sub> = 883 N"
-      },
-      {
-       "bokstav": "b",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Hvor står personen når kraften i B er størst? Hvor stor er kraften i B da?",
-       "html": "Hvor står personen når kraften i B er størst? Hvor stor er kraften i B da?",
-       "fasit": "ved B, 1.47 kN",
-       "fasitHtml": "ved B, 1.47 kN"
-      },
-      {
-       "bokstav": "c",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Støtten A tåler en kraft på høyst 1.5 kN. Hvor stor masse kan en person ha som står 1.0 m fra A?",
-       "html": "Støtten A tåler en kraft på høyst 1.5 kN. Hvor stor masse kan en person ha som står 1.0 m fra A?",
-       "fasit": "111 kg",
-       "fasitHtml": "111 kg"
-      },
-      {
-       "bokstav": "d",
-       "stjerne": true,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Ved lavvann heller landgangen 20°, med A høyest. Personen står igjen 2.0 m fra A, målt langs landgangen. Hvor store blir kreftene i A og B nå? Forklar.",
-       "html": "Ved lavvann heller landgangen 20°, med A høyest. Personen står igjen 2.0 m fra A, målt langs landgangen. Hvor store blir kreftene i A og B nå? Forklar.",
-       "fasit": "som i a)",
-       "fasitHtml": "som i a)"
-      }
-     ]
-    },
-    {
-     "nr": 7,
-     "tittel": "Fartsloggen",
-     "tema": "Bernoulli og kinematikk",
-     "uker": [
-      1,
-      5
-     ],
-     "vekt": 10,
-     "figur": false,
-     "stjerne": true,
-     "helStjerne": false,
-     "intro": "Fartsloggen på et fartøy er et pitotrør som måler differansen mellom trykket i en åpning som peker forover (der vannet stopper opp) og det statiske trykket i vannet. Da er Δp = ½ρv², der v er farten gjennom vannet. Massetettheten til sjøvann er 1030 kg/m³, og 1 knop = 0.514 m/s.",
-     "introHtml": "Fartsloggen på et fartøy er et pitotrør som måler differansen mellom trykket i en åpning som peker forover (der vannet stopper opp) og det statiske trykket i vannet. Da er Δp = ½ρv<sup>2</sup>, der v er farten gjennom vannet. Massetettheten til sjøvann er 1030 kg/m<sup>3</sup>, og 1 knop = 0.514 m/s.",
-     "side": 8,
-     "sideLf": 13,
-     "deler": [
-      {
-       "bokstav": "a",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Loggen viser en trykkforskjell på 4.5 kPa. Hvor stor er farten i m/s og i knop?",
-       "html": "Loggen viser en trykkforskjell på 4.5 kPa. Hvor stor er farten i m/s og i knop?",
-       "fasit": "2.96 m/s = 5.75 knop",
-       "fasitHtml": "2.96 m/s = 5.75 knop"
-      },
-      {
-       "bokstav": "b",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Fartøyet akselererer jevnt fra denne farten til 14 knop på 3.0 min. Finn akselerasjonen og hvor langt fartøyet går mens det akselererer.",
-       "html": "Fartøyet akselererer jevnt fra denne farten til 14 knop på 3.0 min. Finn akselerasjonen og hvor langt fartøyet går mens det akselererer.",
-       "fasit": "0.0236 m/s², 914 m",
-       "fasitHtml": "0.0236 m/s<sup>2</sup>, 914 m"
-      },
-      {
-       "bokstav": "c",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Hvor stor trykkforskjell måler loggen ved 14 knop?",
-       "html": "Hvor stor trykkforskjell måler loggen ved 14 knop?",
-       "fasit": "26.7 kPa",
-       "fasitHtml": "26.7 kPa"
-      },
-      {
-       "bokstav": "d",
-       "stjerne": true,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Loggen måler farten gjennom vannet. Fartøyet holder 14 knop gjennom vannet rett mot en strøm på 1.5 knop. Hvor lang tid bruker det på 10 nautiske mil over grunnen?",
-       "html": "Loggen måler farten gjennom vannet. Fartøyet holder 14 knop gjennom vannet rett mot en strøm på 1.5 knop. Hvor lang tid bruker det på 10 nautiske mil over grunnen?",
-       "fasit": "48 min",
-       "fasitHtml": "48 min"
-      }
-     ]
-    },
-    {
-     "nr": 8,
-     "tittel": "Bjelke med utkraging",
-     "tema": "statikk",
-     "uker": [
-      7
-     ],
-     "vekt": 8,
-     "figur": true,
-     "stjerne": true,
-     "helStjerne": false,
-     "intro": "En bjelke er 6.0 m lang og hviler på to lagre: A ligger 1.0 m fra den venstre enden og B 1.0 m fra den høyre enden. Bjelken er belastet som vist på figuren.",
-     "introHtml": "En bjelke er 6.0 m lang og hviler på to lagre: A ligger 1.0 m fra den venstre enden og B 1.0 m fra den høyre enden. Bjelken er belastet som vist på figuren.",
-     "side": 9,
-     "sideLf": 13,
-     "deler": [
-      {
-       "bokstav": "a",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Se bort fra tyngden til bjelken. Finn kreftene fra lagrene A og B.",
-       "html": "Se bort fra tyngden til bjelken. Finn kreftene fra lagrene A og B.",
-       "fasit": "F_A = 8.5 kN, F_B = 11.5 kN",
-       "fasitHtml": "F<sub>A</sub> = 8.5 kN, F<sub>B</sub> = 11.5 kN"
-      },
-      {
-       "bokstav": "b",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Bjelken har tyngde 3.0 kN med tyngdepunktet på midten. Finn kreftene fra lagrene nå.",
-       "html": "Bjelken har tyngde 3.0 kN med tyngdepunktet på midten. Finn kreftene fra lagrene nå.",
-       "fasit": "F_A = 10 kN, F_B = 13 kN",
-       "fasitHtml": "F<sub>A</sub> = 10 kN, F<sub>B</sub> = 13 kN"
-      },
-      {
-       "bokstav": "c",
-       "stjerne": true,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Lasten i den høyre enden økes. Hvor stor kan den bli før bjelken begynner å løfte seg fra lageret i A? Ta med tyngden til bjelken.",
-       "html": "Lasten i den høyre enden økes. Hvor stor kan den bli før bjelken begynner å løfte seg fra lageret i A? Ta med tyngden til bjelken.",
-       "fasit": "46 kN",
-       "fasitHtml": "46 kN"
-      }
-     ]
     }
    ]
   },
@@ -1874,26 +1917,136 @@ window.EKSAMENER = {
    "pdf": "Proveeksamen_5.pdf",
    "pdfLf": "Proveeksamen_5_med_losningsforslag.pdf",
    "sider": 9,
-   "siderLf": 14,
+   "siderLf": 15,
    "lfStartSide": 10,
+   "fokusKort": "Eksamen 2024, ny runde",
+   "fokus": "Nye varianter av oppgave 1, 2, 3, 5 og 6 på eksamen høst 2024, pluss ukeoppgaver og eksamen 2025, oppgave 6.",
    "oppgaver": [
     {
      "nr": 1,
+     "tittel": "Signalpistolen",
+     "tema": "kast",
+     "uker": [
+      1
+     ],
+     "vekt": 14,
+     "kilde": "eksamen 2024, oppgave 1 og uke 1, oppg. 7",
+     "figur": true,
+     "stjerne": true,
+     "helStjerne": false,
+     "intro": "Under en øvelse skyter styrmannen en lysgranat loddrett oppover med signalpistolen fra brovingen, 15 m over havflaten. Startfarten er 40 m/s. Lysgranaten har ingen egen drivkraft. Se bort fra luftmotstand.",
+     "introHtml": "Under en øvelse skyter styrmannen en lysgranat loddrett oppover med signalpistolen fra brovingen, 15 m over havflaten. Startfarten er 40 m/s. Lysgranaten har ingen egen drivkraft. Se bort fra luftmotstand.",
+     "side": 2,
+     "sideLf": 10,
+     "deler": [
+      {
+       "bokstav": "a",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Hvor lenge stiger lysgranaten før den snur, og hvor høyt over havflaten kommer den?",
+       "html": "Hvor lenge stiger lysgranaten før den snur, og hvor høyt over havflaten kommer den?",
+       "fasit": "4.08 s, 96.5 m over havet",
+       "fasitHtml": "4.08 s, 96.5 m over havet"
+      },
+      {
+       "bokstav": "b",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Hvor lang tid tar det før lysgranaten er tilbake i høyde med brovingen? Hvor stor fart har den da?",
+       "html": "Hvor lang tid tar det før lysgranaten er tilbake i høyde med brovingen? Hvor stor fart har den da?",
+       "fasit": "8.15 s, 40 m/s",
+       "fasitHtml": "8.15 s, 40 m/s"
+      },
+      {
+       "bokstav": "c",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Lysgranaten faller videre ned i sjøen. Hvor lang tid bruker den på de siste 15 m ned til vannflaten?",
+       "html": "Lysgranaten faller videre ned i sjøen. Hvor lang tid bruker den på de siste 15 m ned til vannflaten?",
+       "fasit": "0.359 s",
+       "fasitHtml": "0.359 s"
+      },
+      {
+       "bokstav": "d",
+       "stjerne": true,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Et annet skudd fra det samme stedet treffer vannet 11.0 s etter at det ble skutt rett opp. Hvor stor var startfarten da?",
+       "html": "Et annet skudd fra det samme stedet treffer vannet 11.0 s etter at det ble skutt rett opp. Hvor stor var startfarten da?",
+       "fasit": "52.6 m/s",
+       "fasitHtml": "52.6 m/s"
+      }
+     ]
+    },
+    {
+     "nr": 2,
+     "tittel": "Kjølevann opp til dekk",
+     "tema": "Bernoulli",
+     "uker": [
+      5
+     ],
+     "vekt": 10,
+     "kilde": "eksamen 2024, oppgave 2 og uke 5, oppg. 12–13",
+     "figur": true,
+     "stjerne": true,
+     "helStjerne": false,
+     "intro": "En pumpe sender 30 L/s sjøvann (1030 kg/m³) opp gjennom et rør. Nederst har røret indre diameter 12 cm, og der er overtrykket 150 kPa. Røret smalner av til diameter 8.0 cm i et punkt som ligger 5.0 m høyere. Se bort fra friksjon i røret.",
+     "introHtml": "En pumpe sender 30 L/s sjøvann (1030 kg/m<sup>3</sup>) opp gjennom et rør. Nederst har røret indre diameter 12 cm, og der er overtrykket 150 kPa. Røret smalner av til diameter 8.0 cm i et punkt som ligger 5.0 m høyere. Se bort fra friksjon i røret.",
+     "side": 3,
+     "sideLf": 11,
+     "deler": [
+      {
+       "bokstav": "a",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Hvor stor er strømningsfarten nederst og i det smale røret?",
+       "html": "Hvor stor er strømningsfarten nederst og i det smale røret?",
+       "fasit": "2.65 m/s, 5.97 m/s",
+       "fasitHtml": "2.65 m/s, 5.97 m/s"
+      },
+      {
+       "bokstav": "b",
+       "stjerne": false,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Hvor stort er overtrykket i det smale røret?",
+       "html": "Hvor stort er overtrykket i det smale røret?",
+       "fasit": "84.8 kPa",
+       "fasitHtml": "84.8 kPa"
+      },
+      {
+       "bokstav": "c",
+       "stjerne": true,
+       "for": "",
+       "forHtml": "",
+       "tekst": "Hvor høyt over det nederste punktet kunne det smale røret ha ligget før overtrykket der ble null?",
+       "html": "Hvor høyt over det nederste punktet kunne det smale røret ha ligget før overtrykket der ble null?",
+       "fasit": "13.4 m",
+       "fasitHtml": "13.4 m"
+      }
+     ]
+    },
+    {
+     "nr": 3,
      "tittel": "Løftesekk til ankeret",
-     "tema": "trykk, oppdrift og Newtons 2. lov",
+     "tema": "trykk og oppdrift",
      "uker": [
       2,
-      3,
       5
      ],
      "vekt": 14,
+     "kilde": "eksamen 2024, oppgave 3 og uke 5, oppg. 17",
      "figur": true,
      "stjerne": true,
      "helStjerne": false,
      "intro": "Et anker av stål med masse 300 kg ligger på 25 m dyp. Massetettheten til stål er 7800 kg/m³ og til sjøvann 1030 kg/m³. Lufttrykket er 101.3 kPa.",
      "introHtml": "Et anker av stål med masse 300 kg ligger på 25 m dyp. Massetettheten til stål er 7800 kg/m<sup>3</sup> og til sjøvann 1030 kg/m<sup>3</sup>. Lufttrykket er 101.3 kPa.",
-     "side": 2,
-     "sideLf": 10,
+     "side": 4,
+     "sideLf": 11,
      "deler": [
       {
        "bokstav": "a",
@@ -1938,128 +2091,22 @@ window.EKSAMENER = {
      ]
     },
     {
-     "nr": 2,
-     "tittel": "Pongtongen",
-     "tema": "oppdrift, trykk og arbeid",
-     "uker": [
-      4,
-      5
-     ],
-     "vekt": 14,
-     "figur": false,
-     "stjerne": true,
-     "helStjerne": false,
-     "intro": "En pongtong av stål er en lukket, rettvinklet kasse med grunnflate 4.0 m × 2.0 m. Massen er 2.4 tonn. Pongtongen flyter i sjøvann (1030 kg/m³).",
-     "introHtml": "En pongtong av stål er en lukket, rettvinklet kasse med grunnflate 4.0 m × 2.0 m. Massen er 2.4 tonn. Pongtongen flyter i sjøvann (1030 kg/m<sup>3</sup>).",
-     "side": 3,
-     "sideLf": 10,
-     "deler": [
-      {
-       "bokstav": "a",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Hvor stor er dypgangen til pongtongen?",
-       "html": "Hvor stor er dypgangen til pongtongen?",
-       "fasit": "0.291 m",
-       "fasitHtml": "0.291 m"
-      },
-      {
-       "bokstav": "b",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Finn overtrykket mot bunnen av pongtongen. Vis at kraften fra overtrykket på bunnen er like stor som tyngden til pongtongen.",
-       "html": "Finn overtrykket mot bunnen av pongtongen. Vis at kraften fra overtrykket på bunnen er like stor som tyngden til pongtongen.",
-       "fasit": "2.94 kPa, 23.5 kN = mg",
-       "fasitHtml": "2.94 kPa, 23.5 kN = mg"
-      },
-      {
-       "bokstav": "c",
-       "stjerne": false,
-       "for": "En kran skal løfte pongtongen opp av vannet. Den løfter sakte med en loddrett kraft.",
-       "forHtml": "En kran skal løfte pongtongen opp av vannet. Den løfter sakte med en loddrett kraft.",
-       "tekst": "Hvor stor er kraften fra kranen når dypgangen er redusert til 0.10 m?",
-       "html": "Hvor stor er kraften fra kranen når dypgangen er redusert til 0.10 m?",
-       "fasit": "15.5 kN",
-       "fasitHtml": "15.5 kN"
-      },
-      {
-       "bokstav": "d",
-       "stjerne": true,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Hvor stort arbeid gjør kranen fra pongtongen flyter fritt til bunnen akkurat er over vannflaten? Hvor stort er det totale arbeidet hvis pongtongen deretter løftes 2.0 m videre opp? Se bort fra endringen i vannstanden og fra vannmotstand.",
-       "html": "Hvor stort arbeid gjør kranen fra pongtongen flyter fritt til bunnen akkurat er over vannflaten? Hvor stort er det totale arbeidet hvis pongtongen deretter løftes 2.0 m videre opp? Se bort fra endringen i vannstanden og fra vannmotstand.",
-       "fasit": "3.43 kJ, totalt 50.5 kJ",
-       "fasitHtml": "3.43 kJ, totalt 50.5 kJ"
-      }
-     ]
-    },
-    {
-     "nr": 3,
-     "tittel": "Kjølevann opp til dekk",
-     "tema": "Bernoulli",
-     "uker": [
-      5
-     ],
-     "vekt": 10,
-     "figur": true,
-     "stjerne": true,
-     "helStjerne": false,
-     "intro": "En pumpe sender 30 L/s sjøvann (1030 kg/m³) opp gjennom et rør. Nederst har røret indre diameter 12 cm, og der er overtrykket 150 kPa. Røret smalner av til diameter 8.0 cm i et punkt som ligger 5.0 m høyere. Se bort fra friksjon i røret.",
-     "introHtml": "En pumpe sender 30 L/s sjøvann (1030 kg/m<sup>3</sup>) opp gjennom et rør. Nederst har røret indre diameter 12 cm, og der er overtrykket 150 kPa. Røret smalner av til diameter 8.0 cm i et punkt som ligger 5.0 m høyere. Se bort fra friksjon i røret.",
-     "side": 4,
-     "sideLf": 11,
-     "deler": [
-      {
-       "bokstav": "a",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Hvor stor er strømningsfarten nederst og i det smale røret?",
-       "html": "Hvor stor er strømningsfarten nederst og i det smale røret?",
-       "fasit": "2.65 m/s, 5.97 m/s",
-       "fasitHtml": "2.65 m/s, 5.97 m/s"
-      },
-      {
-       "bokstav": "b",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Hvor stort er overtrykket i det smale røret?",
-       "html": "Hvor stort er overtrykket i det smale røret?",
-       "fasit": "84.8 kPa",
-       "fasitHtml": "84.8 kPa"
-      },
-      {
-       "bokstav": "c",
-       "stjerne": true,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Hvor høyt over det nederste punktet kunne det smale røret ha ligget før overtrykket der ble null?",
-       "html": "Hvor høyt over det nederste punktet kunne det smale røret ha ligget før overtrykket der ble null?",
-       "fasit": "13.4 m",
-       "fasitHtml": "13.4 m"
-      }
-     ]
-    },
-    {
      "nr": 4,
      "tittel": "Kasse opp rampa",
-     "tema": "krefter med vinkel, friksjon og arbeid",
+     "tema": "krefter, friksjon og arbeid",
      "uker": [
       3,
       4
      ],
      "vekt": 14,
+     "kilde": "uke 3, oppg. 8 og uke 4, oppg. 3",
      "figur": true,
      "stjerne": true,
      "helStjerne": false,
      "intro": "En kasse med masse 200 kg skal dras opp en rampe som heller 15°. Den kinetiske friksjonskoeffisienten mellom kassen og rampa er 0.40. Kassen dras med et tau som danner vinkelen 25° med rampa, og den beveger seg med konstant fart.",
      "introHtml": "En kasse med masse 200 kg skal dras opp en rampe som heller 15°. Den kinetiske friksjonskoeffisienten mellom kassen og rampa er 0.40. Kassen dras med et tau som danner vinkelen 25° med rampa, og den beveger seg med konstant fart.",
      "side": 5,
-     "sideLf": 11,
+     "sideLf": 12,
      "deler": [
       {
        "bokstav": "a",
@@ -2105,77 +2152,78 @@ window.EKSAMENER = {
     },
     {
      "nr": 5,
-     "tittel": "Kabeltrommel på rampa",
-     "tema": "rulling",
+     "tittel": "Vanntett dør",
+     "tema": "rotasjon",
      "uker": [
-      4,
       6
      ],
-     "vekt": 16,
+     "vekt": 14,
+     "kilde": "eksamen 2024, oppgave 5 og uke 6, oppg. 5 og 12",
      "figur": true,
      "stjerne": true,
      "helStjerne": false,
-     "intro": "En full kabeltrommel kan regnes som en massiv sylinder med masse 500 kg og radius 0.60 m. Den skal rulles fra kaia ned på en lekter langs en rampe som er 20 m lang. Rampa går 4.0 m ned i høyden. Trommelen starter fra ro og ruller uten å gli. Se bort fra rullemotstand og luftmotstand.",
-     "introHtml": "En full kabeltrommel kan regnes som en massiv sylinder med masse 500 kg og radius 0.60 m. Den skal rulles fra kaia ned på en lekter langs en rampe som er 20 m lang. Rampa går 4.0 m ned i høyden. Trommelen starter fra ro og ruller uten å gli. Se bort fra rullemotstand og luftmotstand.",
+     "intro": "En vanntett dør er en stålplate med høyde 1.0 m, bredde 0.80 m og tykkelse 15 mm. Massetettheten til stål er 7800 kg/m³. Døra er hengslet langs den ene loddrette kanten og åpnes av en hydraulisk motor. Døra kan regnes som en tynn plate. Treghetsmomentet om hengslene blir da som for en stav om den ene enden, I = ⅓Mb², der b er bredden. Se bort fra friksjon i hengslene.",
+     "introHtml": "En vanntett dør er en stålplate med høyde 1.0 m, bredde 0.80 m og tykkelse 15 mm. Massetettheten til stål er 7800 kg/m<sup>3</sup>. Døra er hengslet langs den ene loddrette kanten og åpnes av en hydraulisk motor. Døra kan regnes som en tynn plate. Treghetsmomentet om hengslene blir da som for en stav om den ene enden, I = ⅓Mb<sup>2</sup>, der b er bredden. Se bort fra friksjon i hengslene.",
      "side": 6,
-     "sideLf": 12,
+     "sideLf": 13,
      "deler": [
       {
        "bokstav": "a",
        "stjerne": false,
        "for": "",
        "forHtml": "",
-       "tekst": "Hvor stor er den totale kinetiske energien til trommelen nederst på rampa? Vis at farten da er v = √(4/3gh), og regn ut farten.",
-       "html": "Hvor stor er den totale kinetiske energien til trommelen nederst på rampa? Vis at farten da er v = √(4/3gh), og regn ut farten.",
-       "fasit": "19.6 kJ, 7.23 m/s",
-       "fasitHtml": "19.6 kJ, 7.23 m/s"
+       "tekst": "Finn massen til døra, og vis at treghetsmomentet om hengslene er omtrent 20 kg m².",
+       "html": "Finn massen til døra, og vis at treghetsmomentet om hengslene er omtrent 20 kg m<sup>2</sup>.",
+       "fasit": "93.6 kg, 20.0 kg m²",
+       "fasitHtml": "93.6 kg, 20.0 kg m<sup>2</sup>"
       },
       {
        "bokstav": "b",
        "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Hvor stor er vinkelfarten nederst? Hvor stor del av den kinetiske energien er rotasjonsenergi?",
-       "html": "Hvor stor er vinkelfarten nederst? Hvor stor del av den kinetiske energien er rotasjonsenergi?",
-       "fasit": "12.1 rad/s, 1/3",
-       "fasitHtml": "12.1 rad/s, 1/3"
+       "for": "Døra åpnes fra ro, og motoren gir den en konstant vinkelakselerasjon slik at den er åpnet 90° etter 2.0 s.",
+       "forHtml": "Døra åpnes fra ro, og motoren gir den en konstant vinkelakselerasjon slik at den er åpnet 90° etter 2.0 s.",
+       "tekst": "Finn vinkelakselerasjonen og vinkelfarten etter 2.0 s.",
+       "html": "Finn vinkelakselerasjonen og vinkelfarten etter 2.0 s.",
+       "fasit": "0.785 rad/s², 1.57 rad/s",
+       "fasitHtml": "0.785 rad/s<sup>2</sup>, 1.57 rad/s"
       },
       {
        "bokstav": "c",
        "stjerne": false,
        "for": "",
        "forHtml": "",
-       "tekst": "En tom kabeltrommel har nesten all massen ytterst og kan regnes som en tynn ring, I = MR². Hvor stor fart får den nederst på rampa? Hvilken av de to trommelene kommer først ned hvis de slippes samtidig?",
-       "html": "En tom kabeltrommel har nesten all massen ytterst og kan regnes som en tynn ring, I = MR<sup>2</sup>. Hvor stor fart får den nederst på rampa? Hvilken av de to trommelene kommer først ned hvis de slippes samtidig?",
-       "fasit": "6.26 m/s, den fulle",
-       "fasitHtml": "6.26 m/s, den fulle"
+       "tekst": "Hvor stort dreiemoment gir motoren? Hvor stor kraft svarer det til hvis kraften virker vinkelrett på døra i ytterkanten? Hvor stor er rotasjonsenergien til døra etter 2.0 s?",
+       "html": "Hvor stort dreiemoment gir motoren? Hvor stor kraft svarer det til hvis kraften virker vinkelrett på døra i ytterkanten? Hvor stor er rotasjonsenergien til døra etter 2.0 s?",
+       "fasit": "15.7 N m, 19.6 N, 24.6 J",
+       "fasitHtml": "15.7 N m, 19.6 N, 24.6 J"
       },
       {
        "bokstav": "d",
        "stjerne": true,
        "for": "",
        "forHtml": "",
-       "tekst": "Akselerasjonen er konstant. Hvor lang tid bruker den fulle trommelen ned rampa?",
-       "html": "Akselerasjonen er konstant. Hvor lang tid bruker den fulle trommelen ned rampa?",
-       "fasit": "5.53 s",
-       "fasitHtml": "5.53 s"
+       "tekst": "Når døra er åpnet 90°, tar en hydraulisk demper over og bremser døra jevnt til ro over ytterligere 10°. Hvor stort dreiemoment må demperen gi?",
+       "html": "Når døra er åpnet 90°, tar en hydraulisk demper over og bremser døra jevnt til ro over ytterligere 10°. Hvor stort dreiemoment må demperen gi?",
+       "fasit": "141 N m",
+       "fasitHtml": "141 N m"
       }
      ]
     },
     {
      "nr": 6,
-     "tittel": "Skap på dekk",
-     "tema": "statikk, velting og glidning",
+     "tittel": "Jolla dras opp",
+     "tema": "statikk og friksjon",
      "uker": [
       3,
       7
      ],
-     "vekt": 14,
+     "vekt": 12,
+     "kilde": "eksamen 2024, oppgave 6",
      "figur": true,
      "stjerne": true,
      "helStjerne": false,
-     "intro": "Et skap står på et vannrett dekk. Skapet er 0.60 m dypt og 2.0 m høyt, og det har masse 120 kg med tyngdepunktet i midten. Den statiske friksjonskoeffisienten mellom skapet og dekket er 0.40. En matros skyver vannrett på skapet for å flytte det.",
-     "introHtml": "Et skap står på et vannrett dekk. Skapet er 0.60 m dypt og 2.0 m høyt, og det har masse 120 kg med tyngdepunktet i midten. Den statiske friksjonskoeffisienten mellom skapet og dekket er 0.40. En matros skyver vannrett på skapet for å flytte det.",
+     "intro": "En jolle med masse 90 kg skal bæres opp fra fjæra. To personer holder i hvert sitt håndtak, A i baugen og B i akterenden. Avstanden mellom håndtakene er 3.6 m, og tyngdepunktet til jolla ligger 1.4 m fra A, som vist i figuren.",
+     "introHtml": "En jolle med masse 90 kg skal bæres opp fra fjæra. To personer holder i hvert sitt håndtak, A i baugen og B i akterenden. Avstanden mellom håndtakene er 3.6 m, og tyngdepunktet til jolla ligger 1.4 m fra A, som vist i figuren.",
      "side": 7,
      "sideLf": 13,
      "deler": [
@@ -2184,59 +2232,51 @@ window.EKSAMENER = {
        "stjerne": false,
        "for": "",
        "forHtml": "",
-       "tekst": "Hvor stor kraft må matrosen skyve med for at skapet skal begynne å gli?",
-       "html": "Hvor stor kraft må matrosen skyve med for at skapet skal begynne å gli?",
-       "fasit": "471 N",
-       "fasitHtml": "471 N"
+       "tekst": "Jolla bæres vannrett. Hvor stor kraft må A løfte med, og hvor stor kraft må B løfte med?",
+       "html": "Jolla bæres vannrett. Hvor stor kraft må A løfte med, og hvor stor kraft må B løfte med?",
+       "fasit": "F_A = 540 N, F_B = 343 N",
+       "fasitHtml": "F<sub>A</sub> = 540 N, F<sub>B</sub> = 343 N"
       },
       {
        "bokstav": "b",
        "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Hvor høyt over dekket kan matrosen høyst skyve for at skapet skal gli og ikke velte?",
-       "html": "Hvor høyt over dekket kan matrosen høyst skyve for at skapet skal gli og ikke velte?",
-       "fasit": "0.75 m",
-       "fasitHtml": "0.75 m"
+       "for": "Person B må hjelpe til med noe annet. Person A løfter alene baugen slik at håndtaket i A er 1.0 m over bakken, mens akterenden hviler på bakken. Bakken er glatt der jolla treffer den. A står i ro og løfter bare loddrett.",
+       "forHtml": "Person B må hjelpe til med noe annet. Person A løfter alene baugen slik at håndtaket i A er 1.0 m over bakken, mens akterenden hviler på bakken. Bakken er glatt der jolla treffer den. A står i ro og løfter bare loddrett.",
+       "tekst": "Hvor stor kraft må A løfte med, og hvor stor kraft virker fra bakken på jolla? Lag en skisse som viser hvor og i hvilken retning kreftene virker.",
+       "html": "Hvor stor kraft må A løfte med, og hvor stor kraft virker fra bakken på jolla? Lag en skisse som viser hvor og i hvilken retning kreftene virker.",
+       "fasit": "540 N og 343 N (som i a)",
+       "fasitHtml": "540 N og 343 N (som i a)"
       },
       {
        "bokstav": "c",
-       "stjerne": false,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Matrosen skyver i høyden 1.5 m. Hvor stor kraft skal til før skapet begynner å velte? Vil skapet gli eller velte først?",
-       "html": "Matrosen skyver i høyden 1.5 m. Hvor stor kraft skal til før skapet begynner å velte? Vil skapet gli eller velte først?",
-       "fasit": "235 N, velter",
-       "fasitHtml": "235 N, velter"
-      },
-      {
-       "bokstav": "d",
        "stjerne": true,
-       "for": "",
-       "forHtml": "",
-       "tekst": "Skapet står løst på dekket når skipet krenger. Ved hvilken krengevinkel vil skapet begynne å velte, og ved hvilken vil det begynne å gli? Hva skjer først?",
-       "html": "Skapet står løst på dekket når skipet krenger. Ved hvilken krengevinkel vil skapet begynne å velte, og ved hvilken vil det begynne å gli? Hva skjer først?",
-       "fasit": "velter ved 16.7°, glir ved 21.8°",
-       "fasitHtml": "velter ved 16.7°, glir ved 21.8°"
+       "for": "Nå drar A jolla etter seg med konstant fart. Hendene holder håndtaket i samme høyde som før, 1.0 m over bakken. Den kinetiske friksjonskoeffisienten mellom jolla og bakken er 0.45. Situasjonen kan behandles som i figuren under, der Fₓ og F_y er kraftandelene fra hendene, N er normalkraften og R er friksjonskraften fra bakken.",
+       "forHtml": "Nå drar A jolla etter seg med konstant fart. Hendene holder håndtaket i samme høyde som før, 1.0 m over bakken. Den kinetiske friksjonskoeffisienten mellom jolla og bakken er 0.45. Situasjonen kan behandles som i figuren under, der F<sub>x</sub> og F<sub>y</sub> er kraftandelene fra hendene, N er normalkraften og R er friksjonskraften fra bakken.",
+       "tekst": "Finn de fire kraftandelene Fₓ, F_y, N og R.",
+       "html": "Finn de fire kraftandelene F<sub>x</sub>, F<sub>y</sub>, N og R.",
+       "fasit": "N = 304 N, R = Fₓ = 137 N, F_y = 579 N",
+       "fasitHtml": "N = 304 N, R = F<sub>x</sub> = 137 N, F<sub>y</sub> = 579 N"
       }
      ]
     },
     {
      "nr": 7,
      "tittel": "Fritt fall-livbåt",
-     "tema": "kinematikk og energi",
+     "tema": "fall, energi og kraft",
      "uker": [
       1,
+      2,
       4
      ],
-     "vekt": 10,
+     "vekt": 12,
+     "kilde": "uke 1, oppg. 6, uke 2, oppg. 2 og uke 4, oppg. 9",
      "figur": false,
      "stjerne": true,
      "helStjerne": false,
      "intro": "En fritt fall-livbåt med masse 4.5 tonn slippes fra en rampe slik at den faller 20 m ned til vannflaten. Se bort fra luftmotstanden og fra friksjon på rampa, og regn som om båten faller rett ned fra ro.",
      "introHtml": "En fritt fall-livbåt med masse 4.5 tonn slippes fra en rampe slik at den faller 20 m ned til vannflaten. Se bort fra luftmotstanden og fra friksjon på rampa, og regn som om båten faller rett ned fra ro.",
      "side": 8,
-     "sideLf": 13,
+     "sideLf": 14,
      "deler": [
       {
        "bokstav": "a",
@@ -2277,14 +2317,15 @@ window.EKSAMENER = {
      "uker": [
       7
      ],
-     "vekt": 8,
+     "vekt": 10,
+     "kilde": "eksamen 2025, oppgave 6 og uke 7, oppg. 1",
      "figur": true,
      "stjerne": true,
      "helStjerne": false,
      "intro": "En stålbjelke er 8.0 m lang og ligger på to støtter, A i den venstre enden og B 5.0 m fra A. En last på 30 kN virker 3.0 m fra A, og en last på 8.0 kN virker i den høyre enden. En mobilkran holder i bjelken 7.0 m fra A med en loddrett kraft på 10 kN oppover. Se bort fra tyngden til bjelken.",
      "introHtml": "En stålbjelke er 8.0 m lang og ligger på to støtter, A i den venstre enden og B 5.0 m fra A. En last på 30 kN virker 3.0 m fra A, og en last på 8.0 kN virker i den høyre enden. En mobilkran holder i bjelken 7.0 m fra A med en loddrett kraft på 10 kN oppover. Se bort fra tyngden til bjelken.",
      "side": 9,
-     "sideLf": 14,
+     "sideLf": 15,
      "deler": [
       {
        "bokstav": "a",

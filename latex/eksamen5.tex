@@ -5,14 +5,63 @@
 \begin{document}
 
 \forside{%
-1 & Løftesekk til ankeret (trykk, oppdrift og Newtons 2.\ lov) & uke 2, 3, 5 & 14\,\%\\
-2 & Pongtongen (oppdrift, trykk og arbeid) & uke 4, 5 & 14\,\%\\
-3 & Kjølevann opp til dekk (Bernoulli) & uke 5 & 10\,\%\\
-4 & Kasse opp rampa (krefter med vinkel, friksjon og arbeid) & uke 3, 4 & 14\,\%\\
-5 & Kabeltrommel på rampa (rulling) & uke 4, 6 & 16\,\%\\
-6 & Skap på dekk (statikk, velting og glidning) & uke 3, 7 & 14\,\%\\
-7 & Fritt fall-livbåt (kinematikk og energi) & uke 1, 4 & 10\,\%\\
-8 & Bjelke ved kaikanten (statikk) & uke 7 & 8\,\%\\}
+1 & Signalgranat fra brovingen (kast) & uke 1 & 14\,\% & eksamen 2024, oppgave 1 og uke 1, oppg. 7\\
+2 & Kjølevann opp til dekk (Bernoulli) & uke 5 & 10\,\% & eksamen 2024, oppgave 2 og uke 5, oppg. 12--13\\
+3 & Løftesekk til ankeret (trykk og oppdrift) & uke 2, 5 & 14\,\% & eksamen 2024, oppgave 3 og uke 5, oppg. 17\\
+4 & Kasse opp rampa (krefter, friksjon og arbeid) & uke 3, 4 & 14\,\% & uke 3, oppg. 8 og uke 4, oppg. 3\\
+5 & Vanntett dør (rotasjon) & uke 6 & 14\,\% & eksamen 2024, oppgave 5 og uke 6, oppg. 5 og 12\\
+6 & Jolla dras opp (statikk og friksjon) & uke 3, 7 & 12\,\% & eksamen 2024, oppgave 6\\
+7 & Fritt fall-livbåt (fall, energi og kraft) & uke 1, 2, 4 & 12\,\% & uke 1, oppg. 6, uke 2, oppg. 2 og uke 4, oppg. 9\\
+8 & Bjelke ved kaikanten (statikk) & uke 7 & 10\,\% & eksamen 2025, oppgave 6 og uke 7, oppg. 1\\}
+
+% =====================================================================
+\oppgave{Signalpistolen}{14}
+Under en øvelse skyter styrmannen en lysgranat loddrett oppover med signalpistolen fra brovingen, $15\enh{m}$ over
+havflaten. Startfarten er $40\enh{m/s}$. Lysgranaten har ingen egen drivkraft. Se bort fra luftmotstand.
+\begin{center}
+\begin{tikzpicture}[scale=0.8,>={Stealth[length=2.5mm]}]
+  \fill[gray!25] (-3.0,-0.2) -- (0,-0.2) -- (0,3.0) -- (-3.0,3.0) -- cycle;
+  \draw[thick] (-3.0,3.0) -- (0.6,3.0); \draw[thick] (0,-0.2) -- (0,3.0);
+  \node at (-1.5,1.5) {\small skip}; \node[above] at (-1.5,3.0) {\small broving};
+  \fill[blue!12] (-3.2,-0.6) rectangle (4.0,0);
+  \draw[blue!60!black,thick,decorate,decoration={snake,amplitude=0.5mm,segment length=4mm}] (0,0) -- (4.0,0);
+  \fill[red!70!black] (0.35,3.35) circle (0.09);
+  \draw[->,thick] (0.35,3.55) -- (0.35,4.7) node[right] {$v_0 = 40\enh{m/s}$};
+  \draw[dashed] (0.8,4.4) -- (0.8,0.05);
+  \draw[|<->|] (3.0,0) -- (3.0,3.0) node[midway,right] {$15\enh{m}$};
+  \draw[dashed,gray] (0.6,3.0) -- (3.2,3.0);
+\end{tikzpicture}
+\end{center}
+\begin{deloppg}
+\item Hvor lenge stiger lysgranaten før den snur, og hvor høyt over havflaten kommer den?
+\item Hvor lang tid tar det før lysgranaten er tilbake i høyde med brovingen? Hvor stor fart har den da?
+\item Lysgranaten faller videre ned i sjøen. Hvor lang tid bruker den på de siste $15\enh{m}$ ned til vannflaten?
+\item \stj Et annet skudd fra det samme stedet treffer vannet $11.0\enh{s}$ etter at det ble skutt rett opp. Hvor stor
+var startfarten da?
+\end{deloppg}
+
+% =====================================================================
+\oppgave{Kjølevann opp til dekk}{10}
+En pumpe sender $30\enh{L/s}$ sjøvann ($1030\enh{kg/m^3}$) opp gjennom et rør. Nederst har røret indre diameter
+$12\enh{cm}$, og der er overtrykket $150\enh{kPa}$. Røret smalner av til diameter $8.0\enh{cm}$ i et punkt som ligger
+$5.0\enh{m}$ høyere. Se bort fra friksjon i røret.
+\begin{center}
+\begin{tikzpicture}[scale=0.8,>={Stealth[length=2.5mm]}]
+  \draw[thick] (-0.6,0) -- (-0.6,2.2) -- (-0.4,2.6) -- (-0.4,4.5);
+  \draw[thick] (0.6,0) -- (0.6,2.2) -- (0.4,2.6) -- (0.4,4.5);
+  \draw[->,blue!60,thick] (0,0.9) -- (0,1.9) node[right] {\small $v_1$};
+  \draw[->,blue!60,thick] (0,2.7) -- (0,3.6) node[right] {\small $v_2$};
+  \node[left] at (-0.7,0.6) {\small $12\enh{cm}$, $p_1$};
+  \node[left] at (-0.5,3.9) {\small $8.0\enh{cm}$, $p_2$};
+  \draw[dashed] (0.6,0.6) -- (2.2,0.6); \draw[dashed] (0.4,3.9) -- (2.2,3.9);
+  \draw[|<->|] (2.0,0.6) -- (2.0,3.9) node[midway,right] {$5.0\enh{m}$};
+\end{tikzpicture}
+\end{center}
+\begin{deloppg}
+\item Hvor stor er strømningsfarten nederst og i det smale røret?
+\item Hvor stort er overtrykket i det smale røret?
+\item \stj Hvor høyt over det nederste punktet kunne det smale røret ha ligget før overtrykket der ble null?
+\end{deloppg}
 
 % =====================================================================
 \oppgave{Løftesekk til ankeret}{14}
@@ -45,46 +94,6 @@ første øyeblikket? Hva skjer med akselerasjonen etter hvert som ankeret stiger
 \end{deloppg}
 
 % =====================================================================
-\oppgave{Pongtongen}{14}
-En pongtong av stål er en lukket, rettvinklet kasse med grunnflate $4.0\enh{m}\times 2.0\enh{m}$. Massen er
-$2.4$ tonn. Pongtongen flyter i sjøvann ($1030\enh{kg/m^3}$).
-\begin{deloppg}
-\item Hvor stor er dypgangen til pongtongen?
-\item Finn overtrykket mot bunnen av pongtongen. Vis at kraften fra overtrykket på bunnen er like stor som tyngden
-til pongtongen.
-\end{deloppg}
-En kran skal løfte pongtongen opp av vannet. Den løfter sakte med en loddrett kraft.
-\begin{deloppg}[resume]
-\item Hvor stor er kraften fra kranen når dypgangen er redusert til $0.10\enh{m}$?
-\item \stj Hvor stort arbeid gjør kranen fra pongtongen flyter fritt til bunnen akkurat er over vannflaten? Hvor
-stort er det totale arbeidet hvis pongtongen deretter løftes $2.0\enh{m}$ videre opp? Se bort fra endringen i
-vannstanden og fra vannmotstand.
-\end{deloppg}
-
-% =====================================================================
-\oppgave{Kjølevann opp til dekk}{10}
-En pumpe sender $30\enh{L/s}$ sjøvann ($1030\enh{kg/m^3}$) opp gjennom et rør. Nederst har røret indre diameter
-$12\enh{cm}$, og der er overtrykket $150\enh{kPa}$. Røret smalner av til diameter $8.0\enh{cm}$ i et punkt som ligger
-$5.0\enh{m}$ høyere. Se bort fra friksjon i røret.
-\begin{center}
-\begin{tikzpicture}[scale=0.8,>={Stealth[length=2.5mm]}]
-  \draw[thick] (-0.6,0) -- (-0.6,2.2) -- (-0.4,2.6) -- (-0.4,4.5);
-  \draw[thick] (0.6,0) -- (0.6,2.2) -- (0.4,2.6) -- (0.4,4.5);
-  \draw[->,blue!60,thick] (0,0.9) -- (0,1.9) node[right] {\small $v_1$};
-  \draw[->,blue!60,thick] (0,2.7) -- (0,3.6) node[right] {\small $v_2$};
-  \node[left] at (-0.7,0.6) {\small $12\enh{cm}$, $p_1$};
-  \node[left] at (-0.5,3.9) {\small $8.0\enh{cm}$, $p_2$};
-  \draw[dashed] (0.6,0.6) -- (2.2,0.6); \draw[dashed] (0.4,3.9) -- (2.2,3.9);
-  \draw[|<->|] (2.0,0.6) -- (2.0,3.9) node[midway,right] {$5.0\enh{m}$};
-\end{tikzpicture}
-\end{center}
-\begin{deloppg}
-\item Hvor stor er strømningsfarten nederst og i det smale røret?
-\item Hvor stort er overtrykket i det smale røret?
-\item \stj Hvor høyt over det nederste punktet kunne det smale røret ha ligget før overtrykket der ble null?
-\end{deloppg}
-
-% =====================================================================
 \oppgave{Kasse opp rampa}{14}
 En kasse med masse $200\enh{kg}$ skal dras opp en rampe som heller $15\degr$. Den kinetiske
 friksjonskoeffisienten mellom kassen og rampa er $0.40$. Kassen dras med et tau som danner vinkelen $25\degr$ med
@@ -112,60 +121,88 @@ Forklar hvorfor det er lettere å dra kassen når tauet peker litt oppover.
 \end{deloppg}
 
 % =====================================================================
-\oppgave{Kabeltrommel på rampa}{16}
-En full kabeltrommel kan regnes som en massiv sylinder med masse $500\enh{kg}$ og radius $0.60\enh{m}$. Den skal
-rulles fra kaia ned på en lekter langs en rampe som er $20\enh{m}$ lang. Rampa går $4.0\enh{m}$ ned i høyden.
-Trommelen starter fra ro og ruller uten å gli. Se bort fra rullemotstand og luftmotstand.
+\oppgave{Vanntett dør}{14}
+En vanntett dør er en stålplate med høyde $1.0\enh{m}$, bredde $0.80\enh{m}$ og tykkelse $15\enh{mm}$. Massetettheten
+til stål er $7800\enh{kg/m^3}$. Døra er hengslet langs den ene loddrette kanten og åpnes av en hydraulisk motor.
+Døra kan regnes som en tynn plate. Treghetsmomentet om hengslene blir da som for en stav om den ene enden,
+$I = \tfrac13 M b^2$, der $b$ er bredden. Se bort fra friksjon i hengslene.
 \begin{center}
-\begin{tikzpicture}[scale=0.8,>={Stealth[length=2.5mm]}]
-  \fill[gray!20] (0,0) -- (0,2.0) -- (8,0) -- cycle;
-  \draw[thick] (-1.0,2.0) -- (0,2.0) -- (8,0) -- (9,0);
-  \draw[thick] (0,2.0) -- (0,0) -- (8,0);
-  \draw[thick,fill=orange!40] (0.996,2.37) circle (0.6);
-  \fill (0.996,2.37) circle (1.5pt);
-  \draw[|<->|] (-0.4,0) -- (-0.4,2.0) node[midway,left] {$4.0\enh{m}$};
-  \node[above right] at (4.2,1.05) {\small $20\enh{m}$};
-  \node[above left] at (-0.2,2.0) {\small kai};
-  \node[above] at (8.6,0) {\small lekter};
+\begin{tikzpicture}[scale=0.9,>={Stealth[length=2.5mm]}]
+  \fill[pattern=north east lines,pattern color=gray] (-2.6,0) rectangle (0,0.25);
+  \fill[pattern=north east lines,pattern color=gray] (3.2,0) rectangle (4.5,0.25);
+  \draw[thick] (-2.6,0) -- (0,0); \draw[thick] (3.2,0) -- (4.5,0);
+  \fill (0,0) circle (2.5pt); \node[below] at (0,-0.05) {\small hengsel};
+  \draw[dashed] (0,0) -- (3.2,0);
+  \draw[line width=2.5pt,gray!70!black] (0,0) -- (40:3.2);
+  \draw[->] (1.3,0) arc (0:40:1.3); \node at (1.65,0.55) {\small $\theta$};
+  \draw[dashed] (0,0) -- (0,3.2);
+  \draw[->,thick] (40:3.2) -- ++(130:0.9) node[above] {\small $F$};
+  \node at (3.6,2.6) {\small sett ovenfra};
+  \node[below right] at (40:1.7) {\small $b = 0.80\enh{m}$};
 \end{tikzpicture}
 \end{center}
 \begin{deloppg}
-\item Hvor stor er den totale kinetiske energien til trommelen nederst på rampa? Vis at farten da er
-$v = \sqrt{\tfrac43 g h}$, og regn ut farten.
-\item Hvor stor er vinkelfarten nederst? Hvor stor del av den kinetiske energien er rotasjonsenergi?
-\item En tom kabeltrommel har nesten all massen ytterst og kan regnes som en tynn ring, $I = M R^2$. Hvor stor fart
-får den nederst på rampa? Hvilken av de to trommelene kommer først ned hvis de slippes samtidig?
-\item \stj Akselerasjonen er konstant. Hvor lang tid bruker den fulle trommelen ned rampa?
+\item Finn massen til døra, og vis at treghetsmomentet om hengslene er omtrent $20\enh{kg\,m^2}$.
+\end{deloppg}
+Døra åpnes fra ro, og motoren gir den en konstant vinkelakselerasjon slik at den er åpnet $90\degr$ etter $2.0\enh{s}$.
+\begin{deloppg}[resume]
+\item Finn vinkelakselerasjonen og vinkelfarten etter $2.0\enh{s}$.
+\item Hvor stort dreiemoment gir motoren? Hvor stor kraft svarer det til hvis kraften virker vinkelrett på døra
+i ytterkanten? Hvor stor er rotasjonsenergien til døra etter $2.0\enh{s}$?
+\item \stj Når døra er åpnet $90\degr$, tar en hydraulisk demper over og bremser døra jevnt til ro over ytterligere
+$10\degr$. Hvor stort dreiemoment må demperen gi?
 \end{deloppg}
 
 % =====================================================================
-\oppgave{Skap på dekk}{14}
-Et skap står på et vannrett dekk. Skapet er $0.60\enh{m}$ dypt og $2.0\enh{m}$ høyt, og det har masse $120\enh{kg}$
-med tyngdepunktet i midten. Den statiske friksjonskoeffisienten mellom skapet og dekket er $0.40$. En matros
-skyver vannrett på skapet for å flytte det.
+\oppgave{Jolla dras opp}{12}
+En jolle med masse $90\enh{kg}$ skal bæres opp fra fjæra. To personer holder i hvert sitt håndtak, A i baugen og B i
+akterenden. Avstanden mellom håndtakene er $3.6\enh{m}$, og tyngdepunktet til jolla ligger $1.4\enh{m}$ fra A, som vist i
+figuren.
 \begin{center}
 \begin{tikzpicture}[scale=1.0,>={Stealth[length=2.5mm]}]
-  \draw[thick] (-1.5,0) -- (2.5,0);
-  \fill[pattern=north east lines,pattern color=gray] (-1.5,-0.2) rectangle (2.5,0);
-  \draw[thick,fill=brown!25] (0,0) rectangle (0.6,2.0);
-  \fill (0.3,1.0) circle (1.5pt); \node[right] at (0.32,1.0) {\small T};
-  \draw[->,very thick] (-1.0,1.5) -- (0,1.5) node[pos=0,left] {\small $F$};
-  \draw[|<->|] (-0.3,0) -- (-0.3,1.5) node[midway,left] {\small $h$};
-  \draw[|<->|] (0,-0.45) -- (0.6,-0.45) node[midway,below] {\small $0.60\enh{m}$};
-  \draw[|<->|] (1.0,0) -- (1.0,2.0) node[midway,right] {\small $2.0\enh{m}$};
+  \draw[thick,fill=white!85!brown] (0,0.25) -- (5.4,0.25) -- (5.2,-0.25) .. controls (3.0,-0.45) and (1.2,-0.45) .. (0.15,-0.05) -- cycle;
+  \fill (0,0.25) circle (2pt); \fill (5.4,0.25) circle (2pt);
+  \node[above] at (0,0.3) {A}; \node[above] at (5.4,0.3) {B};
+  \draw[->,very thick] (2.1,0.1) -- (2.1,-1.0) node[below] {$G$};
+  \draw[|<->|] (0,0.9) -- (2.1,0.9) node[midway,above] {\small $1.4\enh{m}$};
+  \draw[|<->|] (2.1,0.9) -- (5.4,0.9) node[midway,above] {\small $2.2\enh{m}$};
 \end{tikzpicture}
 \end{center}
 \begin{deloppg}
-\item Hvor stor kraft må matrosen skyve med for at skapet skal begynne å gli?
-\item Hvor høyt over dekket kan matrosen høyst skyve for at skapet skal gli og ikke velte?
-\item Matrosen skyver i høyden $1.5\enh{m}$. Hvor stor kraft skal til før skapet begynner å velte? Vil skapet gli
-eller velte først?
-\item \stj Skapet står løst på dekket når skipet krenger. Ved hvilken krengevinkel vil skapet begynne å velte, og
-ved hvilken vil det begynne å gli? Hva skjer først?
+\item Jolla bæres vannrett. Hvor stor kraft må A løfte med, og hvor stor kraft må B løfte med?
+\end{deloppg}
+Person B må hjelpe til med noe annet. Person A løfter alene baugen slik at håndtaket i A er $1.0\enh{m}$ over bakken,
+mens akterenden hviler på bakken. Bakken er glatt der jolla treffer den. A står i ro og løfter bare loddrett.
+\begin{deloppg}[resume]
+\item Hvor stor kraft må A løfte med, og hvor stor kraft virker fra bakken på jolla? Lag en skisse som viser hvor og i
+hvilken retning kreftene virker.
+\end{deloppg}
+Nå drar A jolla etter seg med konstant fart. Hendene holder håndtaket i samme høyde som før, $1.0\enh{m}$ over bakken.
+Den kinetiske friksjonskoeffisienten mellom jolla og bakken er $0.45$. Situasjonen kan behandles som i figuren under,
+der $F_x$ og $F_y$ er kraftandelene fra hendene, $N$ er normalkraften og $R$ er friksjonskraften fra bakken.
+\begin{center}
+\begin{tikzpicture}[scale=1.0,>={Stealth[length=2.5mm]}]
+  \fill[pattern=north east lines] (-2.0,-0.25) rectangle (6.6,0); \draw[thick] (-2.0,0) -- (6.6,0);
+  \draw[very thick,brown!60!black] (0,1.6) -- (5.53,0);
+  \fill (0,1.6) circle (2pt); \node[right] at (0.08,1.9) {\small hender};
+  \draw[->,very thick] (0,1.6) -- (-1.1,1.6) node[left] {$F_x$};
+  \draw[->,very thick] (0,1.6) -- (0,2.6) node[above] {$F_y$};
+  \fill (2.15,0.978) circle (2pt);
+  \draw[->,very thick] (2.15,0.978) -- (2.15,-0.1) node[below] {$G$};
+  \draw[->,very thick] (5.53,0) -- (5.53,1.0) node[above] {$N$};
+  \draw[->,very thick] (5.53,0.05) -- (6.5,0.05) node[above] {$R$};
+  \draw[|<->|] (-1.9,0) -- (-1.9,1.6) node[midway,left] {\small $1.0\enh{m}$};
+  \node[above,rotate=-16.1] at (1.075,1.289) {\small $1.4\enh{m}$};
+  \node[above,rotate=-16.1] at (3.84,0.489) {\small $2.2\enh{m}$};
+  \draw[->,thick] (2.6,2.4) -- (1.2,2.4) node[midway,above] {\small fartsretning};
+\end{tikzpicture}
+\end{center}
+\begin{deloppg}[resume]
+\item \stj Finn de fire kraftandelene $F_x$, $F_y$, $N$ og $R$.
 \end{deloppg}
 
 % =====================================================================
-\oppgave{Fritt fall-livbåt}{10}
+\oppgave{Fritt fall-livbåt}{12}
 En fritt fall-livbåt med masse $4.5$ tonn slippes fra en rampe slik at den faller $20\enh{m}$ ned til vannflaten.
 Se bort fra luftmotstanden og fra friksjon på rampa, og regn som om båten faller rett ned fra ro.
 \begin{deloppg}
@@ -176,7 +213,7 @@ akselerasjonen (uttrykt i antall $g$) og den gjennomsnittlige kraften fra vannet
 \end{deloppg}
 
 % =====================================================================
-\oppgave{Bjelke ved kaikanten}{8}
+\oppgave{Bjelke ved kaikanten}{10}
 En stålbjelke er $8.0\enh{m}$ lang og ligger på to støtter, A i den venstre enden og B $5.0\enh{m}$ fra A. En
 last på $30\enh{kN}$ virker $3.0\enh{m}$ fra A, og en last på $8.0\enh{kN}$ virker i den høyre enden. En mobilkran
 holder i bjelken $7.0\enh{m}$ fra A med en loddrett kraft på $10\enh{kN}$ oppover. Se bort fra tyngden til bjelken.
@@ -207,7 +244,58 @@ stor blir kraften i A da?
 \lfstart
 
 % ---------------------------------------------------------------------
-\lfoppgave{1}{Løftesekk til ankeret}
+\lfoppgave{1}{Signalpistolen}
+\kilde{eksamen 2024, oppgave 1 og uke 1, oppg. 7}
+\lfdel{a} Vi legger origo på brovingen med positiv retning oppover, så $a = -g$. På toppen er farten null:
+\begin{align}
+v = v_0 - g t = 0 \ \to\ t &= \frac{v_0}{g} = \frac{40}{9.81} = \svar{4.08\enh{s}}\\
+h &= \frac{v_0^2}{2g} = \frac{40^2}{2\cdot 9.81} = 81.5\enh{m}
+\end{align}
+Det er $81.5 + 15 = \svar{96.5\enh{m}}$ over havflaten.
+
+\lfdel{b} Bevegelsen er symmetrisk: like lang tid opp som ned til samme høyde, og samme fart:
+\begin{align}
+s = v_0 t - \tfrac12 g t^2 = 0 \ \to\ t = \frac{2 v_0}{g} = \frac{2\cdot 40}{9.81} = \svar{8.15\enh{s}}
+\end{align}
+Farten er da $\svar{40\enh{m/s}}$ nedover.
+
+\lfdel{c} Vi starter klokka når lysgranaten passerer brovingen med farten $40\enh{m/s}$ nedover, og velger positiv
+retning nedover:
+\begin{align}
+15 &= 40\,t + \tfrac12\cdot 9.81\,t^2 \ \to\ 4.905\,t^2 + 40\,t - 15 = 0\\
+t &= \frac{-40 + \sqrt{40^2 + 4\cdot 4.905\cdot 15}}{2\cdot 4.905} = \frac{-40 + 43.52}{9.81} = \svar{0.359\enh{s}}
+\end{align}
+Den negative løsningen er ikke aktuell.
+
+\lfdel{d} Nå er $s = -15\enh{m}$ (under brovingen) etter $t = 11.0\enh{s}$, med positiv retning oppover:
+\begin{align}
+-15 = v_0\cdot 11.0 - \tfrac12\cdot 9.81\cdot 11.0^2 \ \to\ v_0 = \frac{593.5 - 15}{11.0} = \svar{52.6\enh{m/s}}
+\end{align}
+
+% ---------------------------------------------------------------------
+\lfoppgave{2}{Kjølevann opp til dekk}
+\kilde{eksamen 2024, oppgave 2 og uke 5, oppg. 12--13}
+\lfdel{a} $A_1 = \pi\cdot 0.060^2 = 0.0113\enh{m^2}$ og $A_2 = \pi\cdot 0.040^2 = 5.03\cdot 10^{-3}\enh{m^2}$.
+\begin{align}
+v_1 = \frac{0.030}{0.0113} = \svar{2.65\enh{m/s}}, \qquad v_2 = \frac{0.030}{5.03\cdot 10^{-3}} = \svar{5.97\enh{m/s}}
+\end{align}
+
+\lfdel{b} Bernoulli mellom punkt 1 og 2:
+\begin{align}
+p_1 + \tfrac12\rho v_1^2 &= p_2 + \tfrac12\rho v_2^2 + \rho g h\\
+p_2 &= p_1 - \rho g h - \tfrac12\rho\,(v_2^2 - v_1^2)\\
+    &= 150\,000 - 1030\cdot 9.81\cdot 5.0 - \tfrac12\cdot 1030\,(5.97^2 - 2.65^2)\\
+    &= 150\,000 - 50\,522 - 14\,721 = \svar{84.8\enh{kPa}} \text{ (overtrykk)}
+\end{align}
+
+\lfdel{c} Sett $p_2 = 0$ (overtrykk) og løs for $h$:
+\begin{align}
+h = \frac{p_1 - \tfrac12\rho(v_2^2 - v_1^2)}{\rho g} = \frac{150\,000 - 14\,721}{1030\cdot 9.81} = \svar{13.4\enh{m}}
+\end{align}
+
+% ---------------------------------------------------------------------
+\lfoppgave{3}{Løftesekk til ankeret}
+\kilde{eksamen 2024, oppgave 3 og uke 5, oppg. 17}
 \lfdel{a}
 \begin{align}
 p = p_0 + \rho g h = 101\,300 + 1030\cdot 9.81\cdot 25 = 101\,300 + 252\,608 = \svar{354\enh{kPa}}
@@ -236,55 +324,8 @@ Ved overflaten er trykket $3.5$ ganger lavere, og lufta ville tatt opp $3.5$ gan
 stor nok). Derfor må dykkeren slippe ut luft underveis.
 
 % ---------------------------------------------------------------------
-\lfoppgave{2}{Pongtongen}
-\lfdel{a} $A = 4.0\cdot 2.0 = 8.0\enh{m^2}$. Oppdriften er lik tyngden:
-\begin{align}
-d = \frac{m}{\rho_{\text{sjø}} A} = \frac{2400}{1030\cdot 8.0} = \svar{0.291\enh{m}}
-\end{align}
-
-\lfdel{b}
-\begin{align}
-\Delta p &= \rho g d = 1030\cdot 9.81\cdot 0.291 = \svar{2.94\enh{kPa}}\\
-F &= \Delta p\cdot A = 2943\cdot 8.0 = 23.5\enh{kN} = m g = 2400\cdot 9.81 = 23.5\enh{kN}
-\end{align}
-Trykket på sideveggene virker vannrett og opphever hverandre. Kraften på bunnen er hele oppdriften.
-
-\lfdel{c}
-\begin{align}
-B &= \rho_{\text{sjø}} A\cdot 0.10\cdot g = 1030\cdot 8.0\cdot 0.10\cdot 9.81 = 8.08\enh{kN}\\
-F_{\text{kran}} &= m g - B = 23.54 - 8.08 = \svar{15.5\enh{kN}}
-\end{align}
-
-\lfdel{d} Kranen løfter sakte, så kraften er hele tiden $F = m g - B$. Oppdriften avtar lineært med dypgangen, så
-kranens kraft øker lineært fra $0$ til $m g$ over strekningen $d = 0.291\enh{m}$. Vi bruker gjennomsnittskraften:
-\begin{align}
-W_1 &= \tfrac12 m g\cdot d = \tfrac12\cdot 23\,544\cdot 0.291 = \svar{3.43\enh{kJ}}\\
-W_2 &= m g\cdot 2.0 = 23\,544\cdot 2.0 = 47.1\enh{kJ}\\
-W &= W_1 + W_2 = \svar{50.5\enh{kJ}}
-\end{align}
-
-% ---------------------------------------------------------------------
-\lfoppgave{3}{Kjølevann opp til dekk}
-\lfdel{a} $A_1 = \pi\cdot 0.060^2 = 0.0113\enh{m^2}$ og $A_2 = \pi\cdot 0.040^2 = 5.03\cdot 10^{-3}\enh{m^2}$.
-\begin{align}
-v_1 = \frac{0.030}{0.0113} = \svar{2.65\enh{m/s}}, \qquad v_2 = \frac{0.030}{5.03\cdot 10^{-3}} = \svar{5.97\enh{m/s}}
-\end{align}
-
-\lfdel{b} Bernoulli mellom punkt 1 og 2:
-\begin{align}
-p_1 + \tfrac12\rho v_1^2 &= p_2 + \tfrac12\rho v_2^2 + \rho g h\\
-p_2 &= p_1 - \rho g h - \tfrac12\rho\,(v_2^2 - v_1^2)\\
-    &= 150\,000 - 1030\cdot 9.81\cdot 5.0 - \tfrac12\cdot 1030\,(5.97^2 - 2.65^2)\\
-    &= 150\,000 - 50\,522 - 14\,721 = \svar{84.8\enh{kPa}} \text{ (overtrykk)}
-\end{align}
-
-\lfdel{c} Sett $p_2 = 0$ (overtrykk) og løs for $h$:
-\begin{align}
-h = \frac{p_1 - \tfrac12\rho(v_2^2 - v_1^2)}{\rho g} = \frac{150\,000 - 14\,721}{1030\cdot 9.81} = \svar{13.4\enh{m}}
-\end{align}
-
-% ---------------------------------------------------------------------
 \lfoppgave{4}{Kasse opp rampa}
+\kilde{uke 3, oppg. 8 og uke 4, oppg. 3}
 \lfdel{a} Kreftene er tyngden $G$ (loddrett ned), normalkraften $N$ (normalt på rampa), friksjonen $R$ (nedover
 rampa) og tauet $S$ ($25\degr$ over rampa).
 \begin{align}
@@ -316,66 +357,75 @@ Kassen bremser opp. Når tauet peker oppover, løfter det litt på kassen. Da bl
 friksjonen mindre, og det veier mer enn at en litt mindre del av tauet drar langs rampa.
 
 % ---------------------------------------------------------------------
-\lfoppgave{5}{Kabeltrommel på rampa}
-\lfdel{a} Energibevaring: $E_k = m g h = 500\cdot 9.81\cdot 4.0 = \svar{19.6\enh{kJ}}$. Med $I = \tfrac12 m R^2$ og
-$\omega = v/R$:
-\begin{align}
-m g h &= \tfrac12 m v^2 + \tfrac12\cdot\tfrac12 m R^2\left(\frac{v}{R}\right)^2 = \tfrac34 m v^2\\
-v &= \sqrt{\tfrac43 g h} = \sqrt{\tfrac43\cdot 9.81\cdot 4.0} = \svar{7.23\enh{m/s}}
-\end{align}
-
-\lfdel{b}
-\begin{align}
-\omega &= \frac{v}{R} = \frac{7.23}{0.60} = \svar{12.1\enh{rad/s}}\\
-E_{\text{rot}} &= \tfrac14 m v^2 = \tfrac14\cdot 500\cdot 7.23^2 = 6.54\enh{kJ}
-\end{align}
-Det er $6.54/19.6 = \svar{1/3}$ av den kinetiske energien.
-
-\lfdel{c} For en tynn ring er $E_{\text{rot}} = \tfrac12 M R^2 (v/R)^2 = \tfrac12 M v^2$:
-\begin{align}
-m g h = \tfrac12 m v^2 + \tfrac12 m v^2 = m v^2 \ \to\ v = \sqrt{g h} = \sqrt{9.81\cdot 4.0} = \svar{6.26\enh{m/s}}
-\end{align}
-Den tomme trommelen får mindre fart, fordi halvparten av energien går til rotasjon. Den \svar{fulle} trommelen kommer
-først ned. Svaret er uavhengig av masse og radius.
-
-\lfdel{d} Med konstant akselerasjon fra ro er gjennomsnittsfarten $v/2$:
-\begin{align}
-t = \frac{s}{v/2} = \frac{2\cdot 20}{7.23} = \svar{5.53\enh{s}}
-\end{align}
-(Akselerasjonen er $a = v^2/(2s) = 1.31\enh{m/s^2}$, som er $\tfrac23 g\sin\theta$.)
-
-% ---------------------------------------------------------------------
-\lfoppgave{6}{Skap på dekk}
+\lfoppgave{5}{Vanntett dør}
+\kilde{eksamen 2024, oppgave 5 og uke 6, oppg. 5 og 12}
 \lfdel{a}
 \begin{align}
-F = \mu_s m g = 0.40\cdot 120\cdot 9.81 = \svar{471\enh{N}}
+m &= \rho V = 7800\cdot 1.0\cdot 0.80\cdot 0.015 = \svar{93.6\enh{kg}}\\
+I &= \tfrac13 m b^2 = \tfrac13\cdot 93.6\cdot 0.80^2 = \svar{20.0\enh{kg\,m^2}}
 \end{align}
 
-\lfdel{b} Skapet velter om den fremre nederste kanten. Tyngden har arm $0.30\enh{m}$ om den kanten, og skyvekraften har
-arm $h$. Skapet skal gli før det velter:
+\lfdel{b} $90\degr = \pi/2\enh{rad}$. Fra ro med konstant vinkelakselerasjon:
 \begin{align}
-F h \le G\cdot 0.30 \ \to\ h \le \frac{1177\cdot 0.30}{471} = \svar{0.75\enh{m}}
+\theta = \tfrac12\alpha t^2 \ \to\ \alpha &= \frac{2\theta}{t^2} = \frac{2\cdot 1.571}{2.0^2} = \svar{0.785\enh{rad/s^2}}\\
+\omega &= \alpha t = 0.785\cdot 2.0 = \svar{1.57\enh{rad/s}}
 \end{align}
 
-\lfdel{c}
+\lfdel{c} Aksen er loddrett, så tyngden gir ikke noe dreiemoment om hengslene.
 \begin{align}
-F\cdot 1.5 = G\cdot 0.30 \ \to\ F = \frac{1177\cdot 0.30}{1.5} = \svar{235\enh{N}}
+\tau &= I\alpha = 20.0\cdot 0.785 = \svar{15.7\enh{N\,m}}\\
+F &= \frac{\tau}{b} = \frac{15.7}{0.80} = \svar{19.6\enh{N}}\\
+E_{\text{rot}} &= \tfrac12 I\omega^2 = \tfrac12\cdot 20.0\cdot 1.571^2 = \svar{24.6\enh{J}}
 \end{align}
-Det er mindre enn $471\enh{N}$, så skapet \svar{velter} før det glir.
 
-\lfdel{d} Skapet velter når loddlinjen gjennom tyngdepunktet går utenfor kanten. Tyngdepunktet ligger $0.30\enh{m}$ inn
-og $1.0\enh{m}$ opp:
+\lfdel{d} $10\degr = 0.1745\enh{rad}$. Døra bremses fra $\omega = 1.571\enh{rad/s}$ til ro:
 \begin{align}
-\tan\theta_{\text{velt}} = \frac{0.30}{1.0} \ \to\ \theta_{\text{velt}} = \svar{16.7\degr}
+0 = \omega^2 - 2\alpha_b\theta \ \to\ \alpha_b &= \frac{\omega^2}{2\theta} = \frac{1.571^2}{2\cdot 0.1745} = 7.07\enh{rad/s^2}\\
+\tau_b &= I\alpha_b = 20.0\cdot 7.07 = \svar{141\enh{N\,m}}
 \end{align}
-Det glir når $\tan\theta = \mu_s$:
+Bremsingen skjer over en mye kortere vinkel enn akselerasjonen, så dreiemomentet blir omtrent 9 ganger større.
+
+% ---------------------------------------------------------------------
+\lfoppgave{6}{Jolla dras opp}
+\kilde{eksamen 2024, oppgave 6}
+\lfdel{a} Jolla er i ro, så $\sum F_y = 0$ og $\sum\tau = 0$. Tyngden er $G = 90\cdot 9.81 = 882.9\enh{N}$. Vi tar moment
+om A, så faller $F_A$ ut:
 \begin{align}
-\tan\theta_{\text{glir}} = 0.40 \ \to\ \theta_{\text{glir}} = \svar{21.8\degr}
+\textstyle\sum\tau_A = F_B\cdot 3.6 - G\cdot 1.4 = 0 \ \to\ F_B &= \frac{1.4}{3.6}\cdot 882.9 = \svar{343\enh{N}}\\
+F_A &= G - F_B = 882.9 - 343.4 = \svar{540\enh{N}}
 \end{align}
-Skapet \svar{velter først}. Det må surres!
+
+\lfdel{b} Nå heller jolla med vinkelen $\beta$, der $\sin\beta = 1.0/3.6$, altså $\beta = 16.1\degr$. Alle kreftene er
+loddrette, så armene er de vannrette avstandene:
+\begin{align}
+1.4\cos\beta = 1.345\enh{m}, \qquad 2.2\cos\beta = 2.113\enh{m}
+\end{align}
+Begge armene er forkortet med den samme faktoren $\cos\beta$, så forholdet mellom dem er det samme som før. Kreftene
+blir derfor de samme som i a): A løfter med $\svar{540\enh{N}}$, og bakken gir en normalkraft på $\svar{343\enh{N}}$
+oppover. (Skissen har $F_A$ loddrett opp ved hendene, $G$ ned i tyngdepunktet og $N$ loddrett opp ved bakken.)
+
+\lfdel{c} Farten er konstant, så summen av kreftene er null i begge retninger, og jolla roterer ikke:
+\begin{align}
+\textstyle\sum F_x = 0 &\ \to\ F_x = R = \mu N\\
+\textstyle\sum F_y = 0 &\ \to\ F_y + N = G
+\end{align}
+Vi tar moment om hendene. Den vannrette avstanden fra hendene til bakken er $3.6\cos\beta = 3.458\enh{m}$, og til
+tyngdepunktet $1.345\enh{m}$. Friksjonen $R$ virker $1.0\enh{m}$ under hendene:
+\begin{align}
+N\cdot 3.458 + R\cdot 1.0 &= G\cdot 1.345\\
+(3.458 + 0.45\cdot 1.0)\, N &= 882.9\cdot 1.345 \ \to\ N = \frac{1187}{3.908} = \svar{304\enh{N}}
+\end{align}
+Da er
+\begin{align}
+R &= 0.45\cdot 303.8 = \svar{137\enh{N}}, \qquad F_x = R = \svar{137\enh{N}}\\
+F_y &= G - N = 882.9 - 303.8 = \svar{579\enh{N}}
+\end{align}
+Bakken bærer litt mindre enn i b), og A må bære litt mer. Samlet kraft fra hendene er
+$\sqrt{137^2 + 579^2} = 595\enh{N}$.
 
 % ---------------------------------------------------------------------
 \lfoppgave{7}{Fritt fall-livbåt}
+\kilde{uke 1, oppg. 6, uke 2, oppg. 2 og uke 4, oppg. 9}
 \lfdel{a}
 \begin{align}
 v &= \sqrt{2 g h} = \sqrt{2\cdot 9.81\cdot 20} = \svar{19.8\enh{m/s}}\\
@@ -398,6 +448,7 @@ F - m g = m a \ \to\ F = m\,(a + g) = 4500\,(65.4 + 9.81) = \svar{338\enh{kN}}
 
 % ---------------------------------------------------------------------
 \lfoppgave{8}{Bjelke ved kaikanten}
+\kilde{eksamen 2025, oppgave 6 og uke 7, oppg. 1}
 \lfdel{a} Moment om A (positivt med urviseren):
 \begin{align}
 F_B\cdot 5.0 &= 30\cdot 3.0 - 10\cdot 7.0 + 8.0\cdot 8.0 = 84 \ \to\ F_B = \svar{16.8\enh{kN}}\\
@@ -416,12 +467,12 @@ F_A = 38 - 22 = \svar{16\enh{kN}}
 \end{align}
 
 \begin{kortsvar}
-1 & a) $354\enh{kPa}$, 3.5 ganger \quad b) $2.55\enh{kN}$ \quad c) $0.253\enh{m^3}$ \quad d) $3.27\enh{m/s^2}$, øker\\
-2 & a) $0.291\enh{m}$ \quad b) $2.94\enh{kPa}$, $23.5\enh{kN} = m g$ \quad c) $15.5\enh{kN}$ \quad d) $3.43\enh{kJ}$, totalt $50.5\enh{kJ}$\\
-3 & a) $2.65\enh{m/s}$, $5.97\enh{m/s}$ \quad b) $84.8\enh{kPa}$ \quad c) $13.4\enh{m}$\\
+1 & a) $4.08\enh{s}$, $96.5\enh{m}$ over havet \quad b) $8.15\enh{s}$, $40\enh{m/s}$ \quad c) $0.359\enh{s}$ \quad d) $52.6\enh{m/s}$\\
+2 & a) $2.65\enh{m/s}$, $5.97\enh{m/s}$ \quad b) $84.8\enh{kPa}$ \quad c) $13.4\enh{m}$\\
+3 & a) $354\enh{kPa}$, 3.5 ganger \quad b) $2.55\enh{kN}$ \quad c) $0.253\enh{m^3}$ \quad d) $3.27\enh{m/s^2}$, øker\\
 4 & a) $508\enh{N}$, $1895\enh{N}$ \quad b) $1.18\enh{kN}$, $N = 1.40\enh{kN}$ \quad c) $5.33\enh{kJ} = 2.54 + 2.80\enh{kJ}$ \quad d) $-0.44\enh{m/s^2}$\\
-5 & a) $19.6\enh{kJ}$, $7.23\enh{m/s}$ \quad b) $12.1\enh{rad/s}$, $1/3$ \quad c) $6.26\enh{m/s}$, den fulle \quad d) $5.53\enh{s}$\\
-6 & a) $471\enh{N}$ \quad b) $0.75\enh{m}$ \quad c) $235\enh{N}$, velter \quad d) velter ved $16.7\degr$, glir ved $21.8\degr$\\
+5 & a) $93.6\enh{kg}$, $20.0\enh{kg\,m^2}$ \quad b) $0.785\enh{rad/s^2}$, $1.57\enh{rad/s}$ \quad c) $15.7\enh{N\,m}$, $19.6\enh{N}$, $24.6\enh{J}$ \quad d) $141\enh{N\,m}$\\
+6 & a) $F_A = 540\enh{N}$, $F_B = 343\enh{N}$ \quad b) $540\enh{N}$ og $343\enh{N}$ (som i a) \quad c) $N = 304\enh{N}$, $R = F_x = 137\enh{N}$, $F_y = 579\enh{N}$\\
 7 & a) $19.8\enh{m/s}$, $2.02\enh{s}$ \quad b) $883\enh{kJ}$ \quad c) $65.4\enh{m/s^2} = 6.7\,g$, $338\enh{kN}$\\
 8 & a) $F_A = 11.2\enh{kN}$, $F_B = 16.8\enh{kN}$ \quad b) $F_A = 7.2\enh{kN}$, $F_B = 30.8\enh{kN}$ \quad c) $22\enh{kN}$, $F_A = 16\enh{kN}$\\
 \end{kortsvar}

@@ -61,9 +61,11 @@
 \newcommand{\sluttoppgaver}{\label{oppgaveslutt}}
 
 % ---------- Forside ----------
-% Argumentet er en liste med tema og ukeoppgaver for nettappen. Den skrives ikke ut.
+% Argumentet er en liste med rader «nr & tittel (tema) & uker & vekt & variant av\\».
+% Den brukes av nettappen og skrives ut som oversikt først i løsningsforslaget (ikke i oppgavesettet).
 \newcommand{\faktarad}[2]{\textbf{#1} & #2\\\hline}
 \newcommand{\forside}[1]{%
+\gdef\forsiderader{#1}%
 \thispagestyle{empty}
 \vspace*{2mm}
 \begin{center}
@@ -101,7 +103,17 @@ ikke en offisiell eksamen.}
 \newpage}
 
 % ---------- Løsningsforslag ----------
-\newcommand{\lfstart}{\par\vfill\newpage}
+\newcommand{\lfstart}{\par\vfill\newpage
+  \noindent{\large\bfseries Løsningsforslag -- oversikt over oppgavene}\par\smallskip
+  \noindent Hver oppgave er en variant av en oppgave fra eksamen høst 2024, eksamen høst 2025 eller ukeoppgavene.\par
+  {\small\renewcommand{\arraystretch}{1.25}\noindent
+  \begin{tabularx}{\textwidth}{@{}r>{\raggedright\arraybackslash}p{5.4cm}>{\raggedright\arraybackslash}p{1.55cm}r>{\raggedright\arraybackslash}X@{}}
+  \toprule\textbf{Nr} & \textbf{Oppgave (tema)} & \textbf{Uker} & \textbf{Vekt} & \textbf{Variant av}\\\midrule
+  \forsiderader
+  \bottomrule
+  \end{tabularx}}\par\bigskip}
+% \kilde{...} skrives under overskriften til hver oppgave i løsningsforslaget.
+\newcommand{\kilde}[1]{{\small\itshape Variant av #1.}\par\nopagebreak\smallskip}
 \newcommand{\lfoppgave}[2]{\par\needspace{7\baselineskip}\bigskip\noindent{\large\bfseries Oppgave #1\qquad #2 - Fasit}\par\nopagebreak\smallskip}
 \newcommand{\lfdel}[1]{\par\medskip\noindent\textbf{#1)}\ }
 \newenvironment{kortsvar}{%

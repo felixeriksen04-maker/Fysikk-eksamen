@@ -5,14 +5,14 @@
 \begin{document}
 
 \forside{%
-1 & Verktøy fra masta (fritt fall, kast og energi) & uke 1, 4 & 12\,\%\\
-2 & Hydrofonen (trykk og oppdrift) & uke 2, 5 & 14\,\%\\
-3 & Ballastvann (kontinuitet og Bernoulli) & uke 5 & 8\,\%\\
-4 & Kasse på krengende dekk (friksjon og energi) & uke 3, 4 & 14\,\%\\
-5 & Propellen på prøvebenken (rotasjon) & uke 6 & 14\,\%\\
-6 & Kranarm med hydraulisk sylinder (statikk og rotasjon) & uke 6, 7 & 16\,\%\\
-7 & Ballasttanken (trykk og strømning) & uke 5 & 12\,\%\\
-8 & Lastebommen (statikk med vinkel) & uke 7 & 10\,\%\\}
+1 & Verktøy fra masta (fritt fall og kast) & uke 1, 4 & 12\,\% & uke 1, oppg. 6--7 og uke 4, oppg. 10\\
+2 & Bøye med instrument (oppdrift) & uke 2, 5 & 16\,\% & uke 5, oppg. 20 og 11\\
+3 & Ballasttanken (trykk og strømning) & uke 5 & 12\,\% & uke 5, oppg. 16 og 3\\
+4 & Kasse på krengende dekk (friksjon og energi) & uke 3, 4 & 14\,\% & uke 3, oppg. 4 og uke 4, oppg. 20\\
+5 & Propellen på prøvebenken (rotasjon) & uke 6 & 12\,\% & uke 6, oppg. 2, 3 og 10\\
+6 & Lastebommen (statikk) & uke 7 & 10\,\% & uke 7, oppg. 9 og 11\\
+7 & Venturimåler i kjølevannet (strømning) & uke 5 & 10\,\% & uke 5, oppg. 13\\
+8 & Helikopterløft (Newtons lover) & uke 2, 3 & 14\,\% & uke 3, oppg. 9 og 1\\}
 
 % =====================================================================
 \oppgave{Verktøy fra masta}{12}
@@ -28,49 +28,51 @@ $15\enh{m/s}$ rett oppover.
 \begin{deloppg}[resume]
 \item Når lina opp til matrosen i masta? Hvor stor utgangsfart måtte hun ha hatt for at lina akkurat skulle nå opp
 ($18\enh{m}$ over dekk)?
-\item \stj I det nøkkelen slippes fra $18\enh{m}$, kastes en ball rett oppover fra dekket med farten $12\enh{m/s}$.
-Når og hvor høyt over dekket passerer de hverandre? Er ballen på vei opp eller ned da?
+\item Hvor langt faller nøkkelen fra masta i det siste sekundet før den treffer dekket?
 \end{deloppg}
 
 % =====================================================================
-\oppgave{Hydrofonen}{14}
-En hydrofon (undervannsmikrofon) skal plasseres på $40\enh{m}$ dyp. Hydrofonen er en sylinder med radius
-$15\enh{cm}$, lengde $80\enh{cm}$ og masse $90\enh{kg}$. Massetettheten til sjøvann er $1030\enh{kg/m^3}$, og
-lufttrykket er $101.3\enh{kPa}$. Se bort fra massen og volumet til tauene.
-\begin{deloppg}
-\item Hvor stort er trykket på $40\enh{m}$ dyp? Hvor mange ganger større er det enn lufttrykket?
-\item Hydrofonen henger i ro i et tau fra et fartøy. Hvor stor er kraften i tauet?
-\item Hydrofonen skal få en flottør av skumplast med massetetthet $30\enh{kg/m^3}$, slik at den svever i vannet uten å
-synke eller stige. Hvor stort volum må flottøren ha?
-\end{deloppg}
-Man velger i stedet en større flottør på $60\enh{L}$. Hydrofonen festes til et lodd på bunnen med tau B, og flottøren
-festes over hydrofonen med tau A. Alt henger i ro.
+\oppgave{Bøye med instrument}{16}
+En luftfylt ballong ($\rho_{\text{luft}} = 1.24\enh{kg/m^3}$) med diameter $50\enh{cm}$ flyter i sjøen og holder et
+måleinstrument under vann i et tau. Ballongen ligger akkurat halvveis nede i vannet. Massen til ballongen er tilnærmet
+bare massen til lufta i den. Instrumentet er en kule med diameter $24\enh{cm}$. Massetettheten til sjøvann er
+$1030\enh{kg/m^3}$. Se bort fra massen og oppdriften til tauet.
 \begin{center}
-\begin{tikzpicture}[scale=0.75,>={Stealth[length=2.5mm]}]
-  \fill[blue!10] (-3,-0.3) rectangle (3,4.6);
-  \fill[pattern=north east lines,pattern color=gray] (-3,-0.6) rectangle (3,-0.3);
-  \draw[thick] (-3,-0.3) -- (3,-0.3);
-  \draw[thick,fill=gray!60] (-0.4,-0.3) rectangle (0.4,0.1);
-  \draw[thick] (0,0.1) -- (0,1.2) node[midway,right] {\small tau B};
-  \draw[thick,fill=yellow!60!orange] (-0.35,1.2) rectangle (0.35,2.8); \node[right] at (0.4,2.0) {\small hydrofon};
-  \draw[thick] (0,2.8) -- (0,3.5) node[midway,right] {\small tau A};
-  \draw[thick,fill=orange!30] (0,3.95) ellipse (0.7 and 0.45); \node[right] at (0.75,3.95) {\small flottør};
+\begin{tikzpicture}[scale=0.8,>={Stealth[length=2.5mm]}]
+  \fill[blue!10] (-3.5,-4.6) rectangle (3.5,0);
+  \draw[blue!60!black,thick,decorate,decoration={snake,amplitude=0.5mm,segment length=4mm}] (-3.5,0) -- (3.5,0);
+  \draw[thick,fill=orange!60] (0,0) circle (1.0);
+  \draw[thick] (0,-1.0) -- (0,-3.0);
+  \draw[thick,fill=gray!60] (0,-3.48) circle (0.48);
+  \node[right] at (1.1,0.6) {\small ballong, $d = 50\enh{cm}$};
+  \node[right] at (0.15,-2.0) {\small tau};
+  \node[right] at (0.6,-3.5) {\small instrument, $d = 24\enh{cm}$};
 \end{tikzpicture}
 \end{center}
+\begin{deloppg}
+\item Hvor stor masse har lufta i ballongen, og hvor stor masse sjøvann fortrenger ballongen?
+\item Tegn kreftene som virker på ballongen og på instrumentet. Hvor stor er kraften i tauet?
+\item Hva er massen og massetettheten til instrumentet?
+\end{deloppg}
+Du skal nå dra instrumentet opp med konstant fart rett oppover.
 \begin{deloppg}[resume]
-\item \stj Finn kraften i tau A og i tau B.
+\item \stj Hvor stor kraft må du dra med idet ballongen er helt over vannet, mens instrumentet fortsatt er under vann?
+Hvor stor kraft trengs når også instrumentet er over vannet? Se bort fra oppdriften til ballongen i lufta.
 \end{deloppg}
 
 % =====================================================================
-\oppgave{Ballastvann}{8}
-Ballastvann (sjøvann, $1030\enh{kg/m^3}$) strømmer gjennom en kvadratisk kanal med tverrsnitt $12\enh{cm}\times
-12\enh{cm}$ med farten $1.8\enh{m/s}$. Kanalen går over i et sirkulært rør med indre diameter $10\enh{cm}$ i samme
-høyde.
+\oppgave{Ballasttanken}{12}
+En ballasttank har vannrett bunn med mål $4.0\enh{m}\times 3.0\enh{m}$ og loddrette vegger. Tanken er luftet til
+friluft og inneholder sjøvann ($1030\enh{kg/m^3}$) til en høyde på $2.5\enh{m}$. Lufttrykket er $101.3\enh{kPa}$.
 \begin{deloppg}
-\item Finn volumstrømmen i liter per sekund og i kubikkmeter per time.
-\item Hvor stor er farten i det sirkulære røret?
-\item Hvor lang tid tar det å fylle en ballasttank på $45\enh{m^3}$?
-\item Hvor stor er trykkforskjellen mellom kanalen og røret? Hvor er trykket størst?
+\item Hvor stor masse har ballastvannet?
+\item Finn trykket i bunnen av tanken. Hvor stor kraft virker på bunnen fra vannet (overtrykket)? Sammenlign med
+tyngden til vannet.
+\item I bunnen er det en sirkulær mannhullsluke med diameter $0.50\enh{m}$. Hvor stor kraft virker på luka fra
+vannet?
+\item \stj I bunnen åpnes en ventil med diameter $8.0\enh{cm}$, og vannet renner fritt ut. Finn utstrømningsfarten
+og volumstrømmen i det første øyeblikket. Hvor lang tid ville det tatt å tømme tanken hvis volumstrømmen holdt seg
+konstant? Vil det i virkeligheten ta lengre eller kortere tid? Begrunn svaret.
 \end{deloppg}
 
 % =====================================================================
@@ -105,7 +107,7 @@ og hvor mye har friksjonen tatt?
 \end{deloppg}
 
 % =====================================================================
-\oppgave{Propellen på prøvebenken}{14}
+\oppgave{Propellen på prøvebenken}{12}
 En propell testes på en prøvebenk i verkstedet. Navet kan regnes som en massiv sylinder med masse $60\enh{kg}$ og
 radius $0.25\enh{m}$. Propellen har fire blader. Hvert blad har masse $20\enh{kg}$ og kan regnes som en tynn stav
 med lengde $0.70\enh{m}$ som går radielt fra $0.25\enh{m}$ til $0.95\enh{m}$ fra aksen.
@@ -134,54 +136,6 @@ stopper?
 \end{deloppg}
 
 % =====================================================================
-\oppgave{Kranarm med hydraulisk sylinder}{16}
-En kranarm om bord er $3.0\enh{m}$ lang, har masse $200\enh{kg}$ og kan regnes som en jevn stav. Armen er hengslet i
-A i den venstre enden og holdes vannrett av en hydraulisk sylinder som skyver loddrett oppover på armen
-$0.50\enh{m}$ fra A. Ytterst på armen er det boltet fast en gripeklo med masse $600\enh{kg}$, som kan regnes som en
-punktmasse.
-\begin{center}
-\begin{tikzpicture}[scale=1.3,>={Stealth[length=2.5mm]}]
-  \fill[pattern=north east lines,pattern color=gray] (-0.5,-1.4) rectangle (0,0.6);
-  \draw[thick] (0,-1.4) -- (0,0.6);
-  \draw[thick,fill=gray!20] (0,-0.08) rectangle (3.0,0.08);
-  \fill (0,0) circle (2pt); \node[below right] at (0,-0.08) {A};
-  \draw[thick,fill=gray!40] (0.42,-1.4) rectangle (0.58,-0.6);
-  \draw[thick] (0.5,-0.6) -- (0.5,-0.08);
-  \draw[->,very thick] (0.5,-0.55) -- (0.5,-0.1) node[pos=0,below right] {\small $F$};
-  \draw[thick,fill=gray!60] (2.85,-0.08) -- (3.15,-0.08) -- (3.25,-0.45) -- (2.75,-0.45) -- cycle;
-  \node[right] at (3.25,-0.3) {\small gripeklo};
-  \draw[|<->|] (0,0.35) -- (0.5,0.35) node[right] {\small $0.50\enh{m}$};
-  \draw[|<->|] (0,0.85) -- (3.0,0.85) node[midway,above] {\small $3.0\enh{m}$};
-\end{tikzpicture}
-\end{center}
-\begin{deloppg}
-\item Hvor stor kraft må sylinderen skyve med for å holde armen i ro?
-\item Hvor stor er kraften fra hengslet i A på armen, og hvilken retning har den?
-\end{deloppg}
-En hydraulikkslange ryker, og sylinderen mister kraften momentant.
-\begin{deloppg}[resume]
-\item Finn treghetsmomentet til armen med gripekloen om A, og vinkelakselerasjonen i det første øyeblikket. Hvor
-stor er akselerasjonen til gripekloen? Kommenter svaret.
-\item \stj Bruk energibevaring til å finne vinkelfarten til armen og farten til gripekloen når armen har rotert
-$30\degr$ nedover.
-\end{deloppg}
-
-% =====================================================================
-\oppgave{Ballasttanken}{12}
-En ballasttank har vannrett bunn med mål $4.0\enh{m}\times 3.0\enh{m}$ og loddrette vegger. Tanken er luftet til
-friluft og inneholder sjøvann ($1030\enh{kg/m^3}$) til en høyde på $2.5\enh{m}$. Lufttrykket er $101.3\enh{kPa}$.
-\begin{deloppg}
-\item Hvor stor masse har ballastvannet?
-\item Finn trykket i bunnen av tanken. Hvor stor kraft virker på bunnen fra vannet (overtrykket)? Sammenlign med
-tyngden til vannet.
-\item I bunnen er det en sirkulær mannhullsluke med diameter $0.50\enh{m}$. Hvor stor kraft virker på luka fra
-vannet?
-\item \stj I bunnen åpnes en ventil med diameter $8.0\enh{cm}$, og vannet renner fritt ut. Finn utstrømningsfarten
-og volumstrømmen i det første øyeblikket. Hvor lang tid ville det tatt å tømme tanken hvis volumstrømmen holdt seg
-konstant? Vil det i virkeligheten ta lengre eller kortere tid? Begrunn svaret.
-\end{deloppg}
-
-% =====================================================================
 \oppgave{Lastebommen}{10}
 En lastebom er $4.0\enh{m}$ lang, har masse $150\enh{kg}$ med tyngdepunktet på midten, og er hengslet til masta i
 A. Bommen holdes vannrett av en vaier fra tuppen av bommen til masta. Vaieren danner vinkelen $30\degr$ med bommen.
@@ -205,6 +159,62 @@ En last med masse $500\enh{kg}$ henger i tuppen.
 \item Finn den vannrette og den loddrette komponenten av kraften fra hengslet i A på bommen.
 \item \stj Vaieren tåler en kraft på $15\enh{kN}$. Hvor stor masse kan lasten i tuppen ha?
 \end{deloppg}
+
+% =====================================================================
+\oppgave{Venturimåler i kjølevannet}{10}
+Kjølevannet (sjøvann, $1030\enh{kg/m^3}$) til hovedmotoren går gjennom et rør med indre diameter $100\enh{mm}$. For
+å måle volumstrømmen er det satt inn en venturimåler der røret smalner av til diameter $50\enh{mm}$. Røret ligger
+vannrett.
+\begin{center}
+\begin{tikzpicture}[scale=0.8,>={Stealth[length=2.5mm]}]
+  \draw[thick] (-4,1) -- (-1.5,1) -- (-0.5,0.5) -- (0.5,0.5) -- (1.5,1) -- (4,1);
+  \draw[thick] (-4,-1) -- (-1.5,-1) -- (-0.5,-0.5) -- (0.5,-0.5) -- (1.5,-1) -- (4,-1);
+  \draw[->,blue!60,thick] (-3.6,0) -- (-2.4,0) node[above] {\small $v_1$};
+  \draw[->,blue!60,thick] (-0.5,0) -- (0.6,0) node[above] {\small $v_2$};
+  \draw[thick] (-2.8,1) -- (-2.8,2.6); \draw[thick] (-2.6,1) -- (-2.6,2.6);
+  \draw[thick] (-0.1,0.5) -- (-0.1,2.6); \draw[thick] (0.1,0.5) -- (0.1,2.6);
+  \node[above] at (-2.7,2.6) {\small $p_1$}; \node[above] at (0,2.6) {\small $p_2$};
+  \node[below] at (-2.7,-1.1) {\small $100\enh{mm}$}; \node[below] at (0,-0.6) {\small $50\enh{mm}$};
+\end{tikzpicture}
+\end{center}
+\begin{deloppg}
+\item Volumstrømmen er $18\enh{L/s}$. Finn strømningsfarten i det vide røret og i innsnevringen.
+\item Hvor stor er trykkforskjellen $p_1 - p_2$?
+\item \stj En annen dag viser venturimåleren en trykkforskjell på $25\enh{kPa}$. Hvor stor er volumstrømmen da? Oppgi
+svaret i L/s.
+\end{deloppg}
+
+% =====================================================================
+\oppgave{Helikopterløft}{14}
+Et redningshelikopter skal heise en skadet person opp fra dekket på et fartøy. Personen har masse $80\enh{kg}$ og
+ligger i en redningskurv med masse $60\enh{kg}$. Kurven henger i en vaier under helikopteret. Se bort fra massen til
+vaieren.
+\begin{center}
+\begin{tikzpicture}[scale=0.8,>={Stealth[length=2.5mm]}]
+  \draw[thick,fill=gray!40,rounded corners=6pt] (-1.5,3.4) rectangle (1.0,4.1);
+  \draw[thick] (-2.7,4.35) -- (2.2,4.35); \draw[thick] (-0.25,4.1) -- (-0.25,4.35);
+  \draw[thick] (1.0,3.75) -- (2.5,3.85);
+  \draw[thick] (-0.25,3.4) -- (-0.25,1.0);
+  \draw[thick,fill=orange!50] (-1.0,0.4) -- (0.5,0.4) -- (0.3,1.0) -- (-0.8,1.0) -- cycle;
+  \draw[->,very thick] (0.9,0.9) -- (0.9,2.0) node[right] {$a$};
+  \node[left] at (-0.35,2.2) {\small vaier};
+  \node[right] at (0.55,0.45) {\small kurv med person};
+  \fill[gray!30] (-3.0,-0.6) rectangle (3.0,-0.2); \draw[thick] (-3.0,-0.2) -- (3.0,-0.2);
+  \node[below] at (2.2,-0.6) {\small dekk};
+\end{tikzpicture}
+\end{center}
+\begin{deloppg}
+\item Til å begynne med stiger kurven rett opp med en akselerasjon på $0.80\enh{m/s^2}$. Hvor stor er kraften i
+vaieren?
+\item Hvilke krefter virker på personen i kurven under akselerasjonen? Hvor store er de? Forklar hvorfor personen føler
+seg tyngre enn vanlig.
+\end{deloppg}
+Senere flyr helikopteret vannrett med kurven hengende under seg. På et tidspunkt har helikopteret og kurven en
+akselerasjon på $1.5\enh{m/s^2}$ framover, og vaieren danner en vinkel på $12\degr$ med loddlinjen.
+\begin{deloppg}[resume]
+\item \stj Tegn kreftene som virker på kurven med personen. Regn ut kraften i vaieren og luftmotstanden på kurven.
+\item Vinsjen i helikopteret tåler en kraft på $2.5\enh{kN}$. Hvor stor kan akselerasjonen rett oppover høyst være?
+\end{deloppg}
 \sluttoppgaver
 
 % #####################################################################
@@ -213,6 +223,7 @@ En last med masse $500\enh{kg}$ henger i tuppen.
 
 % ---------------------------------------------------------------------
 \lfoppgave{1}{Verktøy fra masta}
+\kilde{uke 1, oppg. 6--7 og uke 4, oppg. 10}
 \lfdel{a} Fritt fall fra ro:
 \begin{align}
 h = \tfrac12 g t^2 \ \to\ t &= \sqrt{\frac{2h}{g}} = \sqrt{\frac{2\cdot 18}{9.81}} = \svar{1.92\enh{s}}\\
@@ -234,70 +245,85 @@ Lina \svar{når ikke opp}. For å stige $18 - 1.5 = 16.5\enh{m}$ trengs
 v_0 = \sqrt{2 g\cdot 16.5} = \sqrt{2\cdot 9.81\cdot 16.5} = \svar{18.0\enh{m/s}}
 \end{align}
 
-\lfdel{d} Vi legger origo på dekket med positiv retning oppover:
+\lfdel{d} Hele fallet tar $t = 1.916\enh{s}$ (fra a). Det siste sekundet begynner altså ved $t = 0.916\enh{s}$. Da har
+nøkkelen falt
 \begin{align}
-y_{\text{nøkkel}} &= 18 - \tfrac12 g t^2, \qquad y_{\text{ball}} = 12\,t - \tfrac12 g t^2\\
-y_{\text{nøkkel}} = y_{\text{ball}} \ &\to\ 18 = 12\,t \ \to\ t = \svar{1.5\enh{s}}\\
-y &= 12\cdot 1.5 - \tfrac12\cdot 9.81\cdot 1.5^2 = \svar{6.96\enh{m}} \text{ over dekk}
+s_1 = \tfrac12 g\,(t - 1)^2 = \tfrac12\cdot 9.81\cdot 0.916^2 = 4.11\enh{m}
 \end{align}
-Ballens fart er da $v = 12 - 9.81\cdot 1.5 = -2.7\enh{m/s}$, så ballen er \svar{på vei ned}.
-(Ballen snur etter $12/9.81 = 1.22\enh{s}$.)
+Resten av fallhøyden blir tilbakelagt i det siste sekundet:
+\begin{align}
+\Delta s = 18 - 4.11 = \svar{13.9\enh{m}}
+\end{align}
+Nøkkelen faller altså mer enn tre firedeler av høyden i det siste sekundet, fordi farten øker hele tiden.
 
 % ---------------------------------------------------------------------
-\lfoppgave{2}{Hydrofonen}
+\lfoppgave{2}{Bøye med instrument}
+\kilde{uke 5, oppg. 20 og 11}
+\lfdel{a} Radien er $R = 0.25\enh{m}$:
+\begin{align}
+V_b &= \tfrac43\pi R^3 = \tfrac43\pi\cdot 0.25^3 = 0.0654\enh{m^3}\\
+m_{\text{luft}} &= \rho_{\text{luft}} V_b = 1.24\cdot 0.0654 = \svar{0.081\enh{kg}}\\
+m_{\text{fortrengt}} &= \rho_{\text{sjø}}\cdot \tfrac12 V_b = 1030\cdot 0.0327 = \svar{33.7\enh{kg}}
+\end{align}
+
+\lfdel{b} På ballongen virker oppdriften $B_b$ opp, tyngden $G_b$ ned og tauet $S$ ned. På instrumentet virker
+tauet $S$ opp, oppdriften $B_i$ opp og tyngden $G_i$ ned. Alt er i ro, så for ballongen gjelder
+\begin{align}
+B_b &= 33.7\cdot 9.81 = 330.7\enh{N}, \qquad G_b = 0.081\cdot 9.81 = 0.80\enh{N}\\
+S &= B_b - G_b = 330.7 - 0.8 = \svar{330\enh{N}}
+\end{align}
+
+\lfdel{c} For instrumentet med radius $r = 0.12\enh{m}$:
+\begin{align}
+V_i &= \tfrac43\pi\cdot 0.12^3 = 7.24\cdot 10^{-3}\enh{m^3}\\
+B_i &= \rho_{\text{sjø}} V_i g = 1030\cdot 7.24\cdot 10^{-3}\cdot 9.81 = 73.1\enh{N}\\
+G_i &= S + B_i = 329.9 + 73.1 = 403.0\enh{N} \ \to\ m_i = \frac{403.0}{9.81} = \svar{41.1\enh{kg}}\\
+\rho_i &= \frac{m_i}{V_i} = \frac{41.1}{7.24\cdot 10^{-3}} = \svar{5680\enh{kg/m^3}}
+\end{align}
+
+\lfdel{d} Konstant fart betyr at summen av kreftene er null. Når ballongen er over vannet, har den ingen oppdrift
+lenger, men instrumentet har fortsatt sin:
+\begin{align}
+F = G_i + G_b - B_i = 403.0 + 0.8 - 73.1 = \svar{331\enh{N}}
+\end{align}
+Det er like mye som oppdriften ballongen hadde, fordi ballongen før bar akkurat denne lasten. Når også instrumentet er
+over vannet, forsvinner $B_i$:
+\begin{align}
+F = G_i + G_b = 403.0 + 0.8 = \svar{404\enh{N}}
+\end{align}
+
+% ---------------------------------------------------------------------
+\lfoppgave{3}{Ballasttanken}
+\kilde{uke 5, oppg. 16 og 3}
 \lfdel{a}
 \begin{align}
-p = p_0 + \rho g h = 101\,300 + 1030\cdot 9.81\cdot 40 = 101\,300 + 404\,172 = \svar{505\enh{kPa}}
+m = \rho V = 1030\cdot 4.0\cdot 3.0\cdot 2.5 = 30\,900\enh{kg} = \svar{30.9\text{ tonn}}
 \end{align}
-Det er $505.5/101.3 = \svar{5.0}$ ganger lufttrykket.
 
 \lfdel{b}
 \begin{align}
-V &= \pi r^2 L = \pi\cdot 0.15^2\cdot 0.80 = 0.0565\enh{m^3}\\
-B &= \rho_{\text{sjø}} V g = 1030\cdot 0.0565\cdot 9.81 = 571\enh{N}\\
-S &= m g - B = 90\cdot 9.81 - 571 = 883 - 571 = \svar{312\enh{N}}
+p &= p_0 + \rho g h = 101\,300 + 1030\cdot 9.81\cdot 2.5 = 101\,300 + 25\,261 = \svar{126.6\enh{kPa}}\\
+F &= \rho g h\cdot A = 25\,261\cdot 12 = \svar{303\enh{kN}}
 \end{align}
-
-\lfdel{c} Flottøren må gi en netto oppdrift (oppdrift minus egen tyngde) som er lik $S$:
-\begin{align}
-(\rho_{\text{sjø}} - \rho_{\text{skum}})\, V_f\, g &= S\\
-V_f &= \frac{311.5}{(1030 - 30)\cdot 9.81} = 0.0318\enh{m^3} = \svar{31.8\enh{L}}
-\end{align}
-
-\lfdel{d} Flottøren alene: oppdrift opp, egen tyngde og tau A ned.
-\begin{align}
-S_A = (\rho_{\text{sjø}} - \rho_{\text{skum}})\, V g = (1030 - 30)\cdot 0.060\cdot 9.81 = \svar{589\enh{N}}
-\end{align}
-Hydrofonen: $S_A$ og oppdrift opp, tyngde og tau B ned:
-\begin{align}
-S_A + B - m g - S_B = 0 \ \to\ S_B = 588.6 - 311.5 = \svar{277\enh{N}}
-\end{align}
-
-% ---------------------------------------------------------------------
-\lfoppgave{3}{Ballastvann}
-\lfdel{a}
-\begin{align}
-q = A_1 v_1 = 0.12^2\cdot 1.8 = 0.0259\enh{m^3/s} = \svar{25.9\enh{L/s}} = 0.0259\cdot 3600 = \svar{93.3\enh{m^3/h}}
-\end{align}
-
-\lfdel{b}
-\begin{align}
-v_2 = \frac{q}{A_2} = \frac{0.02592}{\pi\cdot 0.05^2} = \frac{0.02592}{7.85\cdot 10^{-3}} = \svar{3.30\enh{m/s}}
-\end{align}
+Det er nøyaktig tyngden til vannet, $m g = 30\,900\cdot 9.81 = 303\enh{kN}$, fordi veggene er loddrette.
 
 \lfdel{c}
 \begin{align}
-t = \frac{V}{q} = \frac{45}{0.02592} = 1736\enh{s} = \svar{28.9\enh{min}}
+F = \rho g h\cdot \pi r^2 = 25\,261\cdot\pi\cdot 0.25^2 = \svar{4.96\enh{kN}}
 \end{align}
 
-\lfdel{d} Bernoulli i samme høyde:
+\lfdel{d} Torricelli:
 \begin{align}
-p_1 - p_2 = \tfrac12\rho\,(v_2^2 - v_1^2) = \tfrac12\cdot 1030\,(3.30^2 - 1.8^2) = \svar{3.94\enh{kPa}}
+v &= \sqrt{2 g h} = \sqrt{2\cdot 9.81\cdot 2.5} = \svar{7.00\enh{m/s}}\\
+q &= A v = \pi\cdot 0.040^2\cdot 7.00 = 0.0352\enh{m^3/s} = \svar{35.2\enh{L/s}}\\
+t &= \frac{V}{q} = \frac{30}{0.0352} = 852\enh{s} \approx \svar{14\enh{min}}
 \end{align}
-Trykket er \svar{størst i kanalen}, der farten er minst.
+I virkeligheten tar det \svar{lengre tid}. Når vannstanden synker, blir utstrømningsfarten $\sqrt{2gh}$ mindre, og
+volumstrømmen avtar. (Det tar faktisk dobbelt så lang tid, omtrent $28\enh{min}$.)
 
 % ---------------------------------------------------------------------
 \lfoppgave{4}{Kasse på krengende dekk}
+\kilde{uke 3, oppg. 4 og uke 4, oppg. 20}
 \lfdel{a} Kassen står akkurat når $G_x = \mu_s N$, altså $m g\sin\theta = \mu_s m g\cos\theta$:
 \begin{align}
 \tan\theta = \mu_s = 0.35 \ \to\ \theta = \svar{19.3\degr}
@@ -328,6 +354,7 @@ Kontroll: $1.68 + 1.94 = 3.63\enh{kJ}$ (avrundet).
 
 % ---------------------------------------------------------------------
 \lfoppgave{5}{Propellen på prøvebenken}
+\kilde{uke 6, oppg. 2, 3 og 10}
 \lfdel{a} Navet er en massiv sylinder. Hvert blad er en stav med tyngdepunkt $d = 0.25 + 0.35 = 0.60\enh{m}$ fra aksen,
 så vi bruker Steiners sats:
 \begin{align}
@@ -356,67 +383,8 @@ E_{\text{rot}} &= \tfrac12 I\omega^2 = \tfrac12\cdot 33.9\cdot 31.4^2 = \svar{16
 Kontroll med energi: friksjonsarbeidet $\tau_f\theta = 7.11\cdot 2356 = 16.7\enh{kJ}$ er lik rotasjonsenergien.
 
 % ---------------------------------------------------------------------
-\lfoppgave{6}{Kranarm med hydraulisk sylinder}
-\lfdel{a} Moment om A (tyngden til armen virker $1.5\enh{m}$ fra A):
-\begin{align}
-F\cdot 0.50 &= 200\cdot 9.81\cdot 1.5 + 600\cdot 9.81\cdot 3.0 = 2943 + 17\,658 = 20\,601\enh{N\,m}\\
-F &= \frac{20\,601}{0.50} = \svar{41.2\enh{kN}}
-\end{align}
-
-\lfdel{b} Kraftsum loddrett, med $F_A$ positiv oppover:
-\begin{align}
-F_A + F - (200 + 600)\cdot 9.81 = 0 \ \to\ F_A = 7848 - 41\,202 = \svar{-33.4\enh{kN}}
-\end{align}
-Hengslet drar altså armen \svar{nedover} med $33.4\enh{kN}$. Sylinderen sitter nær hengslet og må skyve mye mer enn
-tyngden, så hengslet må holde igjen.
-
-\lfdel{c} Staven om enden pluss punktmassen:
-\begin{align}
-I &= \tfrac13 m L^2 + M L^2 = \tfrac13\cdot 200\cdot 3.0^2 + 600\cdot 3.0^2 = 600 + 5400 = \svar{6000\enh{kg\,m^2}}\\
-\alpha &= \frac{\tau}{I} = \frac{20\,601}{6000} = \svar{3.43\enh{rad/s^2}}\\
-a_{\text{klo}} &= \alpha L = 3.43\cdot 3.0 = \svar{10.3\enh{m/s^2}}
-\end{align}
-Gripekloen akselererer \emph{raskere} enn $g$, fordi armen også drar den ned. En last som bare hang løst i en vaier fra
-tuppen, ville falt fritt med $g$, og vaieren ville blitt slakk.
-
-\lfdel{d} Etter $30\degr$ har tyngdepunktet til armen sunket $1.5\sin 30\degr = 0.75\enh{m}$, og gripekloen
-$3.0\sin 30\degr = 1.5\enh{m}$:
-\begin{align}
-\Delta E_p &= 200\cdot 9.81\cdot 0.75 + 600\cdot 9.81\cdot 1.5 = 1472 + 8829 = 10\,301\enh{J}\\
-\tfrac12 I\omega^2 = \Delta E_p \ \to\ \omega &= \sqrt{\frac{2\cdot 10\,301}{6000}} = \svar{1.85\enh{rad/s}}\\
-v_{\text{klo}} &= \omega L = 1.85\cdot 3.0 = \svar{5.56\enh{m/s}}
-\end{align}
-
-% ---------------------------------------------------------------------
-\lfoppgave{7}{Ballasttanken}
-\lfdel{a}
-\begin{align}
-m = \rho V = 1030\cdot 4.0\cdot 3.0\cdot 2.5 = 30\,900\enh{kg} = \svar{30.9\text{ tonn}}
-\end{align}
-
-\lfdel{b}
-\begin{align}
-p &= p_0 + \rho g h = 101\,300 + 1030\cdot 9.81\cdot 2.5 = 101\,300 + 25\,261 = \svar{126.6\enh{kPa}}\\
-F &= \rho g h\cdot A = 25\,261\cdot 12 = \svar{303\enh{kN}}
-\end{align}
-Det er nøyaktig tyngden til vannet, $m g = 30\,900\cdot 9.81 = 303\enh{kN}$, fordi veggene er loddrette.
-
-\lfdel{c}
-\begin{align}
-F = \rho g h\cdot \pi r^2 = 25\,261\cdot\pi\cdot 0.25^2 = \svar{4.96\enh{kN}}
-\end{align}
-
-\lfdel{d} Torricelli:
-\begin{align}
-v &= \sqrt{2 g h} = \sqrt{2\cdot 9.81\cdot 2.5} = \svar{7.00\enh{m/s}}\\
-q &= A v = \pi\cdot 0.040^2\cdot 7.00 = 0.0352\enh{m^3/s} = \svar{35.2\enh{L/s}}\\
-t &= \frac{V}{q} = \frac{30}{0.0352} = 852\enh{s} \approx \svar{14\enh{min}}
-\end{align}
-I virkeligheten tar det \svar{lengre tid}. Når vannstanden synker, blir utstrømningsfarten $\sqrt{2gh}$ mindre, og
-volumstrømmen avtar. (Det tar faktisk dobbelt så lang tid, omtrent $28\enh{min}$.)
-
-% ---------------------------------------------------------------------
-\lfoppgave{8}{Lastebommen}
+\lfoppgave{6}{Lastebommen}
+\kilde{uke 7, oppg. 9 og 11}
 \lfdel{a} Moment om A. Bare den loddrette komponenten av vaierkraften, $S\sin 30\degr$, har arm ($4.0\enh{m}$):
 \begin{align}
 S\sin 30\degr\cdot 4.0 &= 150\cdot 9.81\cdot 2.0 + 500\cdot 9.81\cdot 4.0 = 2943 + 19\,620 = 22\,563\enh{N\,m}\\
@@ -435,15 +403,68 @@ Hengslet skyver altså bommen ut fra masta. Kraften er $\sqrt{9770^2 + 736^2} = 
 15\,000\cdot 0.50\cdot 4.0 = 2943 + m\cdot 9.81\cdot 4.0 \ \to\ m = \frac{30\,000 - 2943}{39.24} = \svar{690\enh{kg}}
 \end{align}
 
+% ---------------------------------------------------------------------
+\lfoppgave{7}{Venturimåler i kjølevannet}
+\kilde{uke 5, oppg. 13}
+\lfdel{a} Arealene er $A_1 = \pi\cdot 0.050^2 = 7.85\cdot 10^{-3}\enh{m^2}$ og
+$A_2 = \pi\cdot 0.025^2 = 1.96\cdot 10^{-3}\enh{m^2}$.
+\begin{align}
+v_1 &= \frac{q}{A_1} = \frac{0.018}{7.85\cdot 10^{-3}} = \svar{2.29\enh{m/s}}\\
+v_2 &= \frac{q}{A_2} = \frac{0.018}{1.96\cdot 10^{-3}} = \svar{9.17\enh{m/s}}
+\end{align}
+
+\lfdel{b} Bernoulli, vannrett rør:
+\begin{align}
+p_1 - p_2 = \tfrac12\rho\,(v_2^2 - v_1^2) = \tfrac12\cdot 1030\,(9.17^2 - 2.29^2) = \svar{40.6\enh{kPa}}
+\end{align}
+
+\lfdel{c} Vi bruker venturiformelen med arealforholdet $r_A = A_2/A_1 = 0.25$:
+\begin{align}
+q &= A_2\sqrt{\frac{2\,\Delta p}{(1 - r_A^2)\,\rho}} = 1.96\cdot 10^{-3}\sqrt{\frac{2\cdot 25\,000}{(1 - 0.25^2)\cdot 1030}}\\
+  &= 1.96\cdot 10^{-3}\cdot 7.20 = 0.0141\enh{m^3/s} = \svar{14.1\enh{L/s}}
+\end{align}
+Kontroll: Trykkforskjellen er proporsjonal med $q^2$, så $18\sqrt{25/40.6} = 14.1\enh{L/s}$.
+
+% ---------------------------------------------------------------------
+\lfoppgave{8}{Helikopterløft}
+\kilde{uke 3, oppg. 9 og 1}
+\lfdel{a} Kurven og personen har samlet masse $m = 140\enh{kg}$. Vi velger positiv retning oppover. Newtons 2.\ lov:
+\begin{align}
+S - mg = ma \ \to\ S = m(g + a) = 140\cdot (9.81 + 0.80) = \svar{1.49\enh{kN}}
+\end{align}
+
+\lfdel{b} På personen virker tyngden $G$ nedover og normalkraften $N$ fra kurven oppover:
+\begin{align}
+G &= 80\cdot 9.81 = \svar{785\enh{N}}\\
+N - G = m_p a \ \to\ N &= m_p (g + a) = 80\cdot 10.61 = \svar{849\enh{N}}
+\end{align}
+Det vi kjenner som vår egen vekt, er normalkraften fra underlaget. Den er nå større enn tyngden, fordi underlaget også
+må gi personen akselerasjon oppover. Derfor føler personen seg tyngre.
+
+\lfdel{c} På kurven virker tyngden $mg$ ned, vaierkraften $S$ skrått opp og framover, og luftmotstanden $L$ bakover.
+Loddrett er det ingen akselerasjon:
+\begin{align}
+S\cos 12\degr = mg \ \to\ S = \frac{140\cdot 9.81}{\cos 12\degr} = \svar{1.40\enh{kN}}
+\end{align}
+Vannrett gir Newtons 2.\ lov
+\begin{align}
+S\sin 12\degr - L = ma \ \to\ L = 1404\cdot \sin 12\degr - 140\cdot 1.5 = 291.9 - 210 = \svar{82\enh{N}}
+\end{align}
+
+\lfdel{d}
+\begin{align}
+S_{\max} - mg = m a_{\max} \ \to\ a_{\max} = \frac{2500}{140} - 9.81 = \svar{8.0\enh{m/s^2}}
+\end{align}
+
 \begin{kortsvar}
-1 & a) $1.92\enh{s}$, $18.8\enh{m/s}$ \quad b) $141\enh{J}$ \quad c) nei, $13.0\enh{m}$; $18.0\enh{m/s}$ \quad d) $1.5\enh{s}$, $6.96\enh{m}$, på vei ned\\
-2 & a) $505\enh{kPa}$, 5.0 ganger \quad b) $312\enh{N}$ \quad c) $31.8\enh{L}$ \quad d) $S_A = 589\enh{N}$, $S_B = 277\enh{N}$\\
-3 & a) $25.9\enh{L/s}$, $93.3\enh{m^3/h}$ \quad b) $3.30\enh{m/s}$ \quad c) $28.9\enh{min}$ \quad d) $3.94\enh{kPa}$, størst i kanalen\\
+1 & a) $1.92\enh{s}$, $18.8\enh{m/s}$ \quad b) $141\enh{J}$ \quad c) nei, $13.0\enh{m}$; $18.0\enh{m/s}$ \quad d) $13.9\enh{m}$\\
+2 & a) $0.081\enh{kg}$, $33.7\enh{kg}$ \quad b) $S = 330\enh{N}$ \quad c) $41.1\enh{kg}$, $5680\enh{kg/m^3}$ \quad d) $331\enh{N}$ og $404\enh{N}$\\
+3 & a) $30.9$ tonn \quad b) $126.6\enh{kPa}$, $303\enh{kN}$ \quad c) $4.96\enh{kN}$ \quad d) $7.00\enh{m/s}$, $35.2\enh{L/s}$, ca.\ $14\enh{min}$, lengre\\
 4 & a) $19.3\degr$ \quad b) $259\enh{N}$ \quad c) $1.92\enh{m/s^2}$, $3.67\enh{m/s}$ \quad d) $3.63\enh{kJ}$ $= 1.68\enh{kJ} + 1.94\enh{kJ}$\\
 5 & a) $33.9\enh{kg\,m^2}$ \quad b) $1.57\enh{rad/s^2}$, $53.3\enh{N\,m}$ \quad c) $16.7\enh{kJ}$, 50 omdr. \quad d) $7.1\enh{N\,m}$, 375 omdr.\\
-6 & a) $41.2\enh{kN}$ \quad b) $33.4\enh{kN}$ nedover \quad c) $6000\enh{kg\,m^2}$, $3.43\enh{rad/s^2}$, $10.3\enh{m/s^2}$ \quad d) $1.85\enh{rad/s}$, $5.56\enh{m/s}$\\
-7 & a) $30.9$ tonn \quad b) $126.6\enh{kPa}$, $303\enh{kN}$ \quad c) $4.96\enh{kN}$ \quad d) $7.00\enh{m/s}$, $35.2\enh{L/s}$, ca.\ $14\enh{min}$, lengre\\
-8 & a) $11.3\enh{kN}$ \quad b) $9.77\enh{kN}$ bort fra masta, $736\enh{N}$ opp \quad c) $690\enh{kg}$\\
+6 & a) $11.3\enh{kN}$ \quad b) $9.77\enh{kN}$ bort fra masta, $736\enh{N}$ opp \quad c) $690\enh{kg}$\\
+7 & a) $2.29\enh{m/s}$, $9.17\enh{m/s}$ \quad b) $40.6\enh{kPa}$ \quad c) $14.1\enh{L/s}$\\
+8 & a) $1.49\enh{kN}$ \quad b) $G = 785\enh{N}$, $N = 849\enh{N}$ \quad c) $S = 1.40\enh{kN}$, $L = 82\enh{N}$ \quad d) $8.0\enh{m/s^2}$\\
 \end{kortsvar}
 \fi
 

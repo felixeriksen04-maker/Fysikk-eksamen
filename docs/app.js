@@ -197,7 +197,10 @@
       var n = e.oppgaver.filter(function (o) { return erFerdig(e.nr, o.nr); }).length;
       eksListe.appendChild(el('li', null, [
         el('a', { class: 'valg', href: lenke(e.nr), 'aria-current': valgt ? 'page' : null }, [
-          el('span', { class: 'valg-tittel', text: 'Prøveeksamen ' + e.nr }),
+          el('span', { class: 'valg-tekst' }, [
+            el('span', { class: 'valg-tittel', text: 'Prøveeksamen ' + e.nr }),
+            e.fokusKort ? el('span', { class: 'valg-under', text: e.fokusKort }) : null
+          ]),
           el('span', { class: 'valg-meta', text: n + '/' + e.oppgaver.length + ' ferdig' })
         ])
       ]));
@@ -308,7 +311,8 @@
     main.appendChild(el('section', { class: 'kort eks-hode', 'aria-labelledby': 'side-tittel' }, [
       el('div', null, [
         el('h2', { id: 'side-tittel', tabindex: '-1', text: 'Prøveeksamen ' + e.nr }),
-        el('p', { class: 'dempet', text: '5 timer · ' + e.oppgaver.length + ' oppgaver · ' + stjerner + ' med stjernenivå (*)' })
+        el('p', { class: 'dempet', text: '5 timer · ' + e.oppgaver.length + ' oppgaver · ' + stjerner + ' med stjernenivå (*)' }),
+        e.fokus ? el('p', { class: 'fokus' }, [el('strong', { text: e.fokusKort + '. ' }), e.fokus]) : null
       ]),
       el('div', { class: 'knapperad' }, [
         el('a', { class: 'knapp knapp-omriss', href: pdf, target: '_blank', rel: 'noopener' }, [ikon('pdf'), 'Oppgavesett (PDF)']),
@@ -326,7 +330,8 @@
         el('th', { scope: 'row' }, [el('span', { class: 'nr', text: String(x.nr) })]),
         el('td', null, [
           el('a', { href: lenke(e.nr, x.nr), 'aria-current': valgt ? 'true' : null, text: x.tittel }),
-          x.stjerne ? el('span', { class: 'stj', text: ' (*)' }) : null
+          x.stjerne ? el('span', { class: 'stj', text: ' (*)' }) : null,
+          x.kilde ? el('span', { class: 'kilde-linje', text: 'Variant av ' + x.kilde }) : null
         ]),
         el('td', { class: 'kol-tema', text: stor(x.tema) }),
         el('td', { class: 'kol-uke', text: x.uker.join(', ') }),
@@ -424,7 +429,8 @@
           el('span', { class: 'brikke', text: 'Vekt ' + o.vekt + ' %' }),
           el('span', { class: 'brikke', text: ukeTekst(o.uker) }),
           el('span', { class: 'brikke', text: stor(o.tema) }),
-          o.stjerne ? el('span', { class: 'brikke brikke-stj', text: o.helStjerne ? '(*) hele oppgaven' : '(*) noen deloppgaver' }) : null
+          o.stjerne ? el('span', { class: 'brikke brikke-stj', text: o.helStjerne ? '(*) hele oppgaven' : '(*) noen deloppgaver' }) : null,
+          o.kilde ? el('span', { class: 'brikke brikke-kilde', text: 'Variant av ' + o.kilde }) : null
         ])
       ]),
       el('p', { class: 'intro', html: o.introHtml }),
@@ -467,6 +473,7 @@
           el('span', { class: 'kicker', text: 'Prøveeksamen ' + x.e.nr + ' · Oppgave ' + x.o.nr }),
           el('span', { class: 'tema-kort-tittel', text: x.o.tittel }),
           el('span', { class: 'dempet', text: stor(x.o.tema) + ' · vekt ' + x.o.vekt + ' %' + (x.o.stjerne ? ' · (*)' : '') }),
+          x.o.kilde ? el('span', { class: 'kilde-linje', text: 'Variant av ' + x.o.kilde }) : null,
           ferdig ? el('span', { class: 'status ferdig' }, [ikon('hake', 16), 'Ferdig']) : el('span', { class: 'status', text: 'Ikke gjort ennå' })
         ])
       ]);

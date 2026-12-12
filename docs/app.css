@@ -241,3 +241,7 @@ tr.valgt .nr { background: var(--teal); color: #FFFFFF; }
   .fasit[hidden] { display: none; }
   body { background: #FFFFFF; }
 }
+/* Hva oppgaven er en variant av */
+.brikke-kilde { background: #e0f2fe; color: #0c4a6e; }
+.kilde-linje { display: block; margin-top: 2px; font-size: 13px; color: var(--dempet); line-height: 1.3; }
+.fokus { margin: 6px 0 0; font-size: 15px; line-height: 1.5; max-width: 60ch; }

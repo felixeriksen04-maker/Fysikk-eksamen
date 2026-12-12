@@ -5,14 +5,14 @@
 \begin{document}
 
 \forside{%
-1 & Sonarbøye fra helikopter (fritt fall og oppdrift) & uke 1, 4, 5 & 16\,\%\\
-2 & Flytebrygga (oppdrift) & uke 2, 5 & 12\,\%\\
-3 & Bunkring (strømning og trykk) & uke 5 & 10\,\%\\
-4 & Container på slippen (skråplan, friksjon og energi) & uke 3, 4 & 16\,\%\\
-5 & Svingbar davit (rotasjon) & uke 6 & 14\,\%\\
-6 & Landgangen (statikk) & uke 7 & 14\,\%\\
-7 & Fartsloggen (Bernoulli og kinematikk) & uke 1, 5 & 10\,\%\\
-8 & Bjelke med utkraging (statikk) & uke 7 & 8\,\%\\}
+1 & Sonarbøye fra helikopter (fritt fall og oppdrift) & uke 1, 4, 5 & 16\,\% & eksamen 2025, oppgave 1\\
+2 & Merkebøye ved innseilingen (oppdrift og trykk) & uke 2, 5 & 12\,\% & eksamen 2025, oppgave 2 og uke 5, oppg. 8\\
+3 & Kranarm med hydraulisk sylinder (statikk og rotasjon) & uke 6, 7 & 16\,\% & eksamen 2025, oppgave 3\\
+4 & Container på slippen (skråplan, friksjon og vinsj) & uke 3, 4, 6 & 14\,\% & eksamen 2025, oppgave 4 og uke 6, oppg. 17 d--f\\
+5 & Fartøyet snur (rotasjon og Bernoulli) & uke 5, 6 & 10\,\% & uke 6, oppg. 15 og eksamen 2025, oppgave 5\\
+6 & Bjelke med utkraging (statikk) & uke 7 & 8\,\% & eksamen 2025, oppgave 6 og uke 7, oppg. 3\\
+7 & Bunkring (strømning og trykk) & uke 5 & 10\,\% & eksamen 2025, oppgave 7\\
+8 & Svingbar davit (rotasjon) & uke 6 & 14\,\% & uke 6, oppg. 2 og 10\\}
 
 % =====================================================================
 \oppgave{Sonarbøye fra helikopter}{16}
@@ -44,46 +44,71 @@ svever i vannet. Hvor stort volum må ballongen ha?
 \end{deloppg}
 
 % =====================================================================
-\oppgave{Flytebrygga}{12}
-En flytebrygge i en småbåthavn er en rettvinklet kasse med lengde $6.0\enh{m}$, bredde $2.5\enh{m}$ og høyde
-$0.60\enh{m}$. Når brygga er tom, stikker den $0.20\enh{m}$ dypt i sjøvannet ($1030\enh{kg/m^3}$).
+\oppgave{Merkebøye ved innseilingen}{12}
+En merkebøye ved innseilingen til havna har form som en loddrett sylinder med diameter $1.2\enh{m}$ og høyde $2.0\enh{m}$.
+Massen til bøyen er $600\enh{kg}$. Bøyen er festet til et lodd på bunnen med en kjetting. Massetettheten til sjøvannet er
+$1030\enh{kg/m^3}$, og lufttrykket er $101.3\enh{kPa}$. Se bort fra massen og oppdriften til kjettingen.
 \begin{center}
-\begin{tikzpicture}[scale=0.9,>={Stealth[length=2.5mm]}]
-  \fill[blue!10] (-1,-1.2) rectangle (7,0);
-  \draw[blue!60!black,thick,decorate,decoration={snake,amplitude=0.5mm,segment length=4mm}] (-1,0) -- (7,0);
-  \draw[thick,fill=brown!35] (0,-0.4) rectangle (6,0.8);
-  \draw[|<->|] (6.3,-0.4) -- (6.3,0) node[midway,right,fill=white,inner sep=1pt] {\small $0.20\enh{m}$};
-  \draw[|<->|] (-0.3,-0.4) -- (-0.3,0.8) node[pos=0.7,left,fill=white,inner sep=1pt] {\small $0.60\enh{m}$};
-  \draw[|<->|] (0,1.1) -- (6,1.1) node[midway,above] {\small $6.0\enh{m}$};
+\begin{tikzpicture}[scale=0.75,>={Stealth[length=2.5mm]}]
+  \fill[blue!10] (-3.5,-4.2) rectangle (3.5,0);
+  \draw[blue!60!black,thick,decorate,decoration={snake,amplitude=0.5mm,segment length=4mm}] (-3.5,0) -- (3.5,0);
+  \fill[pattern=north east lines,pattern color=gray] (-3.5,-4.5) rectangle (3.5,-4.2);
+  \draw[thick] (-3.5,-4.2) -- (3.5,-4.2);
+  \draw[thick,fill=red!55] (-0.6,-0.52) rectangle (0.6,1.48);
+  \draw[thick,decorate,decoration={coil,aspect=0,segment length=2.5mm,amplitude=0.6mm}] (0,-0.52) -- (0,-3.8);
+  \draw[thick,fill=gray!60] (-0.35,-4.2) rectangle (0.35,-3.8);
+  \node[right] at (0.15,-2.2) {\small kjetting};
+  \draw[|<->|] (-0.6,1.85) -- (0.6,1.85) node[midway,above] {$1.2\enh{m}$};
+  \draw[|<->|] (1.0,-0.52) -- (1.0,1.48) node[midway,right] {$2.0\enh{m}$};
+  \node[left] at (-0.7,0.5) {\small bøye};
 \end{tikzpicture}
 \end{center}
 \begin{deloppg}
-\item Hvor stor masse har brygga?
-\item Hva er den midlere massetettheten til brygga?
-\item Av sikkerhetshensyn skal dypgangen ikke være mer enn $0.50\enh{m}$. Hvor mange personer med masse $80\enh{kg}$
-kan stå på brygga samtidig?
+\item Ved lavvann er kjettingen slakk. Hvor dypt stikker bøyen da i vannet?
+\item Hvor stort er trykket mot bunnen av bøyen ved lavvann? Oppgi både absolutt trykk og overtrykk.
 \end{deloppg}
-Ved stormflo blir brygga trukket ned av fire loddrette kjettinger som fester den til bunnen. Dypgangen blir da
-$0.45\enh{m}$.
+Ved høyvann er kjettingen for kort, og bøyen blir trukket ned slik at den stikker $1.10\enh{m}$ dypt.
 \begin{deloppg}[resume]
-\item \stj Hvor stor er kraften i hver kjetting? Anta at kjettingene deler lasten likt.
+\item Hvor stor er kraften i kjettingen ved høyvann? (Anta at kjettingen står loddrett.)
+\item \stj Kjettingen ryker ved høyvann. Hva er akselerasjonen til bøyen i det første øyeblikket? Se bort fra
+vannmotstanden. Kommenter svaret.
 \end{deloppg}
 
 % =====================================================================
-\oppgave{Bunkring}{10}
-Et skip bunkrer diesel med massetetthet $850\enh{kg/m^3}$. Dieselen pumpes gjennom en slange med indre diameter
-$10\enh{cm}$, og volumstrømmen er $60\enh{m^3/h}$. Lufttrykket er $101.3\enh{kPa}$.
+\oppgave{Kranarm med hydraulisk sylinder}{16}
+En kranarm om bord er $3.0\enh{m}$ lang, har masse $200\enh{kg}$ og kan regnes som en jevn stav. Armen er hengslet i
+A i den venstre enden og holdes vannrett av en hydraulisk sylinder som skyver loddrett oppover på armen
+$0.50\enh{m}$ fra A. Ytterst på armen er det boltet fast en gripeklo med masse $600\enh{kg}$, som kan regnes som en
+punktmasse.
+\begin{center}
+\begin{tikzpicture}[scale=1.3,>={Stealth[length=2.5mm]}]
+  \fill[pattern=north east lines,pattern color=gray] (-0.5,-1.4) rectangle (0,0.6);
+  \draw[thick] (0,-1.4) -- (0,0.6);
+  \draw[thick,fill=gray!20] (0,-0.08) rectangle (3.0,0.08);
+  \fill (0,0) circle (2pt); \node[below right] at (0,-0.08) {A};
+  \draw[thick,fill=gray!40] (0.42,-1.4) rectangle (0.58,-0.6);
+  \draw[thick] (0.5,-0.6) -- (0.5,-0.08);
+  \draw[->,very thick] (0.5,-0.55) -- (0.5,-0.1) node[pos=0,below right] {\small $F$};
+  \draw[thick,fill=gray!60] (2.85,-0.08) -- (3.15,-0.08) -- (3.25,-0.45) -- (2.75,-0.45) -- cycle;
+  \node[right] at (3.25,-0.3) {\small gripeklo};
+  \draw[|<->|] (0,0.35) -- (0.5,0.35) node[right] {\small $0.50\enh{m}$};
+  \draw[|<->|] (0,0.85) -- (3.0,0.85) node[midway,above] {\small $3.0\enh{m}$};
+\end{tikzpicture}
+\end{center}
 \begin{deloppg}
-\item Hvor stor fart har dieselen i slangen?
-\item Skipet skal ta om bord $42\enh{m^3}$. Hvor lang tid tar bunkringen? Tanken har grunnflate
-$3.0\enh{m}\times 5.0\enh{m}$ og loddrette vegger. Hvor høyt står dieselen i tanken etterpå?
-\item Tanken er luftet til friluft. Hvor stort er trykket i bunnen av tanken etter bunkringen?
-\item Slangen ender i et munnstykke med indre diameter $6.0\enh{cm}$. Hvor stor er farten i munnstykket, og hvor stor
-er trykkforskjellen mellom slangen og munnstykket? Anta at de ligger i samme høyde.
+\item Hvor stor kraft må sylinderen skyve med for å holde armen i ro?
+\item Hvor stor er kraften fra hengslet i A på armen, og hvilken retning har den?
+\end{deloppg}
+En hydraulikkslange ryker, og sylinderen mister kraften momentant.
+\begin{deloppg}[resume]
+\item Finn treghetsmomentet til armen med gripekloen om A, og vinkelakselerasjonen i det første øyeblikket. Hvor
+stor er akselerasjonen til gripekloen? Kommenter svaret.
+\item \stj Bruk energibevaring til å finne vinkelfarten til armen og farten til gripekloen når armen har rotert
+$30\degr$ nedover.
 \end{deloppg}
 
 % =====================================================================
-\oppgave{Container på slippen}{16}
+\oppgave{Container på slippen}{14}
 En container med masse $800\enh{kg}$ skal dras opp en slipp av tre som heller $18\degr$. En vinsj på toppen drar i
 en vaier som er parallell med slippen. Den statiske friksjonskoeffisienten mellom containeren og slippen er $0.90$,
 og den kinetiske er $0.60$.
@@ -109,9 +134,80 @@ i høyden på $30\enh{s}$.
 \begin{deloppg}[resume]
 \item Hvor lang er strekningen langs slippen, og hvor stor er akselerasjonen? Hvor stor er kraften i vaieren?
 \item Hvor mye øker den potensielle energien til containeren, og hvor mye arbeid gjør friksjonen?
-\item \stj En annen vinsj kan dra med høyst $7.0\enh{kN}$. Vis at den ikke klarer å sette containeren i bevegelse fra
-ro, men at den klarer å holde den i bevegelse når den først glir. Hvor stor akselerasjon kan den da gi
-containeren?
+\end{deloppg}
+Neste gang skal containeren dras opp med konstant fart, uten akselerasjon. Den skal fremdeles løftes $8.0\enh{m}$ i
+høyden på $30\enh{s}$. Vinsjtrommelen som vaieren kveiles opp på, har diameter $30\enh{cm}$.
+\begin{deloppg}[resume]
+\item \stj Hvilken fart skal containeren dras med, og hvor mange omdreininger per minutt går vinsjtrommelen? Hvor stort
+dreiemoment virker på trommelen fra vaieren?
+\end{deloppg}
+
+% =====================================================================
+\oppgave{Fartøyet snur}{10}
+Et stort fartøy endrer kursen med $90\degr$ i løpet av $15\enh{s}$. Med hensyn til denne rotasjonen har fartøyet et
+treghetsmoment på $1.5\cdot 10^{8}\enh{kg\,m^2}$. Roret sitter $55\enh{m}$ fra rotasjonsaksen. Anta at rotasjonen
+starter fra ro, og at vinkelfarten øker jevnt. Se bort fra vannmotstanden mot rotasjonen. Massetettheten til sjøvann
+er $1030\enh{kg/m^3}$.
+\begin{center}
+\begin{tikzpicture}[scale=0.85,>={Stealth[length=2.5mm]}]
+  \draw[thick,fill=gray!15] (-3.2,-0.7) -- (2.6,-0.7) .. controls (3.8,-0.6) and (4.4,-0.2) .. (4.7,0)
+     .. controls (4.4,0.2) and (3.8,0.6) .. (2.6,0.7) -- (-3.2,0.7) -- cycle;
+  \fill (0,0) circle (2pt); \node[above] at (0,0.05) {\small akse};
+  \draw[very thick] (-3.2,0) -- (-3.75,0.18);
+  \node[left] at (-3.8,0.25) {\small ror};
+  \draw[->,very thick,red!70!black] (-3.5,-0.05) -- (-3.5,-1.4) node[below] {$F$};
+  \draw[|<->|] (-3.5,1.1) -- (0,1.1) node[midway,above] {\small $55\enh{m}$};
+  \draw[->] (1.6,1.2) arc (60:20:1.4); \node at (2.6,1.3) {\small $\omega$};
+\end{tikzpicture}
+\end{center}
+\begin{deloppg}
+\item Hvor stor vinkelakselerasjon trengs? Hvor stort dreiemoment og hvor stor resulterende kraft må det da være ved
+roret?
+\item Anta at kraften på roret er $40\enh{kN}$ og at roret har et areal på $4.0\enh{m^2}$. Hvor stor er
+trykkforskjellen mellom de to sidene av roret? På hvilken side er trykket størst? Lag en skisse.
+\item I en annen manøver er trykkforskjellen over roret $80\enh{kPa}$. Vannet på den ene siden av roret har farten
+$9.0\enh{m/s}$ langs roret, og det er den siden der trykket er størst. Hva er farten på den andre siden?
+\item \stj Fartøyet går med $12$ knop (1 knop $= 0.514\enh{m/s}$). På den ene siden av roret er strømningsfarten
+tilnærmet lik farten til fartøyet. Hvor mange prosent større må strømningsfarten på den andre siden være for å gi
+trykkforskjellen fra b)?
+\end{deloppg}
+
+% =====================================================================
+\oppgave{Bjelke med utkraging}{8}
+En bjelke er $6.0\enh{m}$ lang og hviler på to lagre: A ligger $1.0\enh{m}$ fra den venstre enden og B
+$1.0\enh{m}$ fra den høyre enden. Bjelken er belastet som vist på figuren.
+\begin{center}
+\begin{tikzpicture}[scale=1.0,>={Stealth[length=2.5mm]}]
+  \draw[thick,fill=gray!20] (0,0) rectangle (6,0.2);
+  \draw[->,very thick] (0,1.4) -- (0,0.22) node[pos=0,above] {$4.0\enh{kN}$};
+  \draw[->,very thick] (3,1.4) -- (3,0.22) node[pos=0,above] {$10\enh{kN}$};
+  \draw[->,very thick] (6,1.4) -- (6,0.22) node[pos=0,above] {$6.0\enh{kN}$};
+  \draw[thick] (1,0) -- (0.78,-0.4) -- (1.22,-0.4) -- cycle;
+  \draw[thick] (5,0) -- (4.78,-0.4) -- (5.22,-0.4) -- cycle;
+  \fill[pattern=north east lines] (0.6,-0.55) rectangle (1.4,-0.4);
+  \fill[pattern=north east lines] (4.6,-0.55) rectangle (5.4,-0.4);
+  \node[left] at (0.75,-0.25) {A}; \node[right] at (5.25,-0.25) {B};
+  \foreach \a/\b/\t in {0/1/1.0,1/3/2.0,3/5/2.0,5/6/1.0} \draw[|<->|,gray] (\a,-0.95) -- (\b,-0.95) node[midway,below,black] {\small $\t\enh{m}$};
+\end{tikzpicture}
+\end{center}
+\begin{deloppg}
+\item Se bort fra tyngden til bjelken. Finn kreftene fra lagrene A og B.
+\item Bjelken har tyngde $3.0\enh{kN}$ med tyngdepunktet på midten. Finn kreftene fra lagrene nå.
+\item \stj Lasten i den høyre enden økes. Hvor stor kan den bli før bjelken begynner å løfte seg fra lageret i A?
+Ta med tyngden til bjelken.
+\end{deloppg}
+
+% =====================================================================
+\oppgave{Bunkring}{10}
+Et skip bunkrer diesel med massetetthet $850\enh{kg/m^3}$. Dieselen pumpes gjennom en slange med indre diameter
+$10\enh{cm}$, og volumstrømmen er $60\enh{m^3/h}$. Lufttrykket er $101.3\enh{kPa}$.
+\begin{deloppg}
+\item Hvor stor fart har dieselen i slangen?
+\item Skipet skal ta om bord $42\enh{m^3}$. Hvor lang tid tar bunkringen? Tanken har grunnflate
+$3.0\enh{m}\times 5.0\enh{m}$ og loddrette vegger. Hvor høyt står dieselen i tanken etterpå?
+\item Tanken er luftet til friluft. Hvor stort er trykket i bunnen av tanken etter bunkringen?
+\item Slangen ender i et munnstykke med indre diameter $6.0\enh{cm}$. Hvor stor er farten i munnstykket, og hvor stor
+er trykkforskjellen mellom slangen og munnstykket? Anta at de ligger i samme høyde.
 \end{deloppg}
 
 % =====================================================================
@@ -143,75 +239,6 @@ og bremses jevnt til ro de siste $45\degr$.
 \item \stj Ved en feil blir armen nødstoppet når den har størst vinkelfart, og den stopper på $3.0\degr$. Hvor stort
 dreiemoment må bremsen gi?
 \end{deloppg}
-
-% =====================================================================
-\oppgave{Landgangen}{14}
-En landgang mellom skipet og kaia er $6.0\enh{m}$ lang og har masse $120\enh{kg}$ med tyngdepunktet på midten.
-Den hviler på en støtte A på skipet og en støtte B på kaia, i hver sin ende. Støttene gir bare loddrette krefter.
-En person med masse $90\enh{kg}$ går over landgangen.
-\begin{center}
-\begin{tikzpicture}[scale=1.0,>={Stealth[length=2.5mm]}]
-  \draw[thick,fill=gray!20] (0,0) rectangle (6,0.15);
-  \draw[thick] (0,0) -- (-0.22,-0.4) -- (0.22,-0.4) -- cycle;
-  \draw[thick] (6,0) -- (5.78,-0.4) -- (6.22,-0.4) -- cycle;
-  \fill[pattern=north east lines] (-0.4,-0.55) rectangle (0.4,-0.4);
-  \fill[pattern=north east lines] (5.6,-0.55) rectangle (6.4,-0.4);
-  \node[left] at (-0.25,-0.2) {A}; \node[right] at (6.25,-0.2) {B};
-  \node[below] at (0,-0.55) {\small skip}; \node[below] at (6,-0.55) {\small kai};
-  \draw[thick] (1.85,0.15) -- (2.0,0.75) -- (2.15,0.15);
-  \draw[thick] (2.0,0.75) -- (2.0,1.35); \draw[thick] (1.75,0.95) -- (2.0,1.25) -- (2.25,0.95);
-  \draw[thick,fill=white] (2.0,1.52) circle (0.17);
-  \draw[|<->|] (0,-1.1) -- (2,-1.1) node[midway,below] {\small $2.0\enh{m}$};
-  \draw[|<->|] (0,-1.7) -- (6,-1.7) node[midway,below] {\small $6.0\enh{m}$};
-\end{tikzpicture}
-\end{center}
-\begin{deloppg}
-\item Personen står $2.0\enh{m}$ fra A. Hvor store krefter virker fra støttene A og B?
-\item Hvor står personen når kraften i B er størst? Hvor stor er kraften i B da?
-\item Støtten A tåler en kraft på høyst $1.5\enh{kN}$. Hvor stor masse kan en person ha som står $1.0\enh{m}$ fra
-A?
-\item \stj Ved lavvann heller landgangen $20\degr$, med A høyest. Personen står igjen $2.0\enh{m}$ fra A, målt langs
-landgangen. Hvor store blir kreftene i A og B nå? Forklar.
-\end{deloppg}
-
-% =====================================================================
-\oppgave{Fartsloggen}{10}
-Fartsloggen på et fartøy er et pitotrør som måler differansen mellom trykket i en åpning som peker forover (der
-vannet stopper opp) og det statiske trykket i vannet. Da er $\Delta p = \tfrac12\rho v^2$, der $v$ er farten
-gjennom vannet. Massetettheten til sjøvann er $1030\enh{kg/m^3}$, og 1 knop $= 0.514\enh{m/s}$.
-\begin{deloppg}
-\item Loggen viser en trykkforskjell på $4.5\enh{kPa}$. Hvor stor er farten i m/s og i knop?
-\item Fartøyet akselererer jevnt fra denne farten til $14$ knop på $3.0\enh{min}$. Finn akselerasjonen og hvor langt
-fartøyet går mens det akselererer.
-\item Hvor stor trykkforskjell måler loggen ved $14$ knop?
-\item \stj Loggen måler farten gjennom vannet. Fartøyet holder $14$ knop gjennom vannet rett mot en strøm på
-$1.5$ knop. Hvor lang tid bruker det på $10$ nautiske mil over grunnen?
-\end{deloppg}
-
-% =====================================================================
-\oppgave{Bjelke med utkraging}{8}
-En bjelke er $6.0\enh{m}$ lang og hviler på to lagre: A ligger $1.0\enh{m}$ fra den venstre enden og B
-$1.0\enh{m}$ fra den høyre enden. Bjelken er belastet som vist på figuren.
-\begin{center}
-\begin{tikzpicture}[scale=1.0,>={Stealth[length=2.5mm]}]
-  \draw[thick,fill=gray!20] (0,0) rectangle (6,0.2);
-  \draw[->,very thick] (0,1.4) -- (0,0.22) node[pos=0,above] {$4.0\enh{kN}$};
-  \draw[->,very thick] (3,1.4) -- (3,0.22) node[pos=0,above] {$10\enh{kN}$};
-  \draw[->,very thick] (6,1.4) -- (6,0.22) node[pos=0,above] {$6.0\enh{kN}$};
-  \draw[thick] (1,0) -- (0.78,-0.4) -- (1.22,-0.4) -- cycle;
-  \draw[thick] (5,0) -- (4.78,-0.4) -- (5.22,-0.4) -- cycle;
-  \fill[pattern=north east lines] (0.6,-0.55) rectangle (1.4,-0.4);
-  \fill[pattern=north east lines] (4.6,-0.55) rectangle (5.4,-0.4);
-  \node[left] at (0.75,-0.25) {A}; \node[right] at (5.25,-0.25) {B};
-  \foreach \a/\b/\t in {0/1/1.0,1/3/2.0,3/5/2.0,5/6/1.0} \draw[|<->|,gray] (\a,-0.95) -- (\b,-0.95) node[midway,below,black] {\small $\t\enh{m}$};
-\end{tikzpicture}
-\end{center}
-\begin{deloppg}
-\item Se bort fra tyngden til bjelken. Finn kreftene fra lagrene A og B.
-\item Bjelken har tyngde $3.0\enh{kN}$ med tyngdepunktet på midten. Finn kreftene fra lagrene nå.
-\item \stj Lasten i den høyre enden økes. Hvor stor kan den bli før bjelken begynner å løfte seg fra lageret i A?
-Ta med tyngden til bjelken.
-\end{deloppg}
 \sluttoppgaver
 
 % #####################################################################
@@ -220,6 +247,7 @@ Ta med tyngden til bjelken.
 
 % ---------------------------------------------------------------------
 \lfoppgave{1}{Sonarbøye fra helikopter}
+\kilde{eksamen 2025, oppgave 1}
 \lfdel{a}
 \begin{align}
 v &= \sqrt{2 g h} = \sqrt{2\cdot 9.81\cdot 30} = \svar{24.3\enh{m/s}}\\
@@ -251,31 +279,156 @@ V_b &= \frac{34.5}{(1030 - 1.24)\cdot 9.81} = 3.42\cdot 10^{-3}\enh{m^3} = \svar
 (Tyngden av lufta er så liten at den kan sløyfes.)
 
 % ---------------------------------------------------------------------
-\lfoppgave{2}{Flytebrygga}
-\lfdel{a} Grunnflaten er $A = 6.0\cdot 2.5 = 15\enh{m^2}$. Oppdriften er lik tyngden:
+\lfoppgave{2}{Merkebøye ved innseilingen}
+\kilde{eksamen 2025, oppgave 2 og uke 5, oppg. 8}
+\lfdel{a} Bøyen flyter, så oppdriften er lik tyngden. Grunnflaten er $A = \pi r^2 = \pi\cdot 0.60^2 = 1.131\enh{m^2}$.
 \begin{align}
-m = \rho_{\text{sjø}} A d = 1030\cdot 15\cdot 0.20 = \svar{3090\enh{kg}}
+\rho_{\text{sjø}}\, A\, d\, g &= m g\\
+d &= \frac{m}{\rho_{\text{sjø}} A} = \frac{600}{1030\cdot 1.131} = \svar{0.515\enh{m}}
 \end{align}
 
 \lfdel{b}
 \begin{align}
-\rho = \frac{m}{V} = \frac{3090}{15\cdot 0.60} = \frac{3090}{9.0} = \svar{343\enh{kg/m^3}}
+p &= p_0 + \rho g d = 101\,300 + 1030\cdot 9.81\cdot 0.515 = 101\,300 + 5204 = \svar{106.5\enh{kPa}}
+\end{align}
+Overtrykket er $\rho g d = \svar{5.20\enh{kPa}}$. Legg merke til at overtrykket ganger arealet gir
+$5204\cdot 1.131 = 5886\enh{N}$, som er nettopp tyngden $m g$. Oppdriften er trykkraften på bunnen.
+
+\lfdel{c} Nå er bøyen i ro med tre krefter: oppdrift opp, tyngde og kjettingkraft ned.
+\begin{align}
+B &= \rho_{\text{sjø}}\, A\, d\, g = 1030\cdot 1.131\cdot 1.10\cdot 9.81 = 12\,571\enh{N}\\
+S &= B - m g = 12\,571 - 600\cdot 9.81 = 12\,571 - 5886 = \svar{6.68\enh{kN}}
 \end{align}
 
-\lfdel{c} Hver ekstra centimeter dypgang krever mer masse. Fra $0.20\enh{m}$ til $0.50\enh{m}$:
+\lfdel{d} I det første øyeblikket er oppdriften og tyngden de samme som i c), men kjettingkraften er borte. Den
+resulterende kraften oppover er derfor like stor som kjettingkraften var:
 \begin{align}
-\Delta m = \rho_{\text{sjø}} A\,\Delta d = 1030\cdot 15\cdot 0.30 = 4635\enh{kg} \ \to\ \frac{4635}{80} = 57.9
+a = \frac{B - m g}{m} = \frac{6684}{600} = \svar{11.1\enh{m/s^2}} \text{ oppover}
 \end{align}
-Det kan stå \svar{57 personer} på brygga.
+Akselerasjonen er større enn $g$. I virkeligheten blir den mindre fordi vannmotstanden og vannet som må flyttes,
+bremser, og fordi oppdriften avtar etter hvert som bøyen stiger opp av vannet.
 
-\lfdel{d} Ekstra oppdrift fra $0.25\enh{m}$ ekstra dypgang må tas av kjettingene:
+% ---------------------------------------------------------------------
+\lfoppgave{3}{Kranarm med hydraulisk sylinder}
+\kilde{eksamen 2025, oppgave 3}
+\lfdel{a} Moment om A (tyngden til armen virker $1.5\enh{m}$ fra A):
 \begin{align}
-\Delta B &= \rho_{\text{sjø}} A\,\Delta d\, g = 1030\cdot 15\cdot 0.25\cdot 9.81 = 37.9\enh{kN}\\
-S &= \frac{37.9}{4} = \svar{9.47\enh{kN}} \text{ i hver kjetting}
+F\cdot 0.50 &= 200\cdot 9.81\cdot 1.5 + 600\cdot 9.81\cdot 3.0 = 2943 + 17\,658 = 20\,601\enh{N\,m}\\
+F &= \frac{20\,601}{0.50} = \svar{41.2\enh{kN}}
+\end{align}
+
+\lfdel{b} Kraftsum loddrett, med $F_A$ positiv oppover:
+\begin{align}
+F_A + F - (200 + 600)\cdot 9.81 = 0 \ \to\ F_A = 7848 - 41\,202 = \svar{-33.4\enh{kN}}
+\end{align}
+Hengslet drar altså armen \svar{nedover} med $33.4\enh{kN}$. Sylinderen sitter nær hengslet og må skyve mye mer enn
+tyngden, så hengslet må holde igjen.
+
+\lfdel{c} Staven om enden pluss punktmassen:
+\begin{align}
+I &= \tfrac13 m L^2 + M L^2 = \tfrac13\cdot 200\cdot 3.0^2 + 600\cdot 3.0^2 = 600 + 5400 = \svar{6000\enh{kg\,m^2}}\\
+\alpha &= \frac{\tau}{I} = \frac{20\,601}{6000} = \svar{3.43\enh{rad/s^2}}\\
+a_{\text{klo}} &= \alpha L = 3.43\cdot 3.0 = \svar{10.3\enh{m/s^2}}
+\end{align}
+Gripekloen akselererer \emph{raskere} enn $g$, fordi armen også drar den ned. En last som bare hang løst i en vaier fra
+tuppen, ville falt fritt med $g$, og vaieren ville blitt slakk.
+
+\lfdel{d} Etter $30\degr$ har tyngdepunktet til armen sunket $1.5\sin 30\degr = 0.75\enh{m}$, og gripekloen
+$3.0\sin 30\degr = 1.5\enh{m}$:
+\begin{align}
+\Delta E_p &= 200\cdot 9.81\cdot 0.75 + 600\cdot 9.81\cdot 1.5 = 1472 + 8829 = 10\,301\enh{J}\\
+\tfrac12 I\omega^2 = \Delta E_p \ \to\ \omega &= \sqrt{\frac{2\cdot 10\,301}{6000}} = \svar{1.85\enh{rad/s}}\\
+v_{\text{klo}} &= \omega L = 1.85\cdot 3.0 = \svar{5.56\enh{m/s}}
 \end{align}
 
 % ---------------------------------------------------------------------
-\lfoppgave{3}{Bunkring}
+\lfoppgave{4}{Container på slippen}
+\kilde{eksamen 2025, oppgave 4 og uke 6, oppg. 17 d--f}
+\lfdel{a}
+\begin{align}
+G &= 800\cdot 9.81 = 7848\enh{N}\\
+G_x &= G\sin 18\degr = 2425\enh{N}, \qquad N = G\cos 18\degr = 7464\enh{N}\\
+F &= G_x + \mu_s N = 2425 + 0.90\cdot 7464 = \svar{9.14\enh{kN}}
+\end{align}
+
+\lfdel{b}
+\begin{align}
+s &= \frac{h}{\sin 18\degr} = \frac{8.0}{0.309} = \svar{25.9\enh{m}}\\
+a &= \frac{2 s}{t^2} = \frac{2\cdot 25.9}{30^2} = \svar{0.0575\enh{m/s^2}}\\
+F - G_x - \mu_k N = m a \ \to\ F &= 2425 + 0.60\cdot 7464 + 800\cdot 0.0575 = 2425 + 4479 + 46 = \svar{6.95\enh{kN}}
+\end{align}
+
+\lfdel{c}
+\begin{align}
+\Delta E_p &= m g h = 7848\cdot 8.0 = \svar{62.8\enh{kJ}}\\
+W_{\text{friksjon}} &= \mu_k N s = 4478\cdot 25.9 = \svar{116\enh{kJ}}
+\end{align}
+Friksjonen tar mer energi enn løftet. Vinsjen gjør arbeidet $F s = 180\enh{kJ}$, og
+$62.8 + 116 + 1.2\ (E_k) = 180\enh{kJ}$.
+
+\lfdel{d} Strekningen langs slippen er den samme som i b), $s = 25.9\enh{m}$:
+\begin{align}
+v &= \frac{s}{t} = \frac{25.9}{30} = \svar{0.863\enh{m/s}}\\
+\omega &= \frac{v}{r} = \frac{0.863}{0.15} = 5.75\enh{rad/s} \ \to\ f = \frac{5.75}{2\pi}\cdot 60 = \svar{55\text{ omdreininger per minutt}}
+\end{align}
+Med konstant fart er summen av kreftene null, så vaierkraften er bare $G_x + \mu_k N$ fra b):
+\begin{align}
+S &= 2425 + 4479 = 6904\enh{N}\\
+\tau &= S\, r = 6904\cdot 0.15 = \svar{1.04\enh{kN\,m}}
+\end{align}
+
+% ---------------------------------------------------------------------
+\lfoppgave{5}{Fartøyet snur}
+\kilde{uke 6, oppg. 15 og eksamen 2025, oppgave 5}
+\lfdel{a} Rotasjonen er $\varphi = 90\degr = \pi/2$ fra ro på $t = 15\enh{s}$:
+\begin{align}
+\varphi = \tfrac12\alpha t^2 \ \to\ \alpha &= \frac{2\varphi}{t^2} = \frac{\pi}{15^2} = \svar{0.0140\enh{rad/s^2}}\\
+\tau &= I\alpha = 1.5\cdot 10^{8}\cdot 0.01396 = \svar{2.09\cdot 10^{6}\enh{N\,m}}\\
+F &= \frac{\tau}{r} = \frac{2.094\cdot 10^{6}}{55} = \svar{38.1\enh{kN}}
+\end{align}
+
+\lfdel{b}
+\begin{align}
+\Delta p = \frac{F}{A} = \frac{40\cdot 10^{3}}{4.0} = \svar{10\enh{kPa}}
+\end{align}
+Kraften virker fra siden med høyt trykk mot siden med lavt trykk. Trykket er størst på den siden der vannet strømmer
+\svar{langsomst}, og roret skyves mot siden der vannet strømmer fortest (Bernoulli).
+
+\lfdel{c} Bernoulli på hver side av roret, i samme høyde. Siden med størst trykk har lavest fart, $v_1 = 9.0\enh{m/s}$:
+\begin{align}
+p_1 + \tfrac12\rho v_1^2 &= p_2 + \tfrac12\rho v_2^2\\
+v_2 &= \sqrt{v_1^2 + \frac{2\Delta p}{\rho}} = \sqrt{9.0^2 + \frac{2\cdot 80\cdot 10^{3}}{1030}} = \sqrt{81 + 155.3} = \svar{15.4\enh{m/s}}
+\end{align}
+
+\lfdel{d} Farten er $v = 12\cdot 0.514 = 6.17\enh{m/s}$. Vi skriver farten på den raske siden som $k\,v$:
+\begin{align}
+\Delta p &= \tfrac12\rho\,(k^2 v^2 - v^2) = \tfrac12\rho v^2 (k^2 - 1)\\
+k^2 &= 1 + \frac{2\Delta p}{\rho v^2} = 1 + \frac{2\cdot 10\cdot 10^{3}}{1030\cdot 6.17^2} = 1.510 \ \to\ k = 1.229
+\end{align}
+Farten på den raske siden må være omtrent \svar{23\,\%} større enn farten til fartøyet.
+
+% ---------------------------------------------------------------------
+\lfoppgave{6}{Bjelke med utkraging}
+\kilde{eksamen 2025, oppgave 6 og uke 7, oppg. 3}
+\lfdel{a} Moment om A (avstander fra A, med fortegn: lasten til venstre for A dreier motsatt vei):
+\begin{align}
+F_B\cdot 4.0 &= -4.0\cdot 1.0 + 10\cdot 2.0 + 6.0\cdot 5.0 = 46 \ \to\ F_B = \svar{11.5\enh{kN}}\\
+F_A &= 4.0 + 10 + 6.0 - 11.5 = \svar{8.5\enh{kN}}
+\end{align}
+
+\lfdel{b} Egenvekten virker $2.0\enh{m}$ fra A:
+\begin{align}
+F_B &= \frac{46 + 3.0\cdot 2.0}{4.0} = \svar{13\enh{kN}}, \qquad F_A = 23 - 13 = \svar{10\enh{kN}}
+\end{align}
+
+\lfdel{c} Bjelken løfter seg fra A når $F_A = 0$. Moment om B:
+\begin{align}
+4.0\cdot 5.0 + 10\cdot 2.0 + 3.0\cdot 2.0 = F\cdot 1.0 \ \to\ F = \svar{46\enh{kN}}
+\end{align}
+
+% ---------------------------------------------------------------------
+\lfoppgave{7}{Bunkring}
+\kilde{eksamen 2025, oppgave 7}
 \lfdel{a} $q = 60\enh{m^3/h} = 0.0167\enh{m^3/s}$ og $A = \pi\cdot 0.050^2 = 7.85\cdot 10^{-3}\enh{m^2}$.
 \begin{align}
 v = \frac{q}{A} = \frac{0.0167}{7.85\cdot 10^{-3}} = \svar{2.12\enh{m/s}}
@@ -300,37 +453,8 @@ v_3 &= \frac{q}{\pi\cdot 0.030^2} = \frac{0.0167}{2.83\cdot 10^{-3}} = \svar{5.8
 Trykket er størst i slangen, der farten er minst.
 
 % ---------------------------------------------------------------------
-\lfoppgave{4}{Container på slippen}
-\lfdel{a}
-\begin{align}
-G &= 800\cdot 9.81 = 7848\enh{N}\\
-G_x &= G\sin 18\degr = 2425\enh{N}, \qquad N = G\cos 18\degr = 7464\enh{N}\\
-F &= G_x + \mu_s N = 2425 + 0.90\cdot 7464 = \svar{9.14\enh{kN}}
-\end{align}
-
-\lfdel{b}
-\begin{align}
-s &= \frac{h}{\sin 18\degr} = \frac{8.0}{0.309} = \svar{25.9\enh{m}}\\
-a &= \frac{2 s}{t^2} = \frac{2\cdot 25.9}{30^2} = \svar{0.0575\enh{m/s^2}}\\
-F - G_x - \mu_k N = m a \ \to\ F &= 2425 + 0.60\cdot 7464 + 800\cdot 0.0575 = 2425 + 4478 + 46 = \svar{6.95\enh{kN}}
-\end{align}
-
-\lfdel{c}
-\begin{align}
-\Delta E_p &= m g h = 7848\cdot 8.0 = \svar{62.8\enh{kJ}}\\
-W_{\text{friksjon}} &= \mu_k N s = 4478\cdot 25.9 = \svar{116\enh{kJ}}
-\end{align}
-Friksjonen tar mer energi enn løftet. Vinsjen gjør arbeidet $F s = 180\enh{kJ}$, og
-$62.8 + 116 + 1.2\ (E_k) = 180\enh{kJ}$.
-
-\lfdel{d} For å starte trengs $9.14\enh{kN}$ fra a), og det er mer enn $7.0\enh{kN}$. Vinsjen klarer altså
-\svar{ikke å starte} containeren. Når den glir, trengs bare $G_x + \mu_k N = 6.90\enh{kN} < 7.0\enh{kN}$:
-\begin{align}
-a_{\max} = \frac{7000 - 6904}{800} = \svar{0.12\enh{m/s^2}}
-\end{align}
-
-% ---------------------------------------------------------------------
-\lfoppgave{5}{Svingbar davit}
+\lfoppgave{8}{Svingbar davit}
+\kilde{uke 6, oppg. 2 og 10}
 \lfdel{a} Stav om enden pluss punktmasse:
 \begin{align}
 I = \tfrac13 m L^2 + M L^2 = \tfrac13\cdot 300\cdot 3.5^2 + 2000\cdot 3.5^2 = 1225 + 24\,500 = \svar{25\,700\enh{kg\,m^2}}
@@ -356,81 +480,15 @@ E_{\text{rot}} &= \tfrac12 I\omega^2 = \tfrac12\cdot 25\,725\cdot 0.262^2 = \sva
 \end{align}
 Dreiemomentet blir 15 ganger større enn i b), fordi vinkelen er 15 ganger kortere.
 
-% ---------------------------------------------------------------------
-\lfoppgave{6}{Landgangen}
-\lfdel{a} $G_l = 120\cdot 9.81 = 1177\enh{N}$ og $G_p = 90\cdot 9.81 = 883\enh{N}$. Moment om A:
-\begin{align}
-F_B\cdot 6.0 &= 1177\cdot 3.0 + 883\cdot 2.0 \ \to\ F_B = \frac{5297}{6.0} = \svar{883\enh{N}}\\
-F_A &= 1177 + 883 - 883 = \svar{1177\enh{N}}
-\end{align}
-
-\lfdel{b} $F_B$ er størst når personen står \svar{helt ved B}:
-\begin{align}
-F_B = \tfrac12 G_l + G_p = 589 + 883 = \svar{1.47\enh{kN}}
-\end{align}
-
-\lfdel{c} Moment om B for personen $1.0\enh{m}$ fra A (altså $5.0\enh{m}$ fra B):
-\begin{align}
-F_A\cdot 6.0 &= G_l\cdot 3.0 + G_p\cdot 5.0\\
-1500\cdot 6.0 &= 1177\cdot 3.0 + G_p\cdot 5.0 \ \to\ G_p = \frac{9000 - 3532}{5.0} = 1094\enh{N}
-\end{align}
-Det gir $m = 1094/9.81 = \svar{111\enh{kg}}$.
-
-\lfdel{d} Kreftene blir de \svar{samme som i a)}: $F_A = 1177\enh{N}$ og $F_B = 883\enh{N}$. Alle kreftene er
-loddrette, så armene er de vannrette avstandene. Når landgangen heller, blir alle avstandene ganget med
-$\cos 20\degr$, og den faktoren forsvinner fra momentligningen.
-
-% ---------------------------------------------------------------------
-\lfoppgave{7}{Fartsloggen}
-\lfdel{a}
-\begin{align}
-v = \sqrt{\frac{2\Delta p}{\rho}} = \sqrt{\frac{2\cdot 4500}{1030}} = \svar{2.96\enh{m/s}} = \frac{2.96}{0.514} = \svar{5.75\text{ knop}}
-\end{align}
-
-\lfdel{b} $14$ knop $= 7.20\enh{m/s}$ og $t = 180\enh{s}$.
-\begin{align}
-a &= \frac{v - v_0}{t} = \frac{7.20 - 2.96}{180} = \svar{0.0236\enh{m/s^2}}\\
-s &= \frac{v_0 + v}{2}\, t = \frac{2.96 + 7.20}{2}\cdot 180 = \svar{914\enh{m}}
-\end{align}
-
-\lfdel{c}
-\begin{align}
-\Delta p = \tfrac12\rho v^2 = \tfrac12\cdot 1030\cdot 7.20^2 = \svar{26.7\enh{kPa}}
-\end{align}
-Farten er $14/5.75 = 2.43$ ganger større, så trykkforskjellen blir $2.43^2 = 5.9$ ganger større.
-
-\lfdel{d} Farten over grunnen er $14 - 1.5 = 12.5$ knop, altså $12.5$ nautiske mil per time:
-\begin{align}
-t = \frac{10}{12.5}\enh{h} = 0.80\enh{h} = \svar{48\enh{min}}
-\end{align}
-
-% ---------------------------------------------------------------------
-\lfoppgave{8}{Bjelke med utkraging}
-\lfdel{a} Moment om A (avstander fra A, med fortegn: lasten til venstre for A dreier motsatt vei):
-\begin{align}
-F_B\cdot 4.0 &= -4.0\cdot 1.0 + 10\cdot 2.0 + 6.0\cdot 5.0 = 46 \ \to\ F_B = \svar{11.5\enh{kN}}\\
-F_A &= 4.0 + 10 + 6.0 - 11.5 = \svar{8.5\enh{kN}}
-\end{align}
-
-\lfdel{b} Egenvekten virker $2.0\enh{m}$ fra A:
-\begin{align}
-F_B &= \frac{46 + 3.0\cdot 2.0}{4.0} = \svar{13\enh{kN}}, \qquad F_A = 23 - 13 = \svar{10\enh{kN}}
-\end{align}
-
-\lfdel{c} Bjelken løfter seg fra A når $F_A = 0$. Moment om B:
-\begin{align}
-4.0\cdot 5.0 + 10\cdot 2.0 + 3.0\cdot 2.0 = F\cdot 1.0 \ \to\ F = \svar{46\enh{kN}}
-\end{align}
-
 \begin{kortsvar}
 1 & a) $2.47\enh{s}$, $24.3\enh{m/s}$ \quad b) $4.12\enh{kJ}$ \quad c) $0.0102\enh{m^3}$, $1375\enh{kg/m^3}$, synker \quad d) $34.5\enh{N}$, $2.46\enh{m/s^2}$, $3.4\enh{L}$\\
-2 & a) $3090\enh{kg}$ \quad b) $343\enh{kg/m^3}$ \quad c) 57 personer \quad d) $9.47\enh{kN}$\\
-3 & a) $2.12\enh{m/s}$ \quad b) $42\enh{min}$, $2.8\enh{m}$ \quad c) $124.6\enh{kPa}$ \quad d) $5.89\enh{m/s}$, $12.9\enh{kPa}$\\
-4 & a) $9.14\enh{kN}$ \quad b) $25.9\enh{m}$, $0.0575\enh{m/s^2}$, $6.95\enh{kN}$ \quad c) $62.8\enh{kJ}$, $116\enh{kJ}$ \quad d) $0.12\enh{m/s^2}$\\
-5 & a) $25\,700\enh{kg\,m^2}$ \quad b) $0.0436\enh{rad/s^2}$, $1.12\enh{kN\,m}$ \quad c) $0.262\enh{rad/s}$, $0.92\enh{m/s}$, $882\enh{J}$ \quad d) $16.8\enh{kN\,m}$\\
-6 & a) $F_A = 1177\enh{N}$, $F_B = 883\enh{N}$ \quad b) ved B, $1.47\enh{kN}$ \quad c) $111\enh{kg}$ \quad d) som i a)\\
-7 & a) $2.96\enh{m/s} = 5.75$ knop \quad b) $0.0236\enh{m/s^2}$, $914\enh{m}$ \quad c) $26.7\enh{kPa}$ \quad d) $48\enh{min}$\\
-8 & a) $F_A = 8.5\enh{kN}$, $F_B = 11.5\enh{kN}$ \quad b) $F_A = 10\enh{kN}$, $F_B = 13\enh{kN}$ \quad c) $46\enh{kN}$\\
+2 & a) $0.515\enh{m}$ \quad b) $106.5\enh{kPa}$ (overtrykk $5.20\enh{kPa}$) \quad c) $6.68\enh{kN}$ \quad d) $11.1\enh{m/s^2}$ oppover\\
+3 & a) $41.2\enh{kN}$ \quad b) $33.4\enh{kN}$ nedover \quad c) $6000\enh{kg\,m^2}$, $3.43\enh{rad/s^2}$, $10.3\enh{m/s^2}$ \quad d) $1.85\enh{rad/s}$, $5.56\enh{m/s}$\\
+4 & a) $9.14\enh{kN}$ \quad b) $25.9\enh{m}$, $0.0575\enh{m/s^2}$, $6.95\enh{kN}$ \quad c) $62.8\enh{kJ}$, $116\enh{kJ}$ \quad d) $0.863\enh{m/s}$, 55 omdr./min, $1.04\enh{kN\,m}$\\
+5 & a) $0.0140\enh{rad/s^2}$, $2.09\cdot 10^{6}\enh{N\,m}$, $38.1\enh{kN}$ \quad b) $10\enh{kPa}$, størst på den langsomme siden \quad c) $15.4\enh{m/s}$ \quad d) $23\,\%$\\
+6 & a) $F_A = 8.5\enh{kN}$, $F_B = 11.5\enh{kN}$ \quad b) $F_A = 10\enh{kN}$, $F_B = 13\enh{kN}$ \quad c) $46\enh{kN}$\\
+7 & a) $2.12\enh{m/s}$ \quad b) $42\enh{min}$, $2.8\enh{m}$ \quad c) $124.6\enh{kPa}$ \quad d) $5.89\enh{m/s}$, $12.9\enh{kPa}$\\
+8 & a) $25\,700\enh{kg\,m^2}$ \quad b) $0.0436\enh{rad/s^2}$, $1.12\enh{kN\,m}$ \quad c) $0.262\enh{rad/s}$, $0.92\enh{m/s}$, $882\enh{J}$ \quad d) $16.8\enh{kN\,m}$\\
 \end{kortsvar}
 \fi
 

@@ -199,14 +199,15 @@ def parse_forside(tex):
     rows = []
     for line in block.strip().splitlines():
         cells = [c.strip() for c in line.rstrip("\\").split("&")]
-        nr, tema, uker, vekt = cells
+        nr, tema, uker, vekt, kilde = cells
         m = re.match(r"(.*?)\s*(\(\*\))?\s*\(([^()]*)\)$", tema)
         title, star, topic = m.group(1), bool(m.group(2)), m.group(3)
         ukeliste = []
         for a, b in re.findall(r"(\d)(?:--(\d))?", uker):
             ukeliste += list(range(int(a), int(b or a) + 1))
         rows.append({"nr": int(nr), "tittel": prose(title, False), "tema": prose(topic, False), "uker": sorted(set(ukeliste)),
-                     "stjerneTittel": star, "vekt": int(re.match(r"\d+", vekt).group(0))})
+                     "stjerneTittel": star, "vekt": int(re.match(r"\d+", vekt).group(0)),
+                     "kilde": prose(kilde, False)})
     return rows
 
 
@@ -252,6 +253,25 @@ def parse_kortsvar(tex):
     return res
 
 
+# Hva hvert sett er laget som variant av (vises i appen og README, ikke i oppgavesettet).
+FOKUS = {
+    1: ("Speiler eksamen 2025",
+        "Oppgave 1–7 er varianter av oppgave 1–7 på eksamen høst 2025, i samme rekkefølge. "
+        "Oppgave 8 bygger på ukeoppgavene."),
+    2: ("Speiler eksamen 2024",
+        "Oppgave 1–6 er varianter av oppgave 1–6 på eksamen høst 2024, i samme rekkefølge. "
+        "Oppgave 7–8 bygger på ukeoppgavene."),
+    3: ("Varianter av ukeoppgavene",
+        "Alle oppgavene er varianter av ukeoppgavene fra uke 1–7."),
+    4: ("Eksamen 2025, ny runde",
+        "Nye varianter av oppgave 1–7 på eksamen høst 2025 (oppgave 5 sammen med uke 6, oppg. 15), "
+        "pluss en rotasjonsoppgave fra uke 6."),
+    5: ("Eksamen 2024, ny runde",
+        "Nye varianter av oppgave 1, 2, 3, 5 og 6 på eksamen høst 2024, pluss ukeoppgaver og "
+        "eksamen 2025, oppgave 6."),
+}
+
+
 def main():
     data = {"kurs": "ING2321 Fysikk for navigatører 1", "uker": UKER, "eksamener": []}
     for n in range(1, 6):
@@ -266,7 +286,7 @@ def main():
         pt, plf = page_texts(pdf), page_texts(pdf_lf)
         lf_start = find_page(plf, r"^\s*Oppgave\s+1\s+.*[–-]\s*Fasit\s*$")
         exam = {"nr": n, "pdf": pdf.name, "pdfLf": pdf_lf.name, "sider": len(pt), "siderLf": len(plf),
-                "lfStartSide": lf_start, "oppgaver": []}
+                "lfStartSide": lf_start, "fokusKort": FOKUS[n][0], "fokus": FOKUS[n][1], "oppgaver": []}
         assert len(chunks) == 8 == len(rows), (n, len(chunks))
         for k, (chunk, row) in enumerate(zip(chunks, rows), 1):
             title = chunk.split("}", 1)[0]
@@ -303,12 +323,17 @@ def main():
             clean_title = prose(re.sub(r"\s*\(\*\)\s*$", "", title), False)
             exam["oppgaver"].append({
                 "nr": k, "tittel": clean_title, "tema": row["tema"], "uker": row["uker"],
-                "vekt": row["vekt"], "figur": has_fig,
+                "vekt": row["vekt"], "kilde": row["kilde"], "figur": has_fig,
                 "stjerne": row["stjerneTittel"] or "(*)" in title or any(d["stjerne"] for d in deler),
                 "helStjerne": row["stjerneTittel"] or "(*)" in title,
                 "intro": prose(intro, False), "introHtml": prose(intro, True),
                 "side": side, "sideLf": side_lf, "deler": deler,
             })
+        # Kildemerket i forsiderad og løsningsforslag må stemme overens.
+        lf_kilder = re.findall(r"\\lfoppgave\{(\d+)\}\{[^}]*\}\n\\kilde\{([^}]*)\}", tex)
+        assert [int(a) for a, _ in lf_kilder] == list(range(1, 9)), (n, lf_kilder)
+        for (_, kl), row in zip(lf_kilder, rows):
+            assert prose(kl, False) == row["kilde"], (n, kl, row["kilde"])
         data["eksamener"].append(exam)
     OUT.mkdir(parents=True, exist_ok=True)
     js = json.dumps(data, ensure_ascii=False, indent=1)

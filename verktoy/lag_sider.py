@@ -59,16 +59,18 @@ def eksamen_side(e):
          f"> Deloppgaver merket {STJ} er på nivå med stjerneoppgavene i ukeoppgavene. I PDF-en vises merket bare i "
          "versjonen med løsningsforslag, slik som på en ekte eksamen. "
          "Prøv selv først, åpne så «Fasit» under deloppgaven, og se løsningsforslaget for hele utregningen.",
-         "", "| Nr | Oppgave | Tema | Uke | Vekt |", "|---:|---|---|---|---:|"]
+         "", f"**{e['fokusKort']}.** {e['fokus']}",
+         "", "| Nr | Oppgave | Tema | Uke | Vekt | Variant av |", "|---:|---|---|---|---:|---|"]
     for o in e["oppgaver"]:
         stj = f" {STJ}" if o["stjerne"] else ""
         l.append(f"| {o['nr']} | [{o['tittel']}](#oppgave-{o['nr']}){stj} | {stor(o['tema'])} | "
-                 f"{', '.join(map(str, o['uker']))} | {o['vekt']} % |")
+                 f"{', '.join(map(str, o['uker']))} | {o['vekt']} % | {o['kilde']} |")
     l += ["", "---", ""]
     for o in e["oppgaver"]:
         meta = f"*{stor(o['tema'])} · uke {', '.join(map(str, o['uker']))} · vekt {o['vekt']} %*"
         if o["stjerne"]:
             meta += f" · {STJ} " + ("hele oppgaven" if o["helStjerne"] else "noen deloppgaver")
+        meta += f"  \n**Variant av** {o['kilde']}"
         l += [f'<a name="oppgave-{o["nr"]}"></a>', "", f"## Oppgave {o['nr']} – {o['tittel']}", "", meta, "",
               md(o["introHtml"]), ""]
         if o["figur"]:
@@ -89,11 +91,14 @@ def readme():
     ek = DATA["eksamener"]
     alle = [(e, o) for e in ek for o in e["oppgaver"]]
     l = ["# Prøveeksamener i fysikk – ING2321 Fysikk for navigatører 1", "",
-         "Fem prøveeksamener med fasit og løsningsforslag, laget for å øve til eksamen. Settene følger formen til "
-         "eksamen høst 2024 og høst 2025: maritime oppgaver med en sammenhengende historie, flere tema i samme "
-         "oppgave, vekt i prosent på hver oppgave, konstantene oppgitt i teksten og desimalpunktum. Hvert sett har "
+         "Fem prøveeksamener med fasit og løsningsforslag, laget for å øve til eksamen. Hver oppgave er en variant "
+         "av en bestemt oppgave fra eksamen høst 2025, eksamen høst 2024 eller ukeoppgavene: samme oppbygging og "
+         "samme type spørsmål, men med nye tall og ny maritim sammenheng. Settene følger formen til eksamenene: "
+         "vekt i prosent på hver oppgave, konstantene oppgitt i teksten og desimalpunktum. Hvert sett har "
          "8 hovedoppgaver med 3–4 deloppgaver og 5 timer. Deloppgaver merket "
          f"{STJ} er på nivå med stjerneoppgavene. I PDF-ene vises merket bare i versjonen med løsningsforslag.", "",
+         "Hvilken oppgave hver oppgave er en variant av, står i tabellene under, i appen og først i hvert "
+         "løsningsforslag. Oppgavesettene selv har ikke dette merket, slik at de ser ut som en vanlig eksamen.", "",
          "Løsningsforslaget har en del per oppgave («Oppgave N Tittel - Fasit») med nummererte ligninger, og en "
          "fasit i kortform til slutt.", "",
          "I tillegg er det 24 treningsoppgaver med hint og fullstendig løsning i krefter på skråplan, statikk, "
@@ -103,20 +108,21 @@ def readme():
          "**Gå til:** [Eksamenene](#s-eksamener) · [Treningsoppgaver](#s-trening) · [Oppgaver etter tema](#s-tema) · [Nettappen](#s-app) · "
          "[Slik kan du øve](#s-tips) · [Innhold](#s-innhold) · [Bygge selv](#s-bygge)", "",
          '<a name="s-eksamener"></a>', "", "## Eksamenene", "",
-         "| Sett | Oppgavesett | Med løsningsforslag | Les på GitHub | Oppgaver med (\\*) |",
-         "|---|---|---|---|---|"]
+         "| Sett | Variant av | Oppgavesett | Med løsningsforslag | Les på GitHub | Oppgaver med (\\*) |",
+         "|---|---|---|---|---|---|"]
     for e in ek:
         stj = ", ".join(str(o["nr"]) for o in e["oppgaver"] if o["stjerne"])
-        l.append(f"| **Prøveeksamen {e['nr']}** | [PDF ({e['sider']} s.)]({pdf(e)}) | "
+        l.append(f"| **Prøveeksamen {e['nr']}** | {e['fokusKort']} | [PDF ({e['sider']} s.)]({pdf(e)}) | "
                  f"[PDF ({e['siderLf']} s.)]({pdf(e, True)}) | [Eksamen {e['nr']}](oppgaver/eksamen-{e['nr']}.md) | {stj} |")
     l += ["", "Klikk på et sett under for å se oppgavene i det.", ""]
     for e in ek:
-        l += [f"<details><summary><b>Prøveeksamen {e['nr']}</b> – oppgavene</summary>", "",
-              "| Nr | Oppgave | Tema | Uke | Vekt |", "|---:|---|---|---|---:|"]
+        l += [f"<details><summary><b>Prøveeksamen {e['nr']}</b> – {e['fokusKort'].lower()}</summary>", "",
+              e["fokus"], "",
+              "| Nr | Oppgave | Tema | Uke | Vekt | Variant av |", "|---:|---|---|---|---:|---|"]
         for o in e["oppgaver"]:
             stj = f" {STJ}" if o["stjerne"] else ""
             l.append(f"| {o['nr']} | [{o['tittel']}](oppgaver/eksamen-{e['nr']}.md#oppgave-{o['nr']}){stj} | "
-                     f"{stor(o['tema'])} | {', '.join(map(str, o['uker']))} | {o['vekt']} % |")
+                     f"{stor(o['tema'])} | {', '.join(map(str, o['uker']))} | {o['vekt']} % | {o['kilde']} |")
         l += ["", "</details>", ""]
 
     if TRENING:
@@ -155,10 +161,13 @@ def readme():
           f"**Bruke den som nettside:** Appen ligger på {REPO_SIDER} (GitHub Pages fra grenen `main`). "
           "Etter en endring tar det et par minutter før nettsiden er oppdatert.", "",
           '<a name="s-tips"></a>', "", "## Slik kan du øve", "",
-          "1. Ta et helt sett på 5 timer med klokka i appen, med bare kalkulator og formelarket dere får utdelt.",
-          "2. Rett med fasitsvarene, og les løsningsforslaget for oppgavene du bommet på.",
-          "3. Bruk [treningsoppgavene](#s-trening) og [oppgaver etter tema](#s-tema) til å drille temaene du er usikker på.",
-          f"4. Øv på oppgavene med {STJ} til slutt. Prøveeksamen 5 har flest av dem.", "",
+          "1. Begynn med Prøveeksamen 1 og 2. De følger eksamen 2025 og eksamen 2024 oppgave for oppgave, så du ser "
+          "hvordan hver eksamensoppgave kan bli variert.",
+          "2. Ta et helt sett på 5 timer med klokka i appen, med bare kalkulator og formelarket dere får utdelt.",
+          "3. Rett med fasitsvarene, og les løsningsforslaget for oppgavene du bommet på.",
+          "4. Ta Prøveeksamen 4 og 5 som en ny runde med de samme eksamensoppgavene, og Prøveeksamen 3 for ukeoppgavene.",
+          "5. Bruk [treningsoppgavene](#s-trening) og [oppgaver etter tema](#s-tema) til å drille temaene du er usikker på. "
+          f"Øv på oppgavene med {STJ} til slutt.", "",
           '<a name="s-innhold"></a>', "", "## Innhold i repoet", "",
           "```text",
           "README.md              denne oversikten",
